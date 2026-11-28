@@ -532,21 +532,21 @@ Function ReadField(ByVal Pos As Integer, ByRef Text As String, ByVal SepASCII As
 '*****************************************************************
 
     Dim i As Long
-    Dim LastPos As Long
+    Dim lastPos As Long
     Dim CurrentPos As Long
     Dim delimiter As String * 1
     
     delimiter = Chr$(SepASCII)
     
     For i = 1 To Pos
-        LastPos = CurrentPos
-        CurrentPos = InStr(LastPos + 1, Text, delimiter, vbBinaryCompare)
+        lastPos = CurrentPos
+        CurrentPos = InStr(lastPos + 1, Text, delimiter, vbBinaryCompare)
     Next i
     
     If CurrentPos = 0 Then
-        ReadField = mid$(Text, LastPos + 1, Len(Text) - LastPos)
+        ReadField = mid$(Text, lastPos + 1, Len(Text) - lastPos)
     Else
-        ReadField = mid$(Text, LastPos + 1, CurrentPos - LastPos - 1)
+        ReadField = mid$(Text, lastPos + 1, CurrentPos - lastPos - 1)
     End If
 End Function
 
@@ -1437,12 +1437,23 @@ Public Sub DuracionPociones(ByVal UserIndex As Integer)
 '***************************************************
 'Author: ??????
 'Last Modification: 11/27/09 (Budi)
-'Cuando se pierde el efecto de la poción updatea fz y agi (No me gusta que ambos atributos aunque se haya modificado solo uno, pero bueno :p)
+'Cuando se pierde el efecto de la poción updatea fz y agi
+'(No me gusta que ambos atributos aunque se haya modificado solo uno, pero bueno :p)
 '***************************************************
+'Author: CYB
+'Last Modification: 11/26/26 (LudicAO)
+'Avisa con mensaje y sonido la caida próxima de "dopa"
+'***************************************************
+
     With UserList(UserIndex)
         'Controla la duracion de las pociones
         If .flags.DuracionEfecto > 0 Then
            .flags.DuracionEfecto = .flags.DuracionEfecto - 1
+           If .flags.DuracionEfecto = 300 Or .flags.DuracionEfecto = 200 Or .flags.DuracionEfecto = 100 Then
+           'aplicar sonido de alarma por fin de efecto de dopa
+                Call WriteConsoleMsg(UserIndex, "Toma otra poción!!!", FontTypeNames.FONTTYPE_VENENO)
+                Call WritePlayWave(UserIndex, SND_ALARM, 0, 0)
+           End If
            If .flags.DuracionEfecto = 0 Then
                 .flags.TomoPocion = False
                 .flags.TipoPocion = 0

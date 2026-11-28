@@ -529,7 +529,7 @@ Comercia=1
 TipoItems=1
 NROITEMS=6
 Obj1=138-1000 'Caña de Pescar
-Obj2=139-1000 'Pescado
+Obj2=543-1000 'Red de Pesca
 Obj3=544-1000 'Pez Dorado
 Obj4=545-1000 'Pez Espada
 Obj5=546-1000 'Merluza
@@ -556,7 +556,7 @@ Comercia=1
 TipoItems=1
 NROITEMS=6
 Obj1=138-1000 'Caña de Pescar
-Obj2=139-1000 'Pescado
+Obj2=543-1000 'Red de Pesca
 Obj3=544-1000 'Pez Dorado
 Obj4=545-1000 'Pez Espada
 Obj5=546-1000 'Merluza
@@ -596,7 +596,7 @@ NpcType=0
 Desc=¡¡Hola buen amigo, compro y vendo todo tipo de mercancías!!
 Head=2
 Heading=3
-Body=3
+Body=126
 Movement=1
 Attackable=0
 ReSpawn=0
@@ -1137,7 +1137,7 @@ Desc=El pueblo de Ullathorpe en contra de la oscuridad!!! ¡Todos aquellos que es
 Head=0
 Body=410
 Heading=3
-Movement=1
+Movement=2
 Attackable=0
 ReSpawn=0
 Hostile=0
@@ -1154,7 +1154,7 @@ Desc=¡Un tiempo y tiempos; y la mitad de un tiempo!
 Head=2070
 Body=75
 Heading=3
-Movement=1
+Movement=2
 Attackable=0
 ReSpawn=0
 Hostile=0
@@ -1162,9 +1162,9 @@ Domable=0
 Alineacion=0
 Comercia=0
 NROEXP=3
-EXP1=
-EXP2=
-EXP3=
+EXP1= Vanidad de vanidades dijo el Predicardor, todo es Vanidad.
+EXP2= Habrá hombres más amadores de sí mismos que de las cosas de Dios
+EXP3= El Señor vendrá con sus Santos millares!
 
 ##############################################
 
@@ -1440,7 +1440,7 @@ Comercia=0
 ##############################################
 
 [NPC146] 'Vende Bebidas Fiesta de la Cerveza
-Name=Unurbar Gorog VendeBebidas Fiesta de la Cerveza
+Name=Unurbar Gorog Vende Bebidas de la Fiesta de la Cerveza
 NpcType=0
 Desc=¡Hola! Poseo las mejores y más extrañas bebidas de estas tierras, ¿Qué desea que le sirva?
 Head=304
@@ -1461,7 +1461,7 @@ Obj3=550-1000 'Porrón de cerveza
 Obj4=160-1000 'Cerveza
 Obj5=557-1000 'Vino de canela
 Obj6=612-1000 'Cerveza de los enanos
-Obj7=42-1000 'Vino
+Obj7=42-1000  'Vino
 Obj8=622-1000 'Barrilito de cerveza
 BackUp=1
 
@@ -1474,7 +1474,7 @@ Desc=¡Hola forastero! Pronto se celebrará un nuevo aniversario de la creación de
 Head=0
 Heading=3
 Body=410
-Movement=1
+Movement=2
 Attackable=0
 ReSpawn=0
 Hostile=0
@@ -1544,9 +1544,9 @@ Alineacion=0
 Comercia=1
 TipoItems=2
 NROITEMS=23
-Obj1=15-1000 'Daga
-Obj2=619-1000 'Daga Envenenada
-Obj3=165-1000 'Daga +1
+Obj1=389-1000 'Martillo de Herrero
+Obj2=15-1000 'Daga
+Obj3=619-1000 'Daga Envenenada
 Obj4=9-1000 'Horquilla
 Obj5=2-1000 'Espada Larga
 Obj6=753-1000 'Mayal
@@ -1562,11 +1562,11 @@ Obj15=159-1000 'Hacha de bárbaro
 Obj16=129-1000 'Hacha de dos filos
 Obj17=126-1000 'Hacha larga
 Obj18=403-1000 'Espada de Plata
-Obj19=365-1000 'Daga +2
-Obj20=366-1000 'Daga +3
-Obj21=367-1000 'Daga +4
-Obj22=389-1000 'Martillo de Herrero
-obj23=0-0
+Obj19=165-1000 'Daga +1
+Obj20=365-1000 'Daga +2
+Obj21=366-1000 'Daga +3
+Obj22=0-0
+Obj23=0-0
 BackUp=1
 
 #############################################
@@ -1763,9 +1763,9 @@ Alineacion=0
 Comercia=1
 TipoItems=2
 NROITEMS=23
-Obj1=15-1000 'Daga
-Obj2=619-1000 'Daga Envenenada
-Obj3=165-1000 'Daga +1
+Obj1=389-1000 'Martillo de Herrero
+Obj2=15-1000 'Daga
+Obj3=619-1000 'Daga Envenenada
 Obj4=9-1000 'Horquilla
 Obj5=2-1000 'Espada Larga
 Obj6=753-1000 'Mayal
@@ -1781,11 +1781,11 @@ Obj15=159-1000 'Hacha de bárbaro
 Obj16=129-1000 'Hacha de dos filos
 Obj17=126-1000 'Hacha larga
 Obj18=403-1000 'Espada de Plata
-Obj19=365-1000 'Daga +2
-Obj20=366-1000 'Daga +3
-Obj21=367-1000 'Daga +4
-Obj22=389-1000 'Martillo de Herrero
-obj23=0-0
+Obj19=165-1000 'Daga +1
+Obj20=365-1000 'Daga +2
+Obj21=366-1000 'Daga +3
+Obj22=0-0
+Obj23=0-0
 BackUp=1
 
 #############################################
@@ -1986,12 +1986,12 @@ Alineacion=0
 Comercia=1
 TipoItems=2
 NROITEMS=23
-Obj1=15-1000 'Daga
-Obj2=619-1000 'Daga Envenenada
-Obj3=165-1000 'Daga +1
+Obj1=389-1000 'Martillo de Herrero
+Obj2=15-1000 'Daga
+Obj3=619-1000 'Daga Envenenada
 Obj4=9-1000 'Horquilla
 Obj5=2-1000 'Espada Larga
-Obj6=753-1000 'MAyal
+Obj6=753-1000 'Mayal
 Obj7=19-1000 'Espada de dos manos
 Obj8=401-1000 'Martillo de Guerra
 Obj9=125-1000 'Sable
@@ -2004,11 +2004,11 @@ Obj15=159-1000 'Hacha de bárbaro
 Obj16=129-1000 'Hacha de dos filos
 Obj17=126-1000 'Hacha larga
 Obj18=403-1000 'Espada de Plata
-Obj19=365-1000 'Daga +2
-Obj20=366-1000 'Daga +3
-Obj21=367-1000 'Daga +4
-Obj22=389-1000 'Martillo de Herrero
-obj23=0-0
+Obj19=165-1000 'Daga +1
+Obj20=365-1000 'Daga +2
+Obj21=366-1000 'Daga +3
+Obj22=0-0
+Obj23=0-0
 BackUp=1
 
 #############################################
@@ -2210,9 +2210,9 @@ Alineacion=0
 Comercia=1
 TipoItems=2
 NROITEMS=23
-Obj1=15-1000 'Daga
-Obj2=619-1000 'Daga Envenenada
-Obj3=165-1000 'Daga +1
+Obj1=389-1000 'Martillo de Herrero
+Obj2=15-1000 'Daga
+Obj3=619-1000 'Daga Envenenada
 Obj4=9-1000 'Horquilla
 Obj5=2-1000 'Espada Larga
 Obj6=753-1000 'Mayal
@@ -2228,11 +2228,11 @@ Obj15=159-1000 'Hacha de bárbaro
 Obj16=129-1000 'Hacha de dos filos
 Obj17=126-1000 'Hacha larga
 Obj18=403-1000 'Espada de Plata
-Obj19=365-1000 'Daga +2
-Obj20=366-1000 'Daga +3
-Obj21=367-1000 'Daga +4
-Obj22=389-1000 'Martillo de Herrero
-obj23=0-0
+Obj19=165-1000 'Daga +1
+Obj20=365-1000 'Daga +2
+Obj21=366-1000 'Daga +3
+Obj22=0-0
+Obj23=0-0
 BackUp=1
 
 #############################################
@@ -2480,13 +2480,13 @@ Alineacion=0
 Comercia=1
 TipoItems=2
 'NROITEMS=7 Volver al original en Beta
-NROITEMS=22
-Obj1=15-1000 'Daga
-Obj2=619-1000 'Daga Envenenada
-Obj3=165-1000 'Daga +1
+NROITEMS=23
+Obj1=389-1000 'Martillo de Herrero
+Obj2=15-1000 'Daga
+Obj3=619-1000 'Daga Envenenada
 Obj4=9-1000 'Horquilla
 Obj5=2-1000 'Espada Larga
-Obj6=753-1000 'MAyal
+Obj6=753-1000 'Mayal
 Obj7=19-1000 'Espada de dos manos
 Obj8=401-1000 'Martillo de Guerra
 Obj9=125-1000 'Sable
@@ -2499,11 +2499,11 @@ Obj15=159-1000 'Hacha de bárbaro
 Obj16=129-1000 'Hacha de dos filos
 Obj17=126-1000 'Hacha larga
 Obj18=403-1000 'Espada de Plata
-Obj19=365-1000 'Daga +2
-Obj20=366-1000 'Daga +3
-Obj21=367-1000 'Daga +4
-Obj22=389-1000 'Martillo de Herrero
-obj23=0-0
+Obj19=165-1000 'Daga +1
+Obj20=365-1000 'Daga +2
+Obj21=366-1000 'Daga +3
+Obj22=0-0
+Obj23=0-0
 BackUp=1
 
 #############################################
@@ -2692,9 +2692,9 @@ Alineacion=0
 Comercia=1
 TipoItems=2
 NROITEMS=23
-Obj1=15-1000 'Daga
-Obj2=619-1000 'Daga Envenenada
-Obj3=165-1000 'Daga +1
+Obj1=389-1000 'Martillo de Herrero
+Obj2=15-1000 'Daga
+Obj3=619-1000 'Daga Envenenada
 Obj4=9-1000 'Horquilla
 Obj5=2-1000 'Espada Larga
 Obj6=753-1000 'Mayal
@@ -2710,11 +2710,11 @@ Obj15=159-1000 'Hacha de bárbaro
 Obj16=129-1000 'Hacha de dos filos
 Obj17=126-1000 'Hacha larga
 Obj18=403-1000 'Espada de Plata
-Obj19=365-1000 'Daga +2
-Obj20=366-1000 'Daga +3
-Obj21=367-1000 'Daga +4
-Obj22=389-1000 'Martillo de Herrero
-obj23=0-0
+Obj19=165-1000 'Daga +1
+Obj20=365-1000 'Daga +2
+Obj21=366-1000 'Daga +3
+Obj22=0-0
+Obj23=0-0
 BackUp=1
 
 #############################################
@@ -2924,9 +2924,9 @@ Alineacion=0
 Comercia=1
 TipoItems=2
 NROITEMS=23
-Obj1=15-1000 'Daga
-Obj2=619-1000 'Daga Envenenada
-Obj3=165-1000 'Daga +1
+Obj1=389-1000 'Martillo de Herrero
+Obj2=15-1000 'Daga
+Obj3=619-1000 'Daga Envenenada
 Obj4=9-1000 'Horquilla
 Obj5=2-1000 'Espada Larga
 Obj6=753-1000 'Mayal
@@ -2942,11 +2942,11 @@ Obj15=159-1000 'Hacha de bárbaro
 Obj16=129-1000 'Hacha de dos filos
 Obj17=126-1000 'Hacha larga
 Obj18=403-1000 'Espada de Plata
-Obj19=365-1000 'Daga +2
-Obj20=366-1000 'Daga +3
-Obj21=367-1000 'Daga +4
-Obj22=389-1000 'Martillo de Herrero
-obj23=0-0
+Obj19=165-1000 'Daga +1
+Obj20=365-1000 'Daga +2
+Obj21=366-1000 'Daga +3
+Obj22=0-0
+Obj23=0-0
 BackUp=1
 
 #############################################
@@ -3787,7 +3787,7 @@ Obj12=864-1000 ' Laud magico (Newbie)
 BackUp=1 
 
 ##############################################################
-#####################NPCS NO HOSTILES#########################
+############## NPCS NO HOSTILES - ATACABLES ##################
 ##############################################################
 
 [NPC2]
@@ -3805,7 +3805,7 @@ Domable=450
 Alineacion=0
 Comercia=0
 GiveEXP=10
-GiveGLD=1
+GiveGLD=0
 MinHP=15
 MaxHP=15
 MaxHIT=1
@@ -3832,7 +3832,7 @@ Domable=500
 Alineacion=0
 Comercia=0
 GiveEXP=15
-GiveGLD=3
+GiveGLD=0
 MinHP=35
 MaxHP=35
 MaxHIT=2
@@ -3860,7 +3860,7 @@ Domable=810
 Alineacion=0
 Comercia=0
 GiveEXP=10
-GiveGLD=5
+GiveGLD=0
 MinHP=65
 MaxHP=65
 MaxHIT=5
@@ -3888,7 +3888,7 @@ Domable=450
 Alineacion=1
 Comercia=0
 GiveEXP=10
-GiveGLD=1
+GiveGLD=0
 MinHP=15
 MaxHP=15
 MaxHIT=1
@@ -3928,10 +3928,12 @@ BackUp=0
 Desc=Atacar esta belleza provocará la ira del Rey
 PoderEvacion=5
 
-#############################################
+##############################################################
+############ NPCS NO HOSTILES - NO ATACABLES #################
+##############################################################
 
 [NPC45] 'No atacable
-Name=Espíritu
+Name=Espíritu NO ATACABLE
 NpcType=0
 Desc=¡Huye de aquí mientras puedas!
 Head=514
@@ -3965,7 +3967,7 @@ Domable=0
 Alineacion=0
 Comercia=0
 GiveEXP=10
-GiveGLD=1
+GiveGLD=0
 MinHP=15
 MaxHP=15
 MaxHIT=1
@@ -4006,7 +4008,7 @@ BackUp=0
 
 [NPC67] 'No atacable
 Name=Vaca No atacable
-NpcType=0
+NpcType=0 
 Head=0
 Heading=3
 Body=7
@@ -4029,7 +4031,9 @@ PoderAtaque=5
 PoderEvasion=5
 BackUp=0
 
-#############################################
+##############################################################
+###################### NPCS HOSTILES #########################
+##############################################################
 
 [NPC75]
 Name=Cuervo
@@ -4041,7 +4045,7 @@ Movement=2
 AguaValida=1
 Attackable=1
 ReSpawn=0
-Hostile=0
+Hostile=1
 Domable=1100
 Alineacion=1
 Comercia=0
@@ -4070,7 +4074,7 @@ Movement=2
 AguaValida=0
 Attackable=1
 ReSpawn=0
-Hostile=0
+Hostile=1
 Domable=425
 Alineacion=0
 Comercia=0
@@ -4085,7 +4089,9 @@ PoderAtaque=5
 PoderEvasion=3
 BackUp=0
 
-#############################################
+##############################################################
+############ NPCS NO HOSTILES - NO ATACABLES #################
+##############################################################
 
 [NPC77]
 Name=Rata
@@ -4095,7 +4101,7 @@ Heading=3
 Body=71
 Movement=2
 AguaValida=0
-Attackable=1
+Attackable=0
 ReSpawn=0
 Hostile=0
 Domable=700
@@ -4124,7 +4130,7 @@ Heading=3
 Body=73
 Movement=2
 AguaValida=0
-Attackable=1
+Attackable=0
 ReSpawn=0
 Hostile=0
 Domable=2010
@@ -4151,7 +4157,7 @@ Heading=3
 Body=74
 Movement=2
 AguaValida=0
-Attackable=1
+Attackable=0
 ReSpawn=0
 Hostile=0
 Domable=2010
@@ -4178,7 +4184,7 @@ Heading=3
 Body=143
 Movement=2
 AguaValida=1
-Attackable=1
+Attackable=0
 ReSpawn=0
 Hostile=0
 Domable=0
@@ -4207,7 +4213,7 @@ Heading=3
 Body=144
 Movement=2
 AguaValida=1
-Attackable=1
+Attackable=0
 ReSpawn=0
 Hostile=0
 Domable=0
@@ -4267,7 +4273,7 @@ Heading=3
 Body=59
 Movement=2
 AguaValida=0
-Attackable=1
+Attackable=0
 ReSpawn=0
 Hostile=0
 Domable=1200
@@ -4284,10 +4290,12 @@ PoderAtaque=25
 PoderEvasion=160
 BackUp=0
 
-#############################################
+##############################################################
+################# NPCS PARA INVOCACIÓN #######################
+##############################################################
 
-[NPC92] 'NO RESPAWN (para el hechizo Invocación)
-Name=Elemental de Agua NO RESPAWN (para el hechizo Invocación)
+[NPC92] 'NO RESPAWN
+Name=Elemental de Agua
 NpcType=0
 Head=0
 Heading=3
@@ -4313,7 +4321,7 @@ BackUp=0
 
 #############################################
 
-[NPC93] 'NO RESPAWN (para el hechizo Invocación)
+[NPC93] 'NO RESPAWN
 Name=Elemental de Fuego
 NpcType=0
 Head=0
@@ -4342,7 +4350,7 @@ BackUp=0
 
 #############################################
 
-[NPC94] 'NO RESPAWN (para el hechizo Invocación)
+[NPC94] 'NO RESPAWN
 Name=Elemental de Tierra
 NpcType=0
 Head=0
@@ -4369,9 +4377,16 @@ LanzaSpells=1
 Sp1=9
 BackUp=0
 
-#############################################
+##############################################################
+###################### NPCS HOSTILES #########################
+##############################################################
+'Significados de Snds
+'Snd1=95 -> cuando ATACA el NPC
+'Snd2=96 -> cuando recibe DAÑO el NPC 
+'Snd3=97 -> cuando MUERE el NPC
+##############################################################
 
-[NPC95]
+[NPC95] 'Para domesticar
 Name=Jabalí
 NpcType=0
 Head=0
@@ -4379,9 +4394,9 @@ Heading=3
 Body=150
 Movement=2
 AguaValida=0
-Attackable=1
+Attackable=0
 ReSpawn=0
-Hostile=1
+Hostile=0
 Domable=2010
 Alineacion=1
 Comercia=0
@@ -4424,9 +4439,6 @@ PoderEvasion=45
 BackUp=0
 
 ##############################################################
-#######################NPCS HOSTILES##########################
-##############################################################
-
 
 [NPC97]
 Name=Pato
@@ -4454,20 +4466,18 @@ PoderEvasion=10
 NROEXP=2
 EXP1=Cuak!
 EXP2=Cuak Cuak!
-Snd1=95
+Snd1=16
 Snd2=95
-Snd3=96 'duplicado
+Snd3=96
 BackUp=0
 NROITEMS=5
-Drop1=12-1  ' Oro
-Drop2=26-1  ' Pollo
-Drop3=26-2  ' Pollo
-Drop4=9-1   ' Horquilla
+Drop1=12-1   ' Oro
+Drop2=26-1   ' Pollo
+Drop3=26-2   ' Pollo
+Drop4=9-1    ' Horquilla
 Drop5=12-100 ' Oro
 
 #############################################
-
-
 
 [NPC500]
 Name=Murciélago
@@ -4493,13 +4503,16 @@ DEF=0
 DefM=3
 PoderAtaque=30
 PoderEvasion=10
+Snd1=16
+Snd2=47
+Snd3=47
 BackUp=0
 NROITEMS=5
 Drop1=12-1   ' Oro
 Drop2=166-1  ' Posión violeta
 Drop3=200-1  ' Antídoto
-Drop4=202-1  ' toxina
-Drop5=12-100 ' Oro
+Drop4=12-100 ' Oro
+Drop5=202-1  ' toxina
 
 ############################################
 
@@ -4528,7 +4541,7 @@ PoderAtaque=80
 PoderEvasion=25
 Snd1=35
 Snd2=9 
-Snd3=9 'Duplicado
+Snd3=137
 BackUp=0
 NROITEMS=3
 Drop1=414-1  'Piel de Lobo
@@ -4562,15 +4575,15 @@ MinHIT=4
 DEF=20
 PoderAtaque=100
 PoderEvasion=20
-Snd1=174 'No existe
+Snd1=162
 Snd2=33
-Snd3=163
+Snd3=164
 BackUp=0
 NROITEMS=5
-Drop1=45-1 'Ropa de Clan
-Drop2=38-7 'Pociones Rojas
-Drop3=36-5 'Posiones Amarillas
-Drop4=39-2 'Pociones Verdes
+Drop1=45-1    'Ropa de Clan
+Drop2=38-7    'Pociones Rojas
+Drop3=36-5    'Posiones Amarillas
+Drop4=39-2    'Pociones Verdes
 Drop5=12-1000 'Oro
 
 ############################################
@@ -4598,12 +4611,15 @@ MinHIT=1
 DEF=10
 PoderAtaque=30
 PoderEvasion=30
+Snd1=10
+Snd2=149
+Snd3=163
 BackUp=0
 NROITEMS=5
 Drop1=38-1    'Pociones Rojas
 Drop2=36-2    'Posiones Amarillas
-Drop3=363-1   'Ataque de Hambre
-Drop4=2-2     'Espada larga
+Drop3=2-2     'Espada larga
+Drop4=363-1   'Ataque de Hambre
 Drop5=12-1000 'Oro
 
 ############################################
@@ -4631,15 +4647,16 @@ MinHIT=1
 DEF=0
 PoderAtaque=10
 PoderEvasion=0
-Snd1=103 'Duplicado
+Snd1=103
 Snd2=103
-Snd3=103 'Duplicado
+Snd3=127
 BackUp=0
+Veneno=1
 NROITEMS=5
-Drop1=166-1 'Posión violeta
-Drop2=38-1  'Pociones Rojas
-Drop3=200-1 'Antídoto Mágico
-Drop4=202-1 'Toxina
+Drop1=12-1    'Posión violeta
+Drop2=38-1    'Pociones Rojas
+Drop3=200-1   'Antídoto Mágico
+Drop4=202-1   'Toxina
 Drop5=12-1000 'Oro
 
 ############################################
@@ -4667,7 +4684,9 @@ MinHIT=4
 DEF=15
 PoderAtaque=60
 PoderEvasion=40
-Snd3=142
+Snd1=16
+Snd2=142
+Snd3=161
 BackUp=0
 NROITEMS=5
 Drop1=867-1 'Túnica de gnomo
@@ -4701,7 +4720,9 @@ MinHIT=1
 DEF=0
 PoderAtaque=5
 PoderEvasion=3
-SND3=67
+Snd1=16
+Snd2=67
+Snd3=67
 BackUp=0
 NROITEMS=5 
 Drop1=26-1   ' Pollo
@@ -4740,9 +4761,9 @@ Snd2=33
 Snd3=164
 BackUp=0
 NROITEMS=5
-Drop1=35-1 'Vestimentas comunes
-Drop2=38-7 'Pociones Rojas
-Drop3=37-5 'Pociones Azules
+Drop1=35-1  'Vestimentas comunes
+Drop2=38-7  'Pociones Rojas
+Drop3=37-5  'Pociones Azules
 Drop4=39-10 'Pociones Verdes
 Drop5=395-1 'Llamado Nigromante
 
@@ -4771,6 +4792,9 @@ MinHIT=8
 DEF=19
 PoderAtaque=60
 PoderEvasion=50
+Snd1=10
+Snd2=149
+Snd3=163
 BackUp=0
 NROITEMS=5
 Drop1=38-10 'Pociones Rojas
@@ -4805,7 +4829,9 @@ GolpeExacto=1
 DEF=50
 PoderAtaque=380
 PoderEvasion=250
-Snd3=160
+Snd1=140
+Snd2=31
+Snd3=175
 BackUp=0
 NROITEMS=5
 Drop1=12-2500 'Oro
@@ -4841,6 +4867,9 @@ PoderAtaque=150
 PoderEvasion=70
 Veneno=1
 BackUp=0
+Snd1=16
+Snd2=126
+Snd3=28
 NROITEMS=5
 Drop1=12-175 'Oro
 Drop2=38-30  'Pociones Rojas
@@ -4874,7 +4903,7 @@ DEF=10
 DEFm=15
 PoderAtaque=200
 PoderEvasion=210
-Snd1=78 'Duplicado
+Snd1=139
 Snd2=78
 Snd3=156
 BackUp=0
@@ -4941,8 +4970,8 @@ DEF=30
 DEFm=10
 PoderAtaque=260
 PoderEvasion=245
-snd1=78 'Duplicado
-snd2=78
+Snd1=139
+Snd2=78
 Snd3=156
 BackUp=0
 NROITEMS=5
@@ -4978,9 +5007,10 @@ DEF=0
 DEFm=50
 PoderAtaque=300
 PoderEvasion=150
-Snd1=103 'Duplicado
+Snd1=16
 Snd2=103
-Snd3=103 'Triplicado
+Snd3=127
+Veneno=1
 BackUp=0
 NROITEMS=5
 Drop1=12-3000 'Oro
@@ -5015,16 +5045,16 @@ DEF=10
 DEFm=10
 PoderAtaque=160
 PoderEvasion=70
-Snd1=84
-Snd2=73
-Snd3=83
+Snd1=167
+Snd2=210
+Snd3=171
 BackUp=0
 NROITEMS=5
-Drop1=12-175 'Oro
-Drop2=38-30  'Poción Roja
+Drop1=12-175   'Oro
+Drop2=38-30    'Poción Roja
 Drop3=158-1000 'Bananas
-Drop4=480-310 'Flechas
-Drop5=697-2  'Anillo Mágico
+Drop4=480-310  'Flechas
+Drop5=697-2    'Anillo Mágico
 
 ############################################
 
@@ -5051,6 +5081,9 @@ MinHIT=4
 DEF=15
 PoderAtaque=50
 PoderEvasion=40
+Snd1=16
+Snd2=142
+Snd3=161
 BackUp=0
 PoderEvacion=40
 
@@ -5061,7 +5094,7 @@ Name=Djinn de Viento
 NpcType=0
 Heading=3
 Body=215
-Movement=10
+Movement=3
 AguaValida=1
 Attackable=1
 ReSpawn=0
@@ -5081,6 +5114,9 @@ PoderEvasion=250
 LanzaSpells=2
 Sp1=9
 Sp2=23
+Snd1=10
+Snd2=149
+Snd3=19
 BackUp=0
 NROITEMS=5
 Drop1=12-1200 'Oro
@@ -5088,6 +5124,7 @@ Drop2=38-250  'Pociones rojas
 Drop3=37-175  'Pociones Azules
 Drop4=206-1   'Paralizar
 Drop5=531-1   'Descarga Eléctrica
+PoderEvacion=250
 
 ############################################
 
@@ -5117,8 +5154,8 @@ PoderEvasion=250
 LanzaSpells=2
 Sp1=9
 Sp2=15
-Snd1=159 'Duplicado
-Snd2=159 'Triplicado
+Snd1=10
+Snd2=31
 Snd3=159
 BackUp=0
 NROITEMS=5
@@ -5155,6 +5192,7 @@ DEF=0
 PoderAtaque=150
 PoderEvasion=70
 Veneno=1
+Snd1=16
 BackUp=0
 NROITEMS=5
 Drop1=12-175 'Oro
@@ -5189,6 +5227,9 @@ MinHIT=55
 DEF=25
 PoderAtaque=130
 PoderEvasion=100
+Snd1=10
+Snd2=149
+Snd3=163
 BackUp=0
 
 ############################################
@@ -5216,8 +5257,8 @@ MinHIT=30
 DEF=0
 PoderAtaque=700
 PoderEvasion=45
-Snd1=69
-Snd2=69
+Snd1=16
+Snd2=70
 Snd3=69
 BackUp=0
 NROITEMS=5
@@ -5252,6 +5293,9 @@ MinHIT=5
 DEF=30
 PoderAtaque=100
 PoderEvasion=75
+Snd1=168
+Snd2=138
+Snd3=139
 BackUp=0
 NROITEMS=5
 Drop1=12-114 'Oro
@@ -5267,14 +5311,14 @@ Name=Orco Real
 NpcType=0
 Head=0
 Heading=3
-Body=185
-Movement=5
+Body=187
+Movement=3
 AguaValida=0
 Attackable=1
 ReSpawn=0
 Hostile=1
 Domable=0
-Alineacion=0
+Alineacion=-1
 Comercia=0
 GiveEXP=395
 GiveGLD=44
@@ -5285,8 +5329,8 @@ MinHIT=5
 DEF=30
 PoderAtaque=100
 PoderEvasion=75
-Snd1=33
-Snd2=159
+Snd1=168
+Snd2=138
 Snd3=139
 NROITEMS=5
 Drop1=3-1   'Hacha
@@ -5322,6 +5366,9 @@ MinHIT=75
 DEF=30
 PoderAtaque=250
 PoderEvasion=200
+Snd1=168
+Snd2=138
+Snd3=139
 NROITEMS=5
 Drop1=183-1 'Llave Fuerte
 Drop2=183-1 'Llave Fuerte
@@ -5355,9 +5402,9 @@ MinHIT=4
 DEF=0
 PoderAtaque=25
 PoderEvasion=160
-Snd1=53 'Duplicado
+Snd1=16
 Snd2=53
-Snd3=53 'Triplicado
+Snd3=53
 BackUp=0
 NROITEMS=5
 Drop1=12-30  'Oro
@@ -5391,6 +5438,9 @@ MinHIT=75
 DEF=10
 PoderAtaque=200
 PoderEvasion=150
+Snd1=16
+Snd2=126
+Snd3=28
 Veneno=1
 NROITEMS=5
 Drop1=174-1 'Llave Catacumbas de Ulla
@@ -5458,15 +5508,15 @@ MinHIT=5
 DEF=0
 PoderAtaque=30
 PoderEvasion=0
-Snd1=103 'Duplicado
+Snd1=16
 Snd2=103
-Snd3=103 'Triplicado
+Snd3=127
 BackUp=0
 NROITEMS=5
-Drop1=166-1 'Posión violeta
-Drop2=38-5  'Pociones Rojas
-Drop3=200-1 'Antídoto Mágico
-Drop4=202-1 'Toxina
+Drop1=166-1   'Posión violeta
+Drop2=38-5    'Pociones Rojas
+Drop3=200-1   'Antídoto Mágico
+Drop4=202-1   'Toxina
 Drop5=12-1000 'Oro
 
 
@@ -5478,7 +5528,7 @@ NpcType=0
 Head=0
 Heading=3
 Body=51
-Movement=2
+Movement=3
 AguaValida=0
 Attackable=1
 ReSpawn=0
@@ -5497,12 +5547,15 @@ DefM=3
 PoderAtaque=30
 PoderEvasion=10
 Veneno=1
+Snd1=16
+Snd2=126
+Snd3=28
 BackUp=0
 NROITEMS=5
-Drop1=166-1 'Posión violeta
-Drop2=38-5  'Pociones Rojas
-Drop3=200-1 'Antídoto Mágico
-Drop4=202-1 'Toxina
+Drop1=166-1   'Posión violeta
+Drop2=38-5    'Pociones Rojas
+Drop3=200-1   'Antídoto Mágico
+Drop4=202-1   'Toxina
 Drop5=12-1000 'Oro
 PoderEvacion=10
 
@@ -5531,7 +5584,9 @@ MinHIT=15
 DEF=0
 PoderAtaque=70
 PoderEvasion=50
-Snd3=157
+Snd1=10
+Snd2=157
+Snd3=155
 BackUp=0
 NROITEMS=5
 Drop1=12-50  'Oro
@@ -5565,14 +5620,16 @@ MinHIT=15
 DEF=0
 PoderAtaque=200
 PoderEvasion=200
+Snd1=10
+Snd2=157
 Snd3=155
 BackUp=0
 NROITEMS=5
 Drop1=12-200 'Oro
-Drop2=365-2 'Daga +2
-Drop3=366-1 'Daga +3
-Drop4=367-1 'Daga +4
-Drop5=356-1 'Armadura de las Sombras
+Drop2=365-2  'Daga +2
+Drop3=366-1  'Daga +3
+Drop4=367-1  'Daga +4
+Drop5=356-1  'Armadura de las Sombras
 
 ############################################
 
@@ -5598,12 +5655,15 @@ MinHIT=55
 DEF=0
 PoderAtaque=230
 PoderEvasion=60
+Snd1=16
+Snd2=30
+Snd3=160
 BackUp=0
 NROITEMS=5
-Drop1=415-1 'Piel de Oso Pardo
-Drop2=416-2 'Piel de Oso Pardo
-Drop3=890-1 'Armadura de cuero de oso pardo (H/E/EO)
-Drop4=891-1 'Armadura de cuero de oso pardo (H/E/EO-M)
+Drop1=415-1  'Piel de Oso Pardo
+Drop2=415-2  'Piel de Oso Pardo
+Drop3=890-1  'Armadura de cuero de oso pardo (H/E/EO)
+Drop4=891-1  'Armadura de cuero de oso pardo (H/E/EO-M)
 Drop5=1003-1 'Casco de Oso
 
 ############################################
@@ -5632,14 +5692,16 @@ DEF=2
 DEFm=3
 PoderAtaque=20
 PoderEvasion=25
-SND3=62
+Snd1=10
+Snd2=62
+Snd3=61
 BackUp=0
 NROITEMS=5
-Drop1=166-1 'Posión violeta
-Drop2=38-5  'Pociones Rojas
-Drop3=200-1 'Antídoto Mágico
+Drop1=166-1  'Posión violeta
+Drop2=38-5   'Pociones Rojas
+Drop3=200-1  'Antídoto Mágico
 Drop4=1001-1 'Casco de Aguila 
-Drop5=202-1 'Toxina
+Drop5=202-1  'Toxina
 
 
 ############################################
@@ -5667,6 +5729,7 @@ MinHIT=50
 DEF=5
 PoderAtaque=150
 PoderEvasion=100
+Snd1=16
 BackUp=0
 NROITEMS=5
 Drop1=12-100  'Oro
@@ -5692,7 +5755,7 @@ Domable=425
 Alineacion=2
 Comercia=0
 GiveEXP=5
-GiveGLD=100
+GiveGLD=1
 MinHP=5
 MaxHP=5
 MaxHIT=1
@@ -5700,12 +5763,13 @@ MinHIT=1
 DEF=0
 PoderAtaque=5
 PoderEvasion=3
+Snd1=16
 BackUp=0
 NROITEMS=5
-Drop1=166-1 'Posión violeta
-Drop2=38-5  'Pociones Rojas
-Drop3=200-1 'Antídoto Mágico
-Drop4=202-1 'Toxina
+Drop1=166-1  'Posión violeta
+Drop2=38-5   'Pociones Rojas
+Drop3=200-1  'Antídoto Mágico
+Drop4=202-1  'Toxina
 Drop5=12-500 'Oro
 
 ############################################
@@ -5733,17 +5797,19 @@ MinHIT=2
 DEF=0
 PoderAtaque=10
 PoderEvasion=20
+Snd1=16
+Snd2=47
 Snd3=47
 NROEXP=2
 EXP1=Crick Crick
 EXP2=Clir chuik
-BackUp=0
 NROITEMS=5
-Drop1=12-5 'Oro
-Drop2=28-2 'Queso
-Drop3=38-5 'Pociones Rojas
-Drop4=534-10 'Odre Vacía
+Drop1=12-1   'Oro
+Drop2=28-1   'Queso
+Drop3=38-1   'Pociones Rojas
+Drop4=534-1  'Odre Vacía
 Drop5=12-500 'Oro
+BackUp=0
 
 ############################################
 
@@ -5770,12 +5836,13 @@ MinHIT=45
 DEF=0
 PoderAtaque=350
 PoderEvasion=200
+Snd1=16
 BackUp=0
 NROITEMS=5
-Drop1=12-360 'Oro
-Drop2=38-50  'Pociones Rojas
-Drop3=37-100 'Pociones Azules
-Drop4=205-1  'Proyectil Etereo
+Drop1=12-360   'Oro
+Drop2=38-50    'Pociones Rojas
+Drop3=37-100   'Pociones Azules
+Drop4=205-1    'Proyectil Etereo
 Drop5=12-10000 'Oro
 
 ############################################
@@ -5803,15 +5870,15 @@ MinHIT=65
 DEF=0
 PoderAtaque=250
 PoderEvasion=65
-Snd1=177 'Rehacer
-Snd2=178 'Rehacer
-Snd3=179 'Rehacer
+Snd1=167
+Snd2=30
+Snd3=160
 BackUp=0
 NROITEMS=5
-Drop1=415-1 'Piel de Oso Pardo
-Drop2=416-2 'Piel de Oso Pardo
-Drop3=890-1 'Armadura de cuero de oso pardo (H/E/EO)
-Drop4=891-1 'Armadura de cuero de oso pardo (H/E/EO-M)
+Drop1=415-1  'Piel de Oso Pardo
+Drop2=415-2  'Piel de Oso Pardo
+Drop3=890-1  'Armadura de cuero de oso pardo (H/E/EO)
+Drop4=891-1  'Armadura de cuero de oso pardo (H/E/EO-M)
 Drop5=1003-1 'Casco de Oso
 
 ############################################
@@ -5839,12 +5906,13 @@ MinHIT=35
 DEF=0
 PoderAtaque=100
 PoderEvasion=45
+Snd1=16
 BackUp=0
 NROITEMS=5
-Drop1=404-1 'Escudo de Tortuga
+Drop1=404-1  'Escudo de Tortuga
 Drop2=12-175 'Oro
-Drop3=38-20 'Pociones Rojas
-Drop4=203-1 'Aura Sanadora Avanzada
+Drop3=38-20  'Pociones Rojas
+Drop4=203-1  'Aura Sanadora Avanzada
 Drop5=36-100 'Pociones amarilla
 
 ############################################
@@ -5872,9 +5940,9 @@ MinHIT=8
 DEF=0
 PoderAtaque=80
 PoderEvasion=70
-Snd1=186 'Rehacer
-Snd2=185 'Rehacer
-Snd3=161 'Rehacer
+Snd1=16
+Snd2=142
+Snd3=161
 LanzaSpells=1
 Sp1=6
 BackUp=0
@@ -5910,9 +5978,9 @@ MinHIT=88
 DEF=10
 PoderAtaque=260
 PoderEvasion=230
-snd1=78 'Duplicado
+snd1=10
 snd2=78
-snd3=78 'Duplicado
+snd3=139
 BackUp=0
 NROITEMS=5
 Drop1=12-512 'Oro
@@ -5946,12 +6014,12 @@ MinHIT=1000
 DEF=0
 PoderAtaque=400
 PoderEvasion=320
+Snd1=30
+Snd2=31
+Snd3=32
 LanzaSpells=2
 Sp1=15
 Sp2=25
-SND1=30
-SND2=31
-SND3=32
 AfectaParalisis=1
 BackUp=0
 NROITEMS=5
@@ -5986,16 +6054,16 @@ MinHIT=75
 DEF=0
 PoderAtaque=230
 PoderEvasion=220
-Snd1=100
-Snd2=159
-Snd3=159
+Snd1=10
+Snd2=99
+Snd3=100
 BackUp=0
 NROITEMS=5
-Drop1=12-6000 'Oro
+Drop1=12-6000  'Oro
 Drop2=12-10000 'Oro
-Drop3=126-1 'Hacha Larga de Guerra
-Drop4=129-3 'Hacha Doble Filo
-Drop5=495-1 'Armadura Escarlata.
+Drop3=126-1    'Hacha Larga de Guerra
+Drop4=129-3    'Hacha Doble Filo
+Drop5=495-1    'Armadura Escarlata.
 
 ############################################
 
@@ -6023,7 +6091,8 @@ DEF=0
 PoderAtaque=10
 PoderEvasion=10
 Snd1=56
-Snd3=57
+Snd2=57
+Snd3=68 'Mejorar
 BackUp=0
 NROITEMS=5
 Drop1=12-50 'Oro
@@ -6057,9 +6126,9 @@ MinHIT=65
 DEF=0
 PoderAtaque=250
 PoderEvasion=65
-Snd1=176 'Rehacer
-Snd2=137 'Rehacer
-Snd3=183 'Rehacer
+Snd1=35
+Snd2=9
+Snd3=137
 BackUp=0 
 NROITEMS=5
 Drop1=12-100 'Oro
@@ -6093,9 +6162,9 @@ MinHIT=23
 DEF=20
 PoderAtaque=100
 PoderEvasion=20
-Snd1=33
+Snd1=162
 Snd2=33
-Snd3=33
+Snd3=164
 BackUp=0
 
 ############################################
@@ -6124,13 +6193,16 @@ DEF=0
 PoderAtaque=150
 PoderEvasion=70
 Veneno=1
+Snd1=16
+Snd2=126
+Snd3=28
 BackUp=0
 NROITEMS=5
 Drop1=12-175 'Oro
-Drop2=38-25 'Pociones Rojas
-Drop3=36-15 'Poción Amarilla
-Drop4=39-20 'Poción Verde
-Drop5=159-5 'Hachas de Bárbaro
+Drop2=38-25  'Pociones Rojas
+Drop3=36-15  'Poción Amarilla
+Drop4=39-20  'Poción Verde
+Drop5=159-5  'Hachas de Bárbaro
 
 ############################################
 
@@ -6140,14 +6212,14 @@ NpcType=0
 Head=0
 Heading=3
 Body=99
-Movement=10
+Movement=3
 AguaValida=1
 TierraInvalida=1
 Attackable=1
 ReSpawn=0
 Hostile=1
 Domable=0
-Alineacion=2
+Alineacion=1
 Comercia=0
 GiveEXP=8500
 GiveGLD=100
@@ -6158,7 +6230,7 @@ MinHIT=60
 DEF=0
 PoderAtaque=220
 PoderEvasion=180
-Snd1=59 'Rehacer
+Snd1=162
 Snd2=59
 Snd3=156
 BackUp=0
@@ -6168,6 +6240,7 @@ Drop2=36-30   'Poción Amarilla
 Drop3=39-30   'Poción Verde
 Drop4=537-1   'Invocar Elemental de Agua
 Drop5=496-1   'Armadura de las Ciénagas
+PoderEvacion=180
 
 ############################################
 
@@ -6196,9 +6269,9 @@ PoderAtaque=150
 PoderEvasion=180
 LanzaSpells=1
 Sp1=8
-Snd1=8
-Snd2=33
-Snd3=171
+Snd1=16
+Snd2=168
+Snd3=138
 BackUp=0
 NROITEMS=5
 Drop1=12-500 'Oro
@@ -6232,9 +6305,9 @@ MinHIT=75
 DEF=30
 PoderAtaque=200
 PoderEvasion=250
-snd1=118 'Duplicado
-snd2=118
-snd3=158
+Snd1=1
+Snd2=118
+Snd3=158
 LanzaSpells=3
 Sp1=8
 Sp2=9
@@ -6272,7 +6345,9 @@ MinHIT=75
 DEF=30
 PoderAtaque=200
 PoderEvasion=150
-snd3=75
+Snd1=99
+Snd2=173
+Snd3=63
 LanzaSpells=4
 Sp1=9
 Sp2=15
@@ -6311,7 +6386,7 @@ MinHIT=300
 DEF=30
 PoderAtaque=300
 PoderEvasion=50
-Snd1=79 'Duplicado
+Snd1=10
 Snd2=79
 Snd3=89
 BackUp=0
@@ -6347,8 +6422,8 @@ MinHIT=125
 DEF=20
 PoderAtaque=220
 PoderEvasion=160
-Snd1=145
-Snd2=145
+Snd1=144
+Snd2=72
 Snd3=145
 LanzaSpells=3
 Sp1=15
@@ -6370,7 +6445,7 @@ NpcType=0
 Head=0
 Heading=3
 Body=149
-Movement=10
+Movement=2
 AguaValida=0
 Attackable=1
 ReSpawn=0
@@ -6387,7 +6462,7 @@ MinHIT=120
 DEF=30
 PoderAtaque=220
 PoderEvasion=190
-Snd1=33
+Snd1=10
 Snd2=33
 Snd3=168
 BackUp=0
@@ -6424,7 +6499,7 @@ MinHIT=200
 DEF=30
 PoderAtaque=170
 PoderEvasion=100
-Snd1=33
+Snd1=10
 Snd2=33
 Snd3=210
 BackUp=0
@@ -6460,6 +6535,9 @@ MinHIT=5
 DEF=5
 PoderAtaque=45
 PoderEvasion=50
+Snd1=10
+Snd2=96
+Snd3=125
 BackUp=0
 NROITEMS=5
 Drop1=12-15  'Oro
@@ -6476,7 +6554,7 @@ NpcType=0
 Head=0
 Heading=3
 Body=150
-Movement=2
+Movement=3
 AguaValida=0
 Attackable=1
 ReSpawn=0
@@ -6493,7 +6571,7 @@ MinHIT=65
 DEF=0
 PoderAtaque=130
 PoderEvasion=70
-Snd1=98
+Snd1=16
 Snd2=98
 Snd3=4
 BackUp=0
@@ -6504,6 +6582,8 @@ Drop3=38-20  'Pociones Rojas
 Drop4=12-250 'Oro
 Drop5=12-1000'Oro
 
+############################################
+############ DUNGEON MORGOLOCK #############
 ############################################
 
 [NPC558]
@@ -6640,6 +6720,8 @@ PoderEvasion=300
 BackUp=0
 
 ############################################
+########### NPC PARA ENTRENADOR ############
+############################################
 
 [NPC564] 'NO RESPAWN (npc para entrenador)
 Name=Escorpión Invocado
@@ -6665,6 +6747,9 @@ DEF=0
 PoderAtaque=30
 PoderEvasion=10
 Veneno=1
+Snd1=16
+Snd2=126
+Snd3=28
 BackUp=0
 PoderEvacion=10
 
@@ -6693,9 +6778,9 @@ MinHIT=1
 DEF=0
 PoderAtaque=10
 PoderEvasion=0
-Snd1=103
+Snd1=16
 Snd2=103
-Snd3=103
+Snd3=127
 BackUp=0
 
 ############################################
@@ -6723,6 +6808,7 @@ MinHIT=1
 DEF=0
 PoderAtaque=15
 PoderEvasion=10
+Snd1=16
 BackUp=0
 
 #############################################
@@ -6750,8 +6836,8 @@ MinHIT=2
 DEF=0
 PoderAtaque=90
 PoderEvasion=80
-Snd1=184
-Snd2=185
+Snd1=16
+Snd2=142
 Snd3=161
 LanzaSpells=3
 Sp1=2
@@ -6791,16 +6877,16 @@ MinHIT=200
 DEF=0
 PoderAtaque=200
 PoderEvasion=150
-Snd1=206
+Snd1=18
 Snd2=206
-Snd3=172
+Snd3=121
 BackUp=0
 NROITEMS=5
 Drop1=12-1500 'Oro
-Drop2=922-1 'Traje de Capitan Piata
-Drop3=474-1 'Barca
-Drop4=475-1 'Galera
-Drop5=476-1 'Galeón
+Drop2=922-1   'Traje de Capitán Piata
+Drop3=474-1   'Barca
+Drop4=475-1   'Galera
+Drop5=476-1   'Galeón
 
 ############################################
 
@@ -6830,6 +6916,9 @@ PoderAtaque=300
 PoderEvasion=450
 LanzaSpells=1
 Sp1=15
+Snd1=10
+Snd2=149
+Snd2=19
 BackUp=0
 NROITEMS=5
 Drop1=966-2   'Alifafe de Pirata
@@ -6837,7 +6926,6 @@ Drop2=125-1   'Sable
 Drop3=12-3500 'Oro
 Drop4=474-1   'Barca
 Drop5=475-1   'Galera
-
 
 ############################################
 
@@ -6864,9 +6952,9 @@ MinHIT=65
 DEF=0
 PoderAtaque=250
 PoderEvasion=65
-Snd1=177
-Snd2=178
-Snd3=179
+Snd1=167
+Snd2=30
+Snd3=160
 BackUp=0
 NROITEMS=5
 Drop1=416-1
@@ -6877,59 +6965,56 @@ Drop5=479-1
 PoderEvacion=65
 
 ############################################
-###########NPC disponibles###############
-############################################
 
 [NPC571]
-Name=Disponible
-NpcType=10
-Head=301
+Name=El Cantor Ciego
+NpcType=0
+Desc=Sus versos no buscan aplausos, sino tu alma. Un bardo maldito que desafina la muerte.
+Head=74
 Heading=3
-Body=110
-Movement=23
+Body=136
+Movement=3
 AguaValida=0
 Attackable=1
-ReSpawn=1
+ReSpawn=0
 Hostile=1
 Domable=0
 Alineacion=2
 Comercia=0
-GiveEXP=5000
-GiveGLD=5000
-MinHP=500
-MaxHP=500
-MaxHIT=150
-MinHIT=100
-DEF=10
-PoderAtaque=350
-PoderEvasion=220
-'Desc=Caza
-NROEXP=3
-EXP1=TKB!!!
-EXP2=Manko!!!
-EXP3=PT!!!
+GiveEXP=11500
+GiveGLD=1200
+MinHP=8500
+MaxHP=8500
+MaxHIT=180
+MinHIT=90
+DEF=25
+DEFm=35
+PoderAtaque=240
+PoderEvasion=190
 LanzaSpells=2
-Sp1=37
-Sp2=44
+Sp1=39
+Sp2=36
+Snd1=99
+Snd2=173
+Snd3=164
+AfectaParalisis=1
 BackUp=0
 NROITEMS=5
-Drop1=480-20 'Flechas
-Drop2=551-200 'Flechas +1
-Drop3=479-3   'Arcos Compuestos
-Drop4=648-1  'Armadura de Cazador
-Drop5=665-6   'Arcos de Cazador
+Drop1=12-2500 ' Oro
+Drop2=696-1   ' Laúd Mágico
+Drop3=37-50   ' Poción Azul
+Drop4=657-1   ' Quitar la Turbación
+Drop5=1050-1  ' Flauta Élfica
 
 ############################################
-###########Fin NPC disponibles###############
-############################################
-
 
 [NPC572]
 Name=Mago Envenenado
+Desc=Te envenenaré el alma!!!
 Head=506
 Body=309
 Heading=3
-Movement=10
+Movement=2
 Comercia=0
 Hostile=1
 Attackable=1
@@ -6944,11 +7029,14 @@ PoderAtaque=200
 Alineacion=0
 Domable=0
 ReSpawn=0
-NROITEMS=5
 LanzaSpells=3
-SP1=15
-SP2=4
-SP3=28
+SP1=4  'Toxina
+SP2=15 'Tormenta de Fuego
+SP3=13 'Terrible hambre de Igôr
+Snd1=103
+Snd2=173
+Snd3=164
+NROITEMS=5
 Drop1=12-1500 'Oro
 Drop2=659-1   'Baston Nudoso
 Drop3=524-2   'Túnica Roja Especial (E/G)
@@ -6981,17 +7069,17 @@ MinHIT=1
 DEF=0
 PoderAtaque=500
 PoderEvasion=10
-Snd1=13
+Snd1=10
 Snd2=13
-Snd3=13
+Snd3=121
 Veneno=1
 BackUp=0
 NROITEMS=5
-Drop1=58-25 'Leña
-Drop2=136-11 'Ramitas
-Drop3=1006-10 'Leña élfica
-Drop4=960-1 'Ropa de Leñador
-Drop5=696-1 'Laúd Mágico
+Drop1=58-25   'Leña
+Drop2=136-11  'Ramitas
+Drop3=1006-100'Leña élfica
+Drop4=960-1   'Ropa de Leñador
+Drop5=696-1   'Laúd Mágico
 ############################################
 
 [NPC574] 'Ent Movimiento normal
@@ -7018,9 +7106,9 @@ MinHIT=85
 DEF=0
 PoderAtaque=100
 PoderEvasion=100
-Snd1=13
+Snd1=10
 Snd2=42
-Snd3=42
+Snd3=121
 Veneno=1
 BackUp=0
 NROITEMS=5
@@ -7055,17 +7143,17 @@ MinHIT=150
 DEF=0
 PoderAtaque=100
 PoderEvasion=100
-Snd1=13
+Snd1=10
 Snd2=13
-Snd3=13
+Snd3=121
 Veneno=1
 BackUp=0
 NROITEMS=5
-Drop1=58-50    'Leña
+Drop1=58-50   'Leña
 Drop2=1006-80 'Leña Elfica
-Drop3=696-1    'Laúd Mágico
-Drop4=1050-1   'Flauta Elfica 
-Drop5=208-1    'flauta Mágica
+Drop3=696-1   'Laúd Mágico
+Drop4=1050-1  'Flauta Elfica 
+Drop5=208-1   'flauta Mágica
 
 ############################################
 
@@ -7092,18 +7180,18 @@ MinHIT=1
 DEF=0
 PoderAtaque=500
 PoderEvasion=10
-Snd1=13
+Snd1=10
 Snd2=13
-Snd3=13
+Snd3=121
 Veneno=1
 BackUp=0
 NROITEMS=5
 NROITEMS=5
-Drop1=58-15    'Leña
+Drop1=58-15   'Leña
 Drop2=1006-40 'Leña Elfica
-Drop3=469-1    'Laúd
-Drop4=696-1    'Laúd Mágico
-Drop5=208-1    'flauta Mágica
+Drop3=469-1   'Laúd
+Drop4=696-1   'Laúd Mágico
+Drop5=208-1   'flauta Mágica
 
 ############################################
 
@@ -7132,15 +7220,15 @@ DEF=0
 PoderAtaque=200
 PoderEvasion=140
 Snd1=30
-Snd2=31
+Snd2=126
 Snd3=32
 BackUp=0
 NROITEMS=5
-Drop1=12-50 'Oro
+Drop1=12-50  'Oro
 Drop2=12-100 'Oro
-Drop3=645-1 'Poción Negra
-Drop4=645-2 'Poción Negra
-Drop5=645-3 'Poción Negra
+Drop3=645-1  'Poción Negra
+Drop4=645-2  'Poción Negra
+Drop5=645-3  'Poción Negra
 
 ############################################
 
@@ -7168,13 +7256,13 @@ MinHIT=1
 DEF=0
 PoderAtaque=10
 PoderEvasion=15
-Snd1=98
+Snd1=16
 Snd2=98
 Snd3=4
 BackUp=0
 NROITEMS=3
 Drop1=27-1   'Chuleta
-Drop2=27-10  'Chuleta
+Drop2=27-5   'Chuleta
 Drop3=754-10 'Rabanos
 Drop4=754-20 'Rabanos
 Drop5=754-30 'Rabanos
@@ -7184,7 +7272,7 @@ Drop5=754-30 'Rabanos
 [NPC579]
 Name=Vaca Salvaje
 NpcType=0
-Desc=Muuuuu
+Desc=Muuuuu!
 Head=0
 Heading=3
 Body=7
@@ -7205,15 +7293,15 @@ MinHIT=2
 DEF=2
 PoderAtaque=25
 PoderEvasion=15
-Snd1=8
+Snd1=16
 Snd2=8
 Snd3=8
 BackUp=0
 NROITEMS=4
-Drop1=27-5 'Chuleta
-Drop2=28-2 'Queso
-Drop3=534-5 'Odre vacia
-Drop4=12-100 'Oro
+Drop1=27-5    'Chuleta
+Drop2=28-2    'Queso
+Drop3=534-5   'Odre vacia
+Drop4=12-100  'Oro
 Drop5=12-1000 'Oro
 
 ############################################
@@ -7259,9 +7347,9 @@ Obj4=662-1
 Obj4=662-1
 BackUp=0
 
-############################################
+##############################################
 ########### Fin NPC disponibles###############
-############################################
+##############################################
 
 [NPC581] 'NPC para juegos
 Name=Elemental Ardiente
@@ -7289,6 +7377,9 @@ PoderEvasion=70
 LanzaSpells=1
 Sp1=38
 BackUp=0
+Snd1=1
+Snd2=118
+Snd3=158
 NROITEMS=5
 Drop1=12-500 'Oro
 Drop2=38-100 'Pociones Rojas
@@ -7304,7 +7395,7 @@ NpcType=0
 Head=304
 Heading=3
 Body=54
-Movement=10
+Movement=2
 AguaValida=0
 Attackable=1
 ReSpawn=0
@@ -7322,6 +7413,9 @@ DEF=30
 PoderAtaque=200
 PoderEvasion=140
 AfectaParalisis=1
+Snd1=10
+Snd2=157
+Snd3=155
 BackUp=0
 NROITEMS=5
 Drop1=12-500 'Oro
@@ -7334,6 +7428,7 @@ Drop5=393-3  'Armadura de Placas Completas + 2 (E/G)
 
 [NPC583]
 Name=Liche Infernal
+Desc=Abi ad maiores tuos!
 NpcType=0
 Head=0
 Heading=3
@@ -7355,12 +7450,12 @@ MinHIT=120
 DEF=30
 PoderAtaque=220
 PoderEvasion=190
+Snd1=10
 Snd2=33
 Snd3=168
 LanzaSpells=3
-Sp1=9
-Sp2=23
-Sp3=15
+Sp1=9  'Paralizar
+Sp2=15 'Tormenta de Fuego
 AfectaParalisis=1
 BackUp=0
 NROITEMS=5
@@ -7374,6 +7469,7 @@ Drop5=400-1 'Vara de Mago
 
 [NPC584]
 Name=Demonio Infernal
+Desc=si procideris et me adoraveris.
 NpcType=0
 Head=0
 Heading=3
@@ -7395,14 +7491,16 @@ MinHIT=75
 DEF=0
 PoderAtaque=230
 PoderEvasion=220
+Snd1=10
+Snd2=99
 Snd3=100
 BackUp=0
 NROITEMS=5
-Drop1=12-8000 'Oro
+Drop1=12-8000  'Oro
 Drop2=12-16000 'Oro
-Drop3=126-3 'Hacha Larga de Guerra
-Drop4=129-5 'Hachas Doble Filo
-Drop5=495-2 'Armaduras Escarlata
+Drop3=126-3    'Hacha Larga de Guerra
+Drop4=129-5    'Hachas Doble Filo
+Drop5=495-2    'Armaduras Escarlata
 
 ############################################
 
@@ -7430,13 +7528,16 @@ GolpeExacto=1
 DEF=50
 PoderAtaque=380
 PoderEvasion=250
+Snd1=30
+Snd2=31
+Snd3=32
 BackUp=0
 NROITEMS=5
-Drop1=12-5000 'Oro
+Drop1=12-5000  'Oro
 Drop2=192-1000 'Mineral de hierro
 Drop3=193-1000 'Mineral de Plata
 Drop4=194-1000 'Minerales de Oro
-Drop5=402-1 'Espada Mata Dragones
+Drop5=402-1    'Espada Mata Dragones
 
 ############################################
 
@@ -7463,6 +7564,7 @@ MinHIT=300
 DEF=40
 PoderAtaque=300
 PoderEvasion=50
+Snd1=10
 Snd2=79
 Snd3=89
 BackUp=0
@@ -7477,6 +7579,7 @@ Drop5=485-2    'Armaduras Legendarias
 
 [NPC587]
 Name=Astaroth
+Desc=Salve ad libidinem.
 NpcType=0
 Head=0
 Heading=3
@@ -7498,6 +7601,8 @@ MinHIT=75
 DEF=30
 PoderAtaque=200
 PoderEvasion=150
+Snd1=168
+Snd2=138
 Snd3=156
 LanzaSpells=3
 Sp1=8
@@ -7506,10 +7611,10 @@ Sp3=15
 BackUp=0
 NROITEMS=5
 Drop1=12-2500 'Oro
-Drop2=37-200 'Pociones Azules
-Drop3=361-1  'Tormentas de Fuego
-Drop4=530-2  'Inmovilizar
-Drop5=699-3  'Anillo de Disolución Mágica
+Drop2=37-200  'Pociones Azules
+Drop3=361-1   'Tormentas de Fuego
+Drop4=530-2   'Inmovilizar
+Drop5=699-3   'Anillo de Disolución Mágica
 
 ############################################
 
@@ -7536,6 +7641,9 @@ MinHIT=75
 DEF=30
 PoderAtaque=200
 PoderEvasion=70
+Snd1=1
+Snd2=83
+Snd3=158
 LanzaSpells=1
 Sp1=8
 BackUp=0
@@ -7572,18 +7680,19 @@ DEF=30
 PoderAtaque=250
 PoderEvasion=250
 AfectaParalisis=1
-snd2=118
-snd3=1
+Snd1=1
+Snd2=118
+Snd3=158
 LanzaSpells=2
 Sp1=15
 Sp2=25
 BackUp=0
 NROITEMS=5
 Drop1=12-10000 'Oro
-Drop2=981-3 'Piwafwi de fuego
-Drop3=361-2 'Tormentas de Fuego
-Drop4=536-1 'Invocar Elemental de Fuego
-Drop5=532-1 'Apocalipsis
+Drop2=981-3    'Piwafwi de fuego
+Drop3=361-2    'Tormentas de Fuego
+Drop4=536-1    'Invocar Elemental de Fuego
+Drop5=532-1    'Apocalipsis
 
 ############################################
 
@@ -7610,6 +7719,9 @@ MinHIT=50
 DEF=10
 PoderAtaque=150
 PoderEvasion=50
+Snd1=16
+Snd2=126
+Snd3=28
 BackUp=0
 NROITEMS=5
 Drop1=12-100  'Oro
@@ -7617,7 +7729,6 @@ Drop2=166-100 'Posión violeta
 Drop3=38-150  'Pociones Rojas
 Drop4=200-1   'Antídoto Mágico
 Drop5=202-1   'Toxina
-
 
 ############################################
 
@@ -7644,9 +7755,12 @@ MinHIT=65
 DEF=10
 PoderAtaque=200
 PoderEvasion=80
+Snd1=16
+Snd2=126
+Snd3=28
 BackUp=0
 NROITEMS=5
-Drop1=12-200 'Oro
+Drop1=12-200  'Oro
 Drop2=166-120 'Posión violeta
 Drop3=38-200  'Pociones Rojas
 Drop4=200-1   'Antídoto Mágico
@@ -7675,8 +7789,12 @@ MaxHP=650
 MaxHIT=75
 MinHIT=35
 DEF=0
+Veneno=1
 PoderAtaque=110
 PoderEvasion=70
+Snd1=16
+Snd2=126
+Snd3=28
 BackUp=0
 NROITEMS=5
 Drop1=12-75 'Oro
@@ -7689,6 +7807,7 @@ Drop5=203-1 'Aura Sanadora
 
 [NPC593]
 Name=Pirata
+Desc= ¡Yarrr! Al abordaje!
 NpcType=0
 Head=509
 Heading=3
@@ -7745,6 +7864,9 @@ MinHIT=35
 DEF=0
 PoderAtaque=100
 PoderEvasion=45
+Snd1=16
+Snd2=126
+Snd3=28
 BackUp=0
 NROITEMS=5
 Drop1=12-110 'Oro
@@ -7778,6 +7900,9 @@ MinHIT=35
 DEF=0
 PoderAtaque=80
 PoderEvasion=100
+Snd1=16
+Snd2=126
+Snd3=96
 BackUp=0
 NROITEMS=5
 Drop1=12-70 'Oro
@@ -7810,7 +7935,9 @@ MinHIT=50
 DEF=5
 PoderAtaque=150
 PoderEvasion=150
-Snd3=163
+Snd1=10
+Snd2=149
+Snd3=19
 BackUp=0
 NROITEMS=5
 Drop1=12-75 'Oro
@@ -7844,6 +7971,9 @@ MinHIT=50
 DEF=10
 PoderAtaque=150
 PoderEvasion=50
+Snd1=10
+Snd2=149
+Snd3=163
 BackUp=0
 NROITEMS=5
 Drop1=12-50 'Oro
@@ -7856,6 +7986,7 @@ Drop5=380-1 'Ultratumba
 
 [NPC598]
 Name=Hada Oscura
+Desc= ¡Cicuta, Belladona, Espino y Zarza!
 NpcType=0
 Head=511
 Heading=3
@@ -7877,6 +8008,8 @@ MinHIT=35
 DEF=0
 PoderAtaque=110
 PoderEvasion=70
+Snd1=1
+Snd2=75
 Snd3=166
 BackUp=0
 NROITEMS=5
@@ -7890,6 +8023,7 @@ Drop5=531-1 'Vestido de Bruja
 
 [NPC599]
 Name=Engendro de las profundidades
+Desc= ¡Grrr!
 NpcType=0
 Head=0
 Heading=3
@@ -7911,9 +8045,9 @@ MinHIT=35
 DEF=0
 PoderAtaque=100
 PoderEvasion=45
-Snd1=210
-Snd2=162
-Snd3=167
+Snd1=167
+Snd2=141
+Snd3=170
 BackUp=0
 NROITEMS=5
 Drop1=12-75 'Oro
@@ -7947,6 +8081,9 @@ MinHIT=65
 DEF=10
 PoderAtaque=200
 PoderEvasion=80
+Snd1=10
+Snd2=149
+Snd3=163
 BackUp=0
 NROITEMS=5
 Drop1=12-125 'Oro
@@ -7981,14 +8118,15 @@ DEF=10
 PoderAtaque=250
 PoderEvasion=65
 Snd1=167
+Snd2=9
 Snd3=137
 BackUp=0
 NROITEMS=5
 Drop1=12-100 'Oro
 Drop2=414-20 'Pieles de Lobo
-Drop3=394-1 'Llamado a la Naturaleza
+Drop3=394-1  'Llamado a la Naturaleza
 Drop4=1002-5 'Cascos de Lobo
-Drop5=927-2 'Alifafe de Lobo
+Drop5=927-2  'Alifafe de Lobo
 
 ############################################
 
@@ -8016,13 +8154,16 @@ MinHIT=110
 DEF=15
 PoderAtaque=200
 PoderEvasion=70
+Snd1=16
+Snd2=126
+Snd3=14
 BackUp=0
 NROITEMS=5
-Drop1=12-150 'Oro
-Drop2=38-10 'Pociones Rojas
-Drop3=37-10 'Pociones Azules
-Drop4=907-1  'Vestimenta de Pescador
-Drop5=380-1 'Ultratumba
+Drop1=12-150 ' Oro
+Drop2=38-10  ' Pociones Rojas
+Drop3=37-10  ' Pociones Azules
+Drop4=907-1  ' Vestimenta de Pescador
+Drop5=380-1  ' Ultratumba
 
 ############################################
 
@@ -8032,14 +8173,14 @@ NpcType=0
 Head=0
 Heading=3
 Body=434
-Movement=10
+Movement=3
 AguaValida=1
 TierraInvalida=1
 Attackable=1
 ReSpawn=0
 Hostile=1
 Domable=0
-Alineacion=2
+Alineacion=1
 Comercia=0
 GiveEXP=1825
 GiveGLD=74
@@ -8051,6 +8192,8 @@ DEF=25
 DEFm=15
 PoderAtaque=150
 PoderEvasion=70
+Snd1=10
+Snd2=72
 Snd3=144
 AtacaDoble=1
 LanzaSpells=1
@@ -8058,10 +8201,11 @@ Sp1=29
 BackUp=0
 NROITEMS=5
 Drop1=12-230 'Oro
-Drop2=125-1 'Sable
-Drop3=908-2 'Atuendo de pescador 
+Drop2=125-1  'Sable
+Drop3=908-2  'Atuendo de pescador 
 Drop4=657-1  'Quitar turbación
 Drop5=542-1  'Turbación
+PoderEvacion=70
 
 ############################################
 
@@ -8089,12 +8233,15 @@ MinHIT=45
 DEF=15
 PoderAtaque=120
 PoderEvasion=45
+Snd1=16
+Snd2=126
+Snd3=14
 BackUp=0
 NROITEMS=5
 Drop1=12-100 'Oro
 Drop2=38-20  'Pociones Rojas
 Drop3=36-7   'Pociones Amarillas
-Drop4=39-5 'Pociones Verdes
+Drop4=39-5   'Pociones Verdes
 Drop5=953-1  'Manto Elfico Purpura
 
 ############################################
@@ -8124,13 +8271,16 @@ DEF=20
 DEFm=10
 PoderAtaque=150
 PoderEvasion=150
+Snd1=16
+Snd2=126
+Snd3=14
 BackUp=0
 NROITEMS=5
-Drop1=12-550 'Oro
-Drop2=36-15  'Pociones Amarillas
-Drop3=1010-2  'Sombrero Pirata
+Drop1=12-550   'Oro
+Drop2=36-15    'Pociones Amarillas
+Drop3=1010-2   'Sombrero Pirata
 Drop4=1009-100 'Cuchillas
-Drop5=922-1  'Traje de Capitán Pirata
+Drop5=922-1    'Traje de Capitán Pirata
 
 ############################################
 
@@ -8159,11 +8309,14 @@ DEF=15
 DEFm=5
 PoderAtaque=220
 PoderEvasion=180
+Snd1=16
+Snd2=126
+Snd3=14
 BackUp=0
 NROITEMS=5
-Drop1=12-150 'Oro
-Drop2=38-25  'Pociones Rojas
-Drop3=39-5   'Pociones Verdes
+Drop1=12-150  'Oro
+Drop2=38-25   'Pociones Rojas
+Drop3=39-5    'Pociones Verdes
 Drop4=545-100 'Merluza
 Drop5=544-200 'Peces dorados
 
@@ -8193,15 +8346,16 @@ DEF=35
 DEFm=10
 PoderAtaque=220
 PoderEvasion=190
+Snd1=18
 Snd2=33
 Snd3=119
 BackUp=0
 NROITEMS=5
-Drop1=12-1000 'Oro
+Drop1=12-1000  'Oro
 Drop2=1009-150 'Cuchillas
-Drop3=125-2 'Sables
-Drop4=922-1 'Traje de Capitan Pirata
-Drop5=474-1 'Barca
+Drop3=125-2    'Sables
+Drop4=922-1    'Traje de Capitán Pirata
+Drop5=474-1    'Barca
 
 ############################################
 
@@ -8230,12 +8384,14 @@ DEF=15
 PoderAtaque=350
 PoderEvasion=210
 BackUp=0
-snd3=210
+Snd1=10
+Snd2=31
+Snd3=210
 NROITEMS=5
 Drop1=12-400 'Oro
 Drop2=37-50  'Pociones Azules
 Drop3=38-130 'Pociones Rojas
-Drop4=36-50 'Pociones Amarillas
+Drop4=36-50  'Pociones Amarillas
 Drop5=361-1  'Tormenta de Fuego
 
 ############################################
@@ -8265,6 +8421,9 @@ DEF=30
 DEFm=10
 PoderAtaque=250
 PoderEvasion=250
+Snd1=1
+Snd2=209
+Snd3=158
 LanzaSpells=1
 Sp1=31
 AtacaDoble=1
@@ -8273,9 +8432,9 @@ BackUp=0
 NROITEMS=5
 Drop1=12-10000 'Oro
 Drop2=12-19050 'Oro
-Drop3=657-1 'Quitar la Turbación
-Drop4=542-1 'Turbación
-Drop5=537-1 'Invocar Elemental de Agua
+Drop3=657-1    'Quitar la Turbación
+Drop4=542-1    'Turbación
+Drop5=537-1    'Invocar Elemental de Agua
 
 ############################################
 
@@ -8303,8 +8462,8 @@ MinHIT=95
 DEF=15
 PoderAtaque=220
 PoderEvasion=170
-Snd1=188
-Snd2=187
+Snd1=167
+Snd2=126
 Snd3=175
 LanzaSpells=1
 Sp1=9
@@ -8312,10 +8471,10 @@ AtacaDoble=1
 BackUp=0
 NROITEMS=5
 Drop1=12-1200 'Oro
-Drop2=38-110 'Pociones Rojas
-Drop3=405-1  'Casco de Plata
-Drop4=206-1  'Paralizar
-Drop5=475-1  'Galera
+Drop2=38-110  'Pociones Rojas
+Drop3=405-1   'Casco de Plata
+Drop4=206-1   'Paralizar
+Drop5=475-1   'Galera
 
 ############################################
 
@@ -8343,9 +8502,9 @@ MinHIT=50
 DEF=0
 PoderAtaque=200
 PoderEvasion=70
-Snd1=189
-Snd2=173
-Snd3=190
+Snd1=173
+Snd2=126
+Snd3=170
 BackUp=0
 NROITEMS=5
 Drop1=12-100 'Oro
@@ -8381,6 +8540,9 @@ DEF=10
 DEFm=5
 PoderAtaque=220
 PoderEvasion=60
+Snd1=16
+Snd2=126
+Snd3=160
 BackUp=0
 NROITEMS=5
 Drop1=12-100 'Oro
@@ -8461,10 +8623,10 @@ LanzaSpells=1
 Sp1=44
 BackUp=0
 NROITEMS=5
-Drop1=480-20 'Flechas
+Drop1=480-20  'Flechas
 Drop2=551-200 'Flechas +1
 Drop3=479-3   'Arcos Compuestos
-Drop4=648-1  'Armadura de Cazador
+Drop4=648-1   'Armadura de Cazador
 Drop5=665-6   'Arcos de Cazador
 
 ############################################
@@ -8495,17 +8657,17 @@ DEFm=0
 PoderAtaque=150
 PoderEvasion=60
 Snd2=13
-Snd3=173
+Snd3=121
 LanzaSpells=2
 Sp1=24
 Sp2=45
 AfectaParalisis=1
 BackUp=0
 NROITEMS=5
-Drop1=12-1000 'Oro
-Drop2=1005-2  'Hachas de Madera Élfia
-Drop3=960-3   'Ropa de Leñador
-Drop4=58-500  'Leña
+Drop1=12-1000   'Oro
+Drop2=1005-2    'Hachas de Madera Élfia
+Drop3=960-3     'Ropa de Leñador
+Drop4=58-500    'Leña
 Drop5=1006-1000 'Leña Elfica
 
 ############################################
@@ -8535,15 +8697,16 @@ DEF=0
 DEFm=0
 PoderAtaque=40
 PoderEvasion=35
+Snd1=16
 Snd2=101
-Snd3=102
+Snd3=27
 BackUp=0
 NROITEMS=5
-Drop1=12-25 'Oro
+Drop1=12-25  'Oro
 Drop2=166-10 ' Poción violeta
-Drop3=38-10 ' Poción roja
-Drop4=36-2 ' Poción amarilla
-Drop5=39-1 ' Poción verde
+Drop3=38-10  ' Poción roja
+Drop4=36-2   ' Poción amarilla
+Drop5=39-1   ' Poción verde
 
 ############################################
 
@@ -8571,6 +8734,9 @@ DEF=5
 DefM=5
 PoderAtaque=75
 PoderEvasion=25
+Snd1=16
+Snd2=126
+Snd3=28
 BackUp=0
 NROITEMS=5
 Drop1=12-10  ' Oro
@@ -8604,8 +8770,8 @@ MinHIT=10
 DEF=8
 PoderAtaque=90
 PoderEvasion=60
-Snd1=186
-Snd2=185
+Snd1=16
+Snd2=142
 Snd3=161
 LanzaSpells=1
 Sp1=2
@@ -8631,7 +8797,7 @@ Attackable=1
 ReSpawn=0
 Hostile=1
 Domable=0
-Alineacion=2
+Alineacion=1
 Comercia=0
 GiveEXP=417
 GiveGLD=41
@@ -8642,14 +8808,19 @@ MinHIT=15
 DEF=5
 PoderAtaque=150
 PoderEvasion=150
+Snd1=10
+Snd2=75
 Snd3=166
 BackUp=0
 NROITEMS=5 
 Drop1=12-40  ' Oro
 Drop2=37-10  ' Poción azul
-Drop3=38-20  'Poción roja
-Drop4=658-1  'Vara de fresno
-Drop5=205-1  'Misil Magico
+Drop3=38-20  ' Poción roja
+Drop4=658-1  ' Vara de fresno
+Drop5=205-1  ' Misil Magico
+PoderEvacion=150
+LanzaSpells=1
+SP1=7
 
 ############################################
 
@@ -8675,8 +8846,12 @@ MaxHIT=8
 MinHIT=3
 DEF=4
 DefM=5
+Veneno=1
 PoderAtaque=50
 PoderEvasion=20
+Snd1=16
+Snd2=126
+Snd3=28
 BackUp=0
 NROITEMS=5
 Drop1=12-12  ' Oro
@@ -8688,7 +8863,7 @@ Drop5=366-1  ' Daga +3
 ############################################
 
 [NPC621]
-Name=Piraña 
+Name=Piraña (Duplicado no usar)
 NpcType=0
 Head=0
 Heading=3
@@ -8747,7 +8922,9 @@ DEF=5
 DefM=10
 PoderAtaque=84
 PoderEvasion=27
-Snd3=89
+Snd1=30
+Snd2=31
+Snd3=32
 BackUp=0
 NROITEMS=5
 Drop1=12-40   ' Oro 
@@ -8782,6 +8959,9 @@ DEF=3
 DefM=2
 PoderAtaque=45
 PoderEvasion=30
+Snd1=1
+Snd2=209
+Snd3=158
 BackUp=0
 NROITEMS=5
 Drop1=12-50 ' Oro 
@@ -8815,6 +8995,8 @@ MinHIT=2
 DEF=7
 PoderAtaque=40
 PoderEvasion=50
+Snd1=140
+Snd2=31
 Snd3=160
 BackUp=0
 NROITEMS=5
@@ -8831,7 +9013,7 @@ Name=Víbora
 NpcType=0
 Head=0
 Heading=3
-Body=13
+Body=203
 Movement=3
 AguaValida=0
 Attackable=1
@@ -8848,13 +9030,15 @@ MinHIT=2
 DEF=3
 PoderAtaque=35
 PoderEvasion=20
-SND2=103
+Snd1=16
+Snd2=103
+Snd3=127
 BackUp=0
 NROITEMS=3
-Drop1=166-1 'Posión violeta
-Drop2=38-1  'Pociones Rojas
-Drop3=200-1 'Antídoto Mágico
-Drop4=202-1 'Toxina
+Drop1=166-1   'Posión violeta
+Drop2=38-1    'Pociones Rojas
+Drop3=200-1   'Antídoto Mágico
+Drop4=202-1   'Toxina
 Drop5=12-1000 'Oro
 
 ############################################
@@ -8864,13 +9048,13 @@ Name=Goblin Travieso
 NpcType=0
 Head=0
 Heading=3
-Body=14
+Body=148
 Movement=3
 AguaValida=0
 Attackable=1
 ReSpawn=0
 Hostile=1
-Alineacion=2
+Alineacion=1
 Comercia=0
 GiveEXP=70
 GiveGLD=35
@@ -8882,7 +9066,12 @@ DEF=2
 DefM=4
 PoderAtaque=58
 PoderEvasion=15
-Snd3=142
+Snd1=16
+Snd2=142
+Snd3=161
+LanzaSpells=2
+SP1=4
+SP2=12
 BackUp=0
 NROITEMS=5
 Drop1=12-6   'Oro
@@ -8890,6 +9079,7 @@ Drop2=480-10 'Flechas
 Drop3=480-50 'Flechas
 Drop4=479-1  'Arco compuesto
 Drop5=664-1  'Arco compuesto reforzado 
+PoderEvacion=15
 
 ############################################
 
@@ -8917,6 +9107,9 @@ DEF=10
 Defm=5
 PoderAtaque=69
 PoderEvasion=55
+Snd1=10
+Snd2=149
+Snd3=163
 BackUp=0
 NROITEMS=5
 Drop1=12-41 'Oro
@@ -8955,9 +9148,9 @@ BackUp=0
 NROITEMS=5
 Drop1=166-10 ' Pocion violeta
 Drop2=166-50 ' Pocion violeta
-Drop3=202-4 'Toxina
-Drop4=201-1 ' Curar heridas leves
-Drop5=396-1 ' Celeridad
+Drop3=202-4  'Toxina
+Drop4=201-1  ' Curar heridas leves
+Drop5=396-1  ' Celeridad
 
 ############################################
 
@@ -9481,9 +9674,9 @@ Alineacion=0
 Comercia=0
 BackUp=0 
 
-############################################
-###########NPC del los Juegos###############
-############################################
+##############################################
+########### NPC del los Juegos ###############
+##############################################
 
 [NPC700]
 Name=Jack Sparrow
@@ -9491,7 +9684,7 @@ NpcType=0
 Head=317
 Heading=3
 Body=428
-Movement=10
+Movement=2
 AguaValida=1
 TierraInvalida=1
 Attackable=1
@@ -9509,6 +9702,9 @@ MinHIT=150
 DEF=50
 PoderAtaque=300
 PoderEvasion=450
+Snd1=18
+Snd2=33
+Snd3=119
 LanzaSpells=1
 Sp1=15
 BackUp=0
@@ -9528,7 +9724,7 @@ NpcType=0
 Head=0
 Heading=3
 Body=86
-Movement=10
+Movement=2
 AguaValida=1
 TierraInvalida=1
 Attackable=1
@@ -9549,7 +9745,7 @@ Snd3=172
 BackUp=0
 NROITEMS=5
 Drop1=12-1500 'Oro
-Drop2=922-1 'Traje de Capitan Piata
+Drop2=922-1 'Traje de Capitán Piata
 Drop3=474-1 'Barca
 Drop4=475-1 'Galera
 Drop5=476-1 'Galeón
@@ -9562,7 +9758,7 @@ NpcType=10
 Head=301
 Heading=3
 Body=110
-Movement=10
+Movement=2
 AguaValida=0
 Attackable=1
 ReSpawn=1
@@ -9603,7 +9799,7 @@ NpcType=0
 Head=0
 Heading=3
 Body=402
-Movement=10
+Movement=2
 AguaValida=0
 TierraInvalida=0
 Attackable=1
@@ -9639,7 +9835,7 @@ NpcType=10
 Head=104
 Heading=3
 Body=49
-Movement=10
+Movement=2
 AguaValida=0
 Attackable=1
 ReSpawn=1
@@ -9679,7 +9875,7 @@ NpcType=0
 Head=2
 Heading=3
 Body=47
-Movement=10
+Movement=2
 AguaValida=0
 Attackable=1
 ReSpawn=0
@@ -9712,7 +9908,7 @@ NpcType=0
 Head=304
 Heading=3
 Body=54
-Movement=10
+Movement=2
 AguaValida=0
 Attackable=1
 ReSpawn=0
@@ -9745,7 +9941,7 @@ NpcType=10
 Head=74
 Heading=3
 Body=136
-Movement=10
+Movement=2
 AguaValida=0
 Attackable=1
 ReSpawn=1
@@ -9789,7 +9985,7 @@ NpcType=10
 Head=74
 Heading=3
 Body=38
-Movement=10
+Movement=2
 AguaValida=0
 Attackable=1
 ReSpawn=1
@@ -9833,7 +10029,7 @@ NpcType=0
 Head=506
 Heading=3
 Body=136
-Movement=10
+Movement=2
 AguaValida=0
 TierraInvalida=0
 Attackable=1
@@ -9886,7 +10082,7 @@ NpcType=0
 Head=2
 Heading=3
 Body=47
-Movement=10
+Movement=2
 AguaValida=0
 Attackable=1
 ReSpawn=0
@@ -9920,7 +10116,7 @@ NpcType=0
 Head=304
 Heading=3
 Body=54
-Movement=10
+Movement=2
 AguaValida=0
 Attackable=1
 ReSpawn=0
@@ -9984,6 +10180,8 @@ NROEXP=3
 EXP1=Caeli reddere!!!
 EXP2=Maledicti per deos!!!
 EXP3=Maledictionem in vobis!!!
+Snd2=33
+Snd3=155
 LanzaSpells=5
 Sp1=9
 Sp2=10
@@ -10030,6 +10228,9 @@ EXP1=Sentire ore securis mortis!!!
 EXP2=Te a decoro mortem!!!
 EXP3=Inferno salutat a me!!!
 LanzaSpells=0
+Snd1=10
+Snd2=33
+Snd3=155
 NROITEMS=7
 Obj1=129-1 'Hacha de Doble Filo
 Obj2=195-1 'Armadura de Placas completa
@@ -10070,6 +10271,8 @@ NROEXP=3
 EXP1=Videri Videri Videri!!!
 EXP2=Expugnare te!!!
 EXP3=te iactare mortem carminibus!!!
+Snd2=33
+Snd3=155
 LanzaSpells=2
 Sp1=25
 Sp2=38
@@ -10110,6 +10313,8 @@ NROEXP=3
 EXP1=Hodie mihi praedam!!!
 EXP2=Ego venatus iumenta multa!!!
 EXP3=Currere! currere! abscondere! Quod magis affectus
+Snd2=33
+Snd3=155
 LanzaSpells=1
 Sp1=37
 NROITEMS=7
@@ -10152,6 +10357,8 @@ NROEXP=3
 EXP1=Mendicus! Audet vos aggredi regnum!!!
 EXP2=Reddam tibi in sanguine filiorum tuorum!!!
 EXP3=Regnum meum seditione exercitus cesset!!!
+Snd2=33
+Snd3=119
 LanzaSpells=5
 Sp1=3
 Sp2=10
@@ -10165,6 +10372,10 @@ AfectaParalisis=1
 BackUp=0
 
 ############################################
+##### NO USAR, NO ESTAN EN EL CÓDIGO #######
+############################################
+## Movement=3 - Porque no son Pretorianos ##
+############################################
 
 [NPC905] ' Bardo Bajo
 Name=Bardo Pretoriano 
@@ -10172,7 +10383,7 @@ NpcType=10
 Head=74
 Heading=3
 Body=136
-Movement=20
+Movement=3
 AguaValida=0
 Attackable=1
 ReSpawn=1
@@ -10194,6 +10405,8 @@ NROEXP=3
 EXP1=Quisque nisi ipsum, scitis!!!
 EXP2=La Donna e mobile. Quod a pluma in ventum!!!
 EXP3=Amor est a Vivamus puer, Numquam numquam legem!!!
+Snd2=33
+Snd3=40
 LanzaSpells=5
 Sp1=9
 Sp2=10
@@ -10216,7 +10429,7 @@ NpcType=10
 Head=74
 Heading=3
 Body=38
-Movement=20
+Movement=3
 AguaValida=0
 Attackable=1
 ReSpawn=1
@@ -10238,6 +10451,8 @@ NROEXP=3
 EXP1=Caeli reddere!!!
 EXP2=Maledicti per deos!!!
 EXP3=Maledictionem in vobis!!!
+Snd2=33
+Snd3=155
 LanzaSpells=5
 Sp1=9
 Sp2=10

@@ -567,7 +567,7 @@ On Error GoTo Errhandler
                 
                 Case eClass.Paladin
                     AumentoHIT = IIf(.Stats.ELV > 35, 1, 3)
-                    AumentoMANA = 1.6 * .Stats.UserAtributos(eAtributos.Inteligencia)
+                    AumentoMANA = 1 * .Stats.UserAtributos(eAtributos.Inteligencia)
                     AumentoSTA = AumentoSTDef
                 
                 Case eClass.Thief
@@ -576,7 +576,7 @@ On Error GoTo Errhandler
                 
                 Case eClass.Mage
                     AumentoHIT = 1
-                    AumentoMANA = 3 * .Stats.UserAtributos(eAtributos.Inteligencia)
+                    AumentoMANA = 2.7 * .Stats.UserAtributos(eAtributos.Inteligencia)
                     AumentoSTA = AumentoSTMago
                 
                 Case eClass.Worker
@@ -585,27 +585,27 @@ On Error GoTo Errhandler
                 
                 Case eClass.Cleric
                     AumentoHIT = 2
-                    AumentoMANA = 2.2 * .Stats.UserAtributos(eAtributos.Inteligencia)
+                    AumentoMANA = 2 * .Stats.UserAtributos(eAtributos.Inteligencia)
                     AumentoSTA = AumentoSTDef
                 
                 Case eClass.Druid
                     AumentoHIT = 2
-                    AumentoMANA = 2.8 * .Stats.UserAtributos(eAtributos.Inteligencia)
+                    AumentoMANA = 2.5 * .Stats.UserAtributos(eAtributos.Inteligencia)
                     AumentoSTA = AumentoSTDef
                 
                 Case eClass.Assasin
                     AumentoHIT = IIf(.Stats.ELV > 35, 1, 3)
-                    AumentoMANA = 2 * .Stats.UserAtributos(eAtributos.Inteligencia)
+                    AumentoMANA = 1 * .Stats.UserAtributos(eAtributos.Inteligencia)
                     AumentoSTA = AumentoSTDef
                 
                 Case eClass.Bard
                     AumentoHIT = 2
-                    AumentoMANA = 2.5 * .Stats.UserAtributos(eAtributos.Inteligencia)
+                    AumentoMANA = 2.3 * .Stats.UserAtributos(eAtributos.Inteligencia)
                     AumentoSTA = AumentoSTDef
                     
                 Case eClass.Bandit
                     AumentoHIT = IIf(.Stats.ELV > 35, 1, 3)
-                    AumentoMANA = 1.5 * .Stats.UserAtributos(eAtributos.Inteligencia)
+                    AumentoMANA = 0.8 * .Stats.UserAtributos(eAtributos.Inteligencia)
                     AumentoSTA = AumentoStBandido
                 
                 Case Else

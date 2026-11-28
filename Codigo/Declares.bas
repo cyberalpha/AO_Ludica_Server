@@ -485,6 +485,8 @@ Public Const SND_ESCUDO As Byte = 37
 Public Const MARTILLOHERRERO As Byte = 41
 Public Const LABUROCARPINTERO As Byte = 42
 Public Const SND_BEBER As Byte = 46
+Public Const SND_ALARM As Byte = 58
+
 
 ''
 ' Cantidad maxima de objetos por slot de inventario
@@ -997,7 +999,7 @@ Public Type UserStats
     UserSkills(1 To NUMSKILLS) As Byte
     UserAtributos(1 To NUMATRIBUTOS) As Byte
     UserAtributosBackUP(1 To NUMATRIBUTOS) As Byte
-    UserHechizos(1 To MAXUSERHECHIZOS) As Long 'Integer
+    UserHechizos(1 To MAXUSERHECHIZOS) As Integer
     UsuariosMatados As Long
     CriminalesMatados As Long
     NPCsMuertos As Integer

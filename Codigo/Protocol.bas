@@ -1394,7 +1394,7 @@ On Error GoTo Errhandler
         If BANCheck(UserName) Then
             Call WriteErrorMsg(UserIndex, "Se te ha prohibido la entrada a Argentum Online debido a tu mal comportamiento. Puedes consultar el reglamento y el sistema de soporte desde www.argentumonline.com.ar")
         ElseIf Not VersionOK(version) Then
-            Call WriteErrorMsg(UserIndex, "Versión obsoleta")
+            Call WriteErrorMsg(UserIndex, "Vercion obsoleta")
         Else
             Call ConnectUser(UserIndex, UserName, Password)
         End If
@@ -1530,7 +1530,7 @@ On Error GoTo Errhandler
 #End If
         
         If Not VersionOK(version) Then
-            Call WriteErrorMsg(UserIndex, "Versión obsoleta")
+            Call WriteErrorMsg(UserIndex, "Vercion obsoleta")
         Else
             Call ConnectNewUser(UserIndex, UserName, Password, race, gender, Class, mail, homeland, Head)
         End If
@@ -10782,12 +10782,12 @@ Private Sub HandleForceWAVEToMap(ByVal UserIndex As Integer)
         'Remove packet ID
         Call .incomingData.ReadByte
         
-        Dim waveID As Integer 'Le puse Integer para tener más slots CYB
+        Dim waveID As Byte
         Dim mapa As Integer
         Dim X As Byte
         Dim Y As Byte
         
-        waveID = .incomingData.ReadInteger() 'Le puse Integer para tener más slots CYB
+        waveID = .incomingData.ReadByte()
         mapa = .incomingData.ReadInteger()
         X = .incomingData.ReadByte()
         Y = .incomingData.ReadByte()
@@ -12080,8 +12080,8 @@ Private Sub HandleForceWAVEAll(ByVal UserIndex As Integer)
         'Remove packet ID
         Call .incomingData.ReadByte
 
-        Dim waveID As Integer 'Le puse Integer para tener más slots CYB
-        waveID = .incomingData.ReadInteger() 'Le puse Integer para tener más slots CYB
+        Dim waveID As Byte
+        waveID = .incomingData.ReadByte()
         
         If .flags.Privilegios And (PlayerType.User Or PlayerType.Consejero Or PlayerType.SemiDios) Then Exit Sub
         
@@ -15225,7 +15225,7 @@ End Sub
 ' @param    Y The Y position in map coordinates from where the sound comes.
 ' @remarks  The data is not actually sent until the buffer is properly flushed.
 
-Public Sub WritePlayWave(ByVal UserIndex As Integer, ByVal wave As Integer, ByVal X As Byte, ByVal Y As Byte) 'Era Byte y lo cambié para tener más slots
+Public Sub WritePlayWave(ByVal UserIndex As Integer, ByVal wave As Byte, ByVal X As Byte, ByVal Y As Byte)
 '***************************************************
 'Author: Juan Martín Sotuyo Dodero (Maraxus)
 'Last Modification: 08/08/07
@@ -17403,7 +17403,7 @@ End Function
 ' @return   The formated message ready to be writen as is on outgoing buffers.
 ' @remarks  The data is not actually sent until the buffer is properly flushed.
 
-Public Function PrepareMessagePlayWave(ByVal wave As Integer, ByVal X As Byte, ByVal Y As Byte) As String 'Era Byte y lo cambié para tener más slots
+Public Function PrepareMessagePlayWave(ByVal wave As Byte, ByVal X As Byte, ByVal Y As Byte) As String
 '***************************************************
 'Author: Juan Martín Sotuyo Dodero (Maraxus)
 'Last Modification: 08/08/07
@@ -17411,11 +17411,8 @@ Public Function PrepareMessagePlayWave(ByVal wave As Integer, ByVal X As Byte, B
 'Added X and Y positions for 3D Sounds
 '***************************************************
     With auxiliarBuffer
-        'Call .WriteByte(ServerPacketID.PlayWave) 'Era Byte y lo cambié para tener más slots
-        Call .WriteInteger(ServerPacketID.PlayWave)
-        'Call .WriteByte(wave) 'Era Byte y lo cambié para tener más slots
-        Call .WriteInteger(wave)
-        
+        Call .WriteByte(ServerPacketID.PlayWave)
+        Call .WriteByte(wave)
         Call .WriteByte(X)
         Call .WriteByte(Y)
         

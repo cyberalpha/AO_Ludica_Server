@@ -55,7 +55,7 @@ On Error GoTo Errhandler
     
     Tilelibre Pos, NuevaPos, Obj, NotPirata, True
     If NuevaPos.X <> 0 And NuevaPos.Y <> 0 Then
-        Call MakeObj(Obj, Pos.Map, NuevaPos.X, NuevaPos.Y)
+        Call MakeObj(Obj, Pos.map, NuevaPos.X, NuevaPos.Y)
     End If
     TirarItemAlPiso = NuevaPos
 
@@ -65,6 +65,8 @@ Errhandler:
 End Function
 
 'AyudandOh
+'Modificación LudicAO 25/11/26 por CYB
+
 Public Sub NPC_TIRAR_ITEMS(ByVal UserIndex As Integer, ByRef npc As npc, ByVal IsPretoriano As Boolean)
 
 On Error Resume Next
@@ -77,6 +79,10 @@ On Error Resume Next
         Dim Random As Integer
         Dim ObjIndex As Integer
         
+        ' Entrega el oro multiplicado para TODOS los NPCs (pretorianos y normales)
+        If .GiveGLD > 0 Then _
+                Call TirarOroNpc(UserIndex, .GiveGLD, .Pos)
+        
         If IsPretoriano Then
             For i = 1 To MAX_INVENTORY_SLOTS
                 If .Invent.Object(i).ObjIndex > 0 Then
@@ -86,8 +92,8 @@ On Error Resume Next
                 End If
             Next i
 
-            If .GiveGLD > 0 Then _
-                Call TirarOroNpc(UserIndex, .GiveGLD, .Pos)
+            'If .GiveGLD > 0 Then _
+            '    Call TirarOroNpc(UserIndex, .GiveGLD, .Pos)
                 
             Exit Sub
         End If

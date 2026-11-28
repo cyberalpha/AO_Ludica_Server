@@ -68,10 +68,11 @@ usar primero los nros más bajos.
 [INIT]
 'aca va el numero de OBJ mas alto, NO la cantidad de OBJs.
 'esto sirve para que los GMS puedan ver la lista completa de items para crear en una ventanita.
-NumOBJs=1071
+NumOBJs=1072
 
-
-
+##############################################
+##############################################
+##############################################
 
 [OBJ1]
 Name=Manzana Roja
@@ -404,8 +405,8 @@ GrhIndex=527
 ObjType=3
 NumRopaje=1
 Agarrable=0
-MaxDef=0
-MinDef=0
+MaxDef=1
+MinDef=1
 Valor=50
 Crucial=1
 
@@ -415,8 +416,8 @@ GrhIndex=528
 ObjType=3
 NumRopaje=2
 Agarrable=0
-MaxDef=0
-MinDef=0
+MaxDef=1
+MinDef=1
 Valor=50
 Crucial=1
 
@@ -441,8 +442,8 @@ GrhIndex=535
 ObjType=3
 NumRopaje=3
 Agarrable=0
-MaxDef=0
-MinDef=0
+MaxDef=1
+MinDef=1
 Valor=50
 Crucial=1
 
@@ -1927,8 +1928,8 @@ ObjType=3
 NumRopaje=44
 Agarrable=0
 Mujer=1
-MaxDef=0
-MinDef=0
+MaxDef=1
+MinDef=1
 Valor=50
 Crucial=1
 
@@ -8726,8 +8727,8 @@ ObjType=3
 NumRopaje=180
 Agarrable=0
 Razaenana=1
-MaxDef=5
-MinDef=3
+MaxDef=6
+MinDef=4
 Valor=700
 Crucial=1
 
@@ -10027,8 +10028,8 @@ GrhIndex=1470
 ObjType=3
 NumRopaje=255
 Agarrable=0
-MaxDef=0
-MinDef=0
+MaxDef=5
+MinDef=3
 NoSeCae=1
 
 [OBJ877] 'enano
@@ -10598,8 +10599,8 @@ GrhIndex=15276
 ObjType=3
 NumRopaje=301
 Agarrable=0
-MinDef=0
-MaxDef=1
+MinDef=1
+MaxDef=2
 Valor=100
 Crucial=1
 RazaEnana=1
@@ -10647,7 +10648,7 @@ ObjType=3
 NumRopaje=296
 Agarrable=0
 MinDef=1
-MaxDef=1
+MaxDef=2
 Valor=110
 Crucial=1
 RazaEnana=1
@@ -10659,7 +10660,7 @@ ObjType=3
 NumRopaje=294
 Agarrable=0
 MinDef=1
-MaxDef=1
+MaxDef=2
 Valor=110
 Crucial=1
 RazaEnana=1
@@ -11201,7 +11202,7 @@ ObjType=3
 NumRopaje=351
 Agarrable=0
 MinDef=1
-MaxDef=1
+MaxDef=2
 Valor=110
 Crucial=1
 
@@ -11359,8 +11360,8 @@ GrhIndex=17139
 ObjType=3
 NumRopaje=370
 Agarrable=0
-MinDef=0
-MaxDef=0
+MinDef=1
+MaxDef=1
 Valor=50
 Crucial=1
 RazaEnana=1
@@ -11683,8 +11684,8 @@ GrhIndex=17409
 ObjType=3
 NumRopaje=380
 Agarrable=0
-MinDef=0
-MaxDef=0
+MinDef=1
+MaxDef=2
 Valor=50
 Crucial=1
 RazaDrow=1
@@ -11986,7 +11987,7 @@ NumRopaje=2
 Agarrable=0
 Anim=14
 MaxDef=5
-MinDef=1
+MinDef=2
 Valor=2500
 Crucial=0
 CP1=PIRATA
@@ -13018,4 +13019,14 @@ Agarrable=0
 Crucial=1
 HechizoIndex=47
 
-
+[OBJ1072]
+Name=Corona Real
+Objtype=17
+Subtipo=1
+GrhIndex=23651
+Valor=1000
+Agarrable=3
+Anim= 17
+NumRopaje=2
+MINDEF=1
+MAXDEF=2

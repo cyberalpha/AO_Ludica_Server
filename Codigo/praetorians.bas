@@ -1340,7 +1340,7 @@ On Error GoTo errorh
                         dist = Sqr((UserList(PJInd).Pos.X - NPCPosX) ^ 2 + (UserList(PJInd).Pos.Y - NPCPosY) ^ 2)
                         danio = 880 / (dist ^ (3 / 7))
                         danioI = Abs(Int(danio))
-                        ''efectiviza el danio
+                        ''efectiviza el daño
                         If UserList(PJInd).flags.Privilegios And PlayerType.User Then UserList(PJInd).Stats.MinHp = UserList(PJInd).Stats.MinHp - danioI
                         
                         Call WriteConsoleMsg(PJInd, Npclist(npcind).name & " te ha quitado " & danioI & " puntos de vida al romper su vara.", FontTypeNames.FONTTYPE_FIGHT)
