@@ -110,6 +110,7 @@ Public Sub ReproducirSonidosDeMapas()
             SonidoMapa = RandomNumber(1, p_Mapas(i).Cantidad)
             If RandomNumber(1, 100) <= p_Mapas(i).Probabilidad(SonidoMapa) Then
                 'tocarlo
+                'SONIDO DE LLUVIA EN MAPAS
                 If Lloviendo Then
                     If p_Mapas(i).flags(SonidoMapa) Xor p_eSoundFlags.Lluvia Then
                         Call SendData(SendTarget.toMap, i, PrepareMessagePlayWave(p_Mapas(i).SoundIndex(SonidoMapa), posX, posY))

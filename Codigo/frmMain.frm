@@ -884,6 +884,7 @@ Call LogError("tLluvia " & Err.Number & ": " & Err.description)
 End Sub
 
 Private Sub tLluviaEvent_Timer()
+'EVENTO LLUVIA: CUANTO TIEMPO SIN LLOVER Y CUANTO TIEMPO LLOVIENDO
 
 On Error GoTo ErrorHandler
 Static MinutosLloviendo As Long

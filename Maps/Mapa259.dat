@@ -7,7 +7,7 @@ ResuSinEfecto=0
 Terreno=BOSQUE
 Zona=CAMPO
 Restringir=No
-BackUp= 1
+BackUp= 0
 Pk=0
 NoEncriptarMP=0
 

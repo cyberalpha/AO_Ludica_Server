@@ -17516,8 +17516,8 @@ Public Function PrepareMessageRainToggle() As String
 'Last Modification: 05/17/06
 'Prepares the "RainToggle" message and returns it
 '***************************************************
-    With auxiliarBuffer
-        Call .WriteByte(ServerPacketID.RainToggle)
+    With auxiliarBuffer 'CYB parche lluvia
+        'Call .WriteByte(ServerPacketID.RainToggle)
         
         PrepareMessageRainToggle = .ReadASCIIStringFixed(.length)
     End With

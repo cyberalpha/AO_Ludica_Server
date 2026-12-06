@@ -774,7 +774,7 @@ Public Sub LogGM(Nombre As String, texto As String)
 'Author: Unknown
 'Last Modification: -
 '
-'***************************************************ç
+'***************************************************
 
 On Error GoTo Errhandler
 
@@ -1451,7 +1451,7 @@ Public Sub DuracionPociones(ByVal UserIndex As Integer)
            .flags.DuracionEfecto = .flags.DuracionEfecto - 1
            If .flags.DuracionEfecto = 300 Or .flags.DuracionEfecto = 200 Or .flags.DuracionEfecto = 100 Then
            'aplicar sonido de alarma por fin de efecto de dopa
-                Call WriteConsoleMsg(UserIndex, "Toma otra poción!!!", FontTypeNames.FONTTYPE_VENENO)
+                Call WriteConsoleMsg(UserIndex, "Tu fuerza y tu destreza están por disminuir!!!", FontTypeNames.FONTTYPE_VENENO)
                 Call WritePlayWave(UserIndex, SND_ALARM, 0, 0)
            End If
            If .flags.DuracionEfecto = 0 Then

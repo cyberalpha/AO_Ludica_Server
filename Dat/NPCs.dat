@@ -44,26 +44,34 @@ NPCS PRETORIANOS
 ##############NÚMEROS LIBRES##################
 ##############################################
 
-36
-149 a 499
-563
+Rangos y números realmente faltantes (NPC1 a NPC906)
 
-571
-572
-580
+158 a 499 (342 números: del 158 al 499 inclusive)
+
+563 (1 número)
+
+580 (1 número)
+
+658 a 699 (42 números: del 658 al 699 inclusive)
+
+712 a 899 (188 números: del 712 al 899 inclusive)
+
+En total faltan 574 índices dentro del rango 1–906 (hay 332 bloques [NPCn] definidos en el archivo).
+
 ##### NPC de los Juegos ###### 
+
 581 Elemental Ardiénte
 
-Actual Npc con Nro más alto: 616
+##############################################
 
+Actual Npc con Nro más alto: 906
 
 ##############################################
 ###############OBSERVACIONES##################
 ##############################################
 
-1) lOS NPCs pretorianos se numeran del 900 a 904 (NO CAMBIAR)
+1) lOs NPCs pretorianos se numeran del 900 a 904 (NO CAMBIAR)
 2) Al crear un nuevo NPCS traten de asignar primero los números libres que se detallan arriba, intentando asignar pirmero los números más bajos.
-
 
 ##############################################
 ##############################################
@@ -75,11 +83,8 @@ Actual Npc con Nro más alto: 616
 'esto sirve para que los GMS puedan ver la lista completa de npcs a invocar en una ventanita.
 NumNPCs=906
 
-
-
-
 ##############################################################
-#####################NPCS VENDECASAS##########################
+#################### NPCS VENDECASAS #########################
 ##############################################################
 
 [NPC34] 'Propiedades Ulla 
@@ -229,11 +234,8 @@ Obj8=611-0
 InvReSpawn=1
 BackUp=1
 
-
-
-
 ##############################################################
-###################NPCS RESUCITADORES#########################
+################## NPCS RESUCITADORES ########################
 ##############################################################
 
 [NPC5]
@@ -270,11 +272,8 @@ Alineacion=0
 Comercia=0
 BackUp=0
 
-
-
-
 ##############################################################
-###################NPCS ENLISTADORES##########################
+################## NPCS ENLISTADORES #########################
 ##############################################################
 
 [NPC72]
@@ -313,11 +312,8 @@ Comercia=0
 Faccion=1
 BackUp=0
 
-
-
-
 ##############################################################
-####################NPCS ENTRENADORES#########################
+################### NPCS ENTRENADORES ########################
 ##############################################################
 
 [NPC60] 'Entrenador de Banderbill
@@ -355,7 +351,7 @@ Head=6
 Heading=3
 Body=57
 Movement=1
-attackable=0
+Attackable=0
 ReSpawn=0
 Hostile=0
 Domable=0
@@ -378,7 +374,7 @@ BackUp=0
 
 
 ##############################################################
-#######################NPCS VARIOS############################
+###################### NPCS VARIOS ###########################
 ##############################################################
 
 [NPC16] 'npc centinela
@@ -433,11 +429,8 @@ Alineacion=1
 Comercia=0
 BackUp=0
 
-
-
-
 ##############################################################
-####################NPCS COMERCIANTES#########################
+################### NPCS COMERCIANTES ########################
 ##############################################################
 
 [NPC14] 'Vende Pociones
@@ -502,11 +495,11 @@ Alineacion=0
 Comercia=1
 TipoItems=20
 NROITEMS=5
-Obj1=478-1000 'Arco simple
-Obj2=479-1000 'Arco reforzado
-Obj3=663-1000 'Arco simple reforzado
-Obj4=198-1000 'Serrucho
-Obj5=480-3000 'Flecha
+Obj1=198-1000 'Serrucho
+Obj2=480-3000 'Flecha
+Obj3=478-1000 'Arco simple
+Obj4=479-1000 'Arco reforzado
+Obj5=663-1000 'Arco simple reforzado
 'Agregar muebles
 BackUp=1
 
@@ -618,6 +611,7 @@ Obj9=128-100
 Obj10=404-500
 BackUp=1
 InvReSpawn=1
+
 #############################################
 
 [NPC9] 'Provisiones Newbie Dungeon
@@ -636,22 +630,22 @@ Alineacion=0
 Comercia=1
 TipoItems=1
 NROITEMS=21
-Obj1=1-1000 'Manzana Roja
-Obj2=158-1000 'Banana
-Obj3=22-1000 'Frutas del Bosque
-Obj4=754-1000 'Rábano
-Obj5=29-1000 'Sandía
-Obj6=23-1000 'Pan de trigo
-Obj7=24-1000 'Pan de maiz
-Obj8=21-1000'Porción de Tarta
-Obj9=25-1000 'Pastel
-Obj10=43-1000 'Botella de Agua
+Obj1=1-1000    'Manzana Roja
+Obj2=158-1000  'Banana
+Obj3=22-1000   'Frutas del Bosque
+Obj4=754-1000  'Rábano
+Obj5=29-1000   'Sandía
+Obj6=23-1000   'Pan de trigo
+Obj7=24-1000   'Pan de maiz
+Obj8=21-1000   'Porción de Tarta
+Obj9=25-1000   'Pastel
+Obj10=43-1000  'Botella de Agua
 Obj11=498-1000 'Sidra
 Obj12=161-1000 'Jugo de Frutas
-Obj13=28-1000 'Queso de cabra
-Obj14=26-1000 'Ave
-Obj15=27-1000 'Chuleta
-Obj16=42-1000 'Botella de vino
+Obj13=28-1000  'Queso de cabra
+Obj14=26-1000  'Ave
+Obj15=27-1000  'Chuleta
+Obj16=42-1000  'Botella de vino
 Obj17=557-1000 'Botella de Vino de Canela
 Obj18=622-1000 'Barrilito de Cerveza
 Obj19=160-1000 'Cerveza
@@ -677,22 +671,22 @@ Alineacion=0
 Comercia=1
 TipoItems=1
 NROITEMS=21
-Obj1=1-1000 'Manzana Roja
-Obj2=158-1000 'Banana
-Obj3=22-1000 'Frutas del Bosque
-Obj4=754-1000 'Rábano
-Obj5=29-1000 'Sandía
-Obj6=23-1000 'Pan de trigo
-Obj7=24-1000 'Pan de maiz
-Obj8=21-1000'Porción de Tarta
-Obj9=25-1000 'Pastel
-Obj10=43-1000 'Botella de Agua
+Obj1=1-1000    'Manzana Roja
+Obj2=158-1000  'Banana
+Obj3=22-1000   'Frutas del Bosque
+Obj4=754-1000  'Rábano
+Obj5=29-1000   'Sandía
+Obj6=23-1000   'Pan de trigo
+Obj7=24-1000   'Pan de maiz
+Obj8=21-1000   'Porción de Tarta
+Obj9=25-1000   'Pastel
+Obj10=43-1000  'Botella de Agua
 Obj11=498-1000 'Sidra
 Obj12=161-1000 'Jugo de Frutas
-Obj13=28-1000 'Queso de cabra
-Obj14=26-1000 'Ave
-Obj15=27-1000 'Chuleta
-Obj16=42-1000 'Botella de vino
+Obj13=28-1000  'Queso de cabra
+Obj14=26-1000  'Ave
+Obj15=27-1000  'Chuleta
+Obj16=42-1000  'Botella de vino
 Obj17=557-1000 'Botella de Vino de Canela
 Obj18=622-1000 'Barrilito de Cerveza
 Obj19=160-1000 'Cerveza
@@ -718,28 +712,28 @@ Alineacion=0
 Comercia=1
 TipoItems=3
 NROITEMS=23
-Obj1=675-1000 'Vestimenta Imperial
-Obj2=676-1000 'Vestimenta Imperial (E/G)
-Obj3=516-1000 'Túnica de Maga del Imperio (H/E/EO-M)
-Obj4=517-1000 'Túnica de Mago del Imperio
-Obj5=521-1000 'Armadura Real
-Obj6=372-1000 'Manto de Sacerdote del Imperio
-Obj7=1039-1000 'Manto de Sacerdote del Imperio (E/G)
-Obj8=492-1000 'Armadura Real (E/G)
-Obj9=549-1000 'Túnica de Mago del Imperio (E/G)
-Obj10=679-1000 'Túnica Conspicua de Mago Imperial
-Obj11=629-1000 'Armadura Nobilísima
-Obj12=680-1000 'Armadura de Gran Sacerdote Imperial
+Obj1=675-1000   'Vestimenta Imperial
+Obj2=676-1000   'Vestimenta Imperial (E/G)
+Obj3=516-1000   'Túnica de Maga del Imperio (H/E/EO-M)
+Obj4=517-1000   'Túnica de Mago del Imperio
+Obj5=521-1000   'Armadura Real
+Obj6=372-1000   'Manto de Sacerdote del Imperio
+Obj7=1039-1000  'Manto de Sacerdote del Imperio (E/G)
+Obj8=492-1000   'Armadura Real (E/G)
+Obj9=549-1000   'Túnica de Mago del Imperio (E/G)
+Obj10=679-1000  'Túnica Conspicua de Mago Imperial
+Obj11=629-1000  'Armadura Nobilísima
+Obj12=680-1000  'Armadura de Gran Sacerdote Imperial
 Obj13=1040-1000 'Armadura de Gran Sacerdote Imperial (E/G)
-Obj14=520-1000 'Armadura de Gran Sacerdotisa Imperial (H/E/EO-M)
-Obj15=521-1000 'Armadura Real
-Obj16=681-1000 'Armadura Nobilísima (E/G)
-Obj17=682-1000 'Túnica Conspicua de Mago Imperial (E/G)
-Obj18=687-1000 'Túnica Palatina
-Obj19=688-1000 'Pequeña Túnica Palatina (E/G)
-Obj20=691-1000 'Armadura de Ilustre Caballero
-Obj21=693-1000 'Armadura Magna (H/E/EO-M)
-Obj22=694-1000 'Armadura de Ilustre Caballero (E/G)
+Obj14=520-1000  'Armadura de Gran Sacerdotisa Imperial (H/E/EO-M)
+Obj15=521-1000  'Armadura Real
+Obj16=681-1000  'Armadura Nobilísima (E/G)
+Obj17=682-1000  'Túnica Conspicua de Mago Imperial (E/G)
+Obj18=687-1000  'Túnica Palatina
+Obj19=688-1000  'Pequeña Túnica Palatina (E/G)
+Obj20=691-1000  'Armadura de Ilustre Caballero
+Obj21=693-1000  'Armadura Magna (H/E/EO-M)
+Obj22=694-1000  'Armadura de Ilustre Caballero (E/G)
 Obj23=1038-1000 'Escudo Real
 BackUp=1
 
@@ -761,26 +755,26 @@ Alineacion=0
 Comercia=1
 TipoItems=3
 NROITEMS=21
-Obj1=677-1000 'Vestimenta Legionaria
-Obj2=678-1000 'Vestimenta Legionaria (E/G)
-Obj3=509-1000 'Túnica de Maga Oscura (H/E/EO-M)
-Obj4=518-1000 'Túnica de Mago Oscuro
-Obj5=369-1000 'Armadura Legionaria
-Obj6=523-1000 'Manto de Sacerdote Demoníaco
-Obj7=1041-1000 'Manto de Sacerdote Demoníaco (E/G)
-Obj8=379-1000 'Armadura Legionaria (E/G)
-Obj9=558-1000 'Túnica de Mago Oscuro (E/G)
-Obj10=634-1000 'Túnica Egregia de Mago Oscuro
-Obj11=635-1000 'Armadura Lóbrega (H/E/EO-M)
-Obj12=683-1000 'Armadura Lóbrega
-Obj13=684-1000 'Armadura de Gran Sacerdote Demoníaco
+Obj1=677-1000   'Vestimenta Legionaria
+Obj2=678-1000   'Vestimenta Legionaria (E/G)
+Obj3=509-1000   'Túnica de Maga Oscura (H/E/EO-M)
+Obj4=518-1000   'Túnica de Mago Oscuro
+Obj5=369-1000   'Armadura Legionaria
+Obj6=523-1000   'Manto de Sacerdote Demoníaco
+Obj7=1041-1000  'Manto de Sacerdote Demoníaco (E/G)
+Obj8=379-1000   'Armadura Legionaria (E/G)
+Obj9=558-1000   'Túnica de Mago Oscuro (E/G)
+Obj10=634-1000  'Túnica Egregia de Mago Oscuro
+Obj11=635-1000  'Armadura Lóbrega (H/E/EO-M)
+Obj12=683-1000  'Armadura Lóbrega
+Obj13=684-1000  'Armadura de Gran Sacerdote Demoníaco
 Obj14=1042-1000 'Armadura de Gran Sacerdote Demoníaco (E/G)
-Obj15=685-1000 'Armadura Lóbrega (E/G)
-Obj16=686-1000 'Túnica Egregia de Mago Oscuro (E/G)
-Obj17=689-1000 'Túnica Avernal
-Obj18=690-1000 'Pequeña Túnica Avernal (E/G)
-Obj19=701-1000 'Armadura Infame
-Obj20=695-1000 'Armadura de Pequeño Pandemonium (E/G)
+Obj15=685-1000  'Armadura Lóbrega (E/G)
+Obj16=686-1000  'Túnica Egregia de Mago Oscuro (E/G)
+Obj17=689-1000  'Túnica Avernal
+Obj18=690-1000  'Pequeña Túnica Avernal (E/G)
+Obj19=701-1000  'Armadura Infame
+Obj20=695-1000  'Armadura de Pequeño Pandemonium (E/G)
 Obj21=1037-1000 'Escudo Legionario
 BackUp=1
 
@@ -801,15 +795,15 @@ Alineacion=0
 Comercia=1
 TipoItems=3
 NROITEMS=15
-Obj1=879-1000 'Vestido Bordado de Gala (H/E/EO-M)
-Obj2=880-1000 'Túnica del Oráculo (H/E/EO-M)
-Obj3=884-1000 'Cota de Anillas Compuesta (H/E/EO-M)
-Obj4=885-1000 'Armadura Liviana de Hierro (H/E/EO-M)
-Obj5=886-1000 'Vestido de Arquera (H/E/EO-M)
-Obj6=891-1000 'Armadura de Cuero de Oso Pardo (H/E/EO-M)
-Obj7=892-1000 'Coraza Compuesta Roja (H/E/EO-M)
-Obj8=893-1000 'Anillas Con Manto Verde (H/E/EO-M)
-Obj9=894-1000 'Armadura de Cruzado (H/E/EO-M)
+Obj1=879-1000  'Vestido Bordado de Gala (H/E/EO-M)
+Obj2=880-1000  'Túnica del Oráculo (H/E/EO-M)
+Obj3=884-1000  'Cota de Anillas Compuesta (H/E/EO-M)
+Obj4=885-1000  'Armadura Liviana de Hierro (H/E/EO-M)
+Obj5=886-1000  'Vestido de Arquera (H/E/EO-M)
+Obj6=891-1000  'Armadura de Cuero de Oso Pardo (H/E/EO-M)
+Obj7=892-1000  'Coraza Compuesta Roja (H/E/EO-M)
+Obj8=893-1000  'Anillas Con Manto Verde (H/E/EO-M)
+Obj9=894-1000  'Armadura de Cruzado (H/E/EO-M)
 Obj10=896-1000 'Túnica de Morgana (H/E/EO-M)
 Obj11=899-1000 'Cota de Peto Liso (H/E/EO-M)
 Obj12=900-1000 'Anillas Con Manto Desgastado (H/E/EO-M)
@@ -861,15 +855,15 @@ Alineacion=0
 Comercia=1
 TipoItems=3
 NROITEMS=20
-Obj1=908-1000 'Vestimentas de Pescador (E/G)
-Obj2=910-1000 'Atuendo de Gnomo (E/G)
-Obj3=911-1000 'Vestimenta Bordo de Poblador (E/G)
-Obj4=912-1000 'Vestimenta Verde de Poblador (E/G)
-Obj5=913-1000 'Ropaje de Ermitaño (E/G)
-Obj6=915-1000 'Ropaje de Aldeano (E/G)
-Obj7=916-1000 'Vestimenta Elegante (E/G)
-Obj8=917-1000 'Vestimenta de Minero (E/G)
-Obj9=918-1000 'Gabán de Cuero Pequeño (E/G)
+Obj1=908-1000  'Vestimentas de Pescador (E/G)
+Obj2=910-1000  'Atuendo de Gnomo (E/G)
+Obj3=911-1000  'Vestimenta Bordo de Poblador (E/G)
+Obj4=912-1000  'Vestimenta Verde de Poblador (E/G)
+Obj5=913-1000  'Ropaje de Ermitaño (E/G)
+Obj6=915-1000  'Ropaje de Aldeano (E/G)
+Obj7=916-1000  'Vestimenta Elegante (E/G)
+Obj8=917-1000  'Vestimenta de Minero (E/G)
+Obj9=918-1000  'Gabán de Cuero Pequeño (E/G)
 Obj10=919-1000 'Alifafe de Serpiente (E/G)
 Obj11=920-1000 'Ropaje de Herrero (E/G)
 Obj12=921-1000 'Túnica Sírica Elegante (E/G)
@@ -900,15 +894,15 @@ Alineacion=0
 Comercia=1
 TipoItems=3
 NROITEMS=15
-Obj1=909-1000 'Vestido de Novia (E/G-M)
-Obj2=914-1000 'Ropaje de Aldeana (E/G-M)
-Obj3=925-1000 'Peto de Gladiadora (E/G-M)
-Obj4=926-1000 'Hombreras de Amazona (E/G-M)
-Obj5=931-1000 'Vestido Elegante Púrpura (E/G)
-Obj6=933-1000 'Cota Liviana Verde (E/G-M)
-Obj7=935-1000 'Cotas con Peto Compuesto (E/G-M)
-Obj8=936-1000 'Túnica de Gran Hechicera (E/G-M)
-Obj9=938-1000 'Traje de Bruja (E/G-M)
+Obj1=909-1000  'Vestido de Novia (E/G-M)
+Obj2=914-1000  'Ropaje de Aldeana (E/G-M)
+Obj3=925-1000  'Peto de Gladiadora (E/G-M)
+Obj4=926-1000  'Hombreras de Amazona (E/G-M)
+Obj5=931-1000  'Vestido Elegante Púrpura (E/G)
+Obj6=933-1000  'Cota Liviana Verde (E/G-M)
+Obj7=935-1000  'Cotas con Peto Compuesto (E/G-M)
+Obj8=936-1000  'Túnica de Gran Hechicera (E/G-M)
+Obj9=938-1000  'Traje de Bruja (E/G-M)
 Obj10=941-1000 'Traje Seductor de Pitonisa (E/G-M)
 Obj11=942-1000 'Vestido de Gala Turquesa (E/G-M)
 Obj12=934-1000 'Cotas Livianas (E/G)
@@ -934,15 +928,15 @@ Alineacion=0
 Comercia=1
 TipoItems=3
 NROITEMS=14
-Obj1=943-1000 'Sobrevesta Élfica (H/E/EO)
-Obj2=944-1000 'Vestido Aurë (H/E/EO-M)
-Obj3=945-1000 'Vestido de Gala Alcarinqua (H/E/EO-M)
-Obj4=946-1000 'Vestimentas de Poblador Élfico (H/E/EO)
-Obj5=947-1000 'Hábito Liviano de Ritual (H/E/EO)
-Obj6=948-1000 'Vestido Bordado de Elite (H/E/EO-M)
-Obj7=949-1000 'Hábito Liviano de Ritual (H/E/EO-M)
-Obj8=950-1000 'Sírica Élfica Rojiza (H/E/EO-M)
-Obj9=951-1000 'Prenda de la Naturaleza (H/E/EO-M)
+Obj1=943-1000  'Sobrevesta Élfica (H/E/EO)
+Obj2=944-1000  'Vestido Aurë (H/E/EO-M)
+Obj3=945-1000  'Vestido de Gala Alcarinqua (H/E/EO-M)
+Obj4=946-1000  'Vestimentas de Poblador Élfico (H/E/EO)
+Obj5=947-1000  'Hábito Liviano de Ritual (H/E/EO)
+Obj6=948-1000  'Vestido Bordado de Elite (H/E/EO-M)
+Obj7=949-1000  'Hábito Liviano de Ritual (H/E/EO-M)
+Obj8=950-1000  'Sírica Élfica Rojiza (H/E/EO-M)
+Obj9=951-1000  'Prenda de la Naturaleza (H/E/EO-M)
 Obj10=952-1000 'Ropa de Explorador Élfico (H/E/EO)
 Obj11=953-1000 'Manto Élfico Púrpura (H/E/EO-M)
 Obj12=954-1000 'Hábito de Ritual de Hombre (H/E/EO)
@@ -967,15 +961,15 @@ Alineacion=0
 Comercia=1
 TipoItems=3
 NROITEMS=18
-Obj1=957-1000 'Vestido de Enana (E/G-M)
-Obj2=958-1000 'Vestimenta Común (E/G)
-Obj3=959-1000 'Ropa de Carpintero Enano (E/G)
-Obj4=960-1000 'Ropa de Leñador (E/G)
-Obj5=961-1000 'Ropa de Minero (E/G)
-Obj6=962-1000 'Túnica Elegante (E/G)
-Obj7=963-1000 'Ropaje de Luchador de Las Minas (E/G)
-Obj8=964-1000 'Ropa de Viajero (E/G)
-Obj9=965-1000 'Antigua Armadura Dorada (E/G)
+Obj1=957-1000  'Vestido de Enana (E/G-M)
+Obj2=958-1000  'Vestimenta Común (E/G)
+Obj3=959-1000  'Ropa de Carpintero Enano (E/G)
+Obj4=960-1000  'Ropa de Leñador (E/G)
+Obj5=961-1000  'Ropa de Minero (E/G)
+Obj6=962-1000  'Túnica Elegante (E/G)
+Obj7=963-1000  'Ropaje de Luchador de Las Minas (E/G)
+Obj8=964-1000  'Ropa de Viajero (E/G)
+Obj9=965-1000  'Antigua Armadura Dorada (E/G)
 Obj10=966-1000 'Alifafe de Pirata (E/G)
 Obj11=967-1000 'Ropas de Buscador (E/G)
 Obj12=968-1000 'Armadura Grabada Completa (E/G)
@@ -1014,26 +1008,6 @@ Obj7=983-1000 'Piwafwi Purpura del Silencio (H/E/EO)
 Obj8=984-1000 'Piwafwi Alto Narbondel (H/E/EO)
 Obj9=985-1000 'Piwafwi Socere de Lloth (H/E/EO-M)
 BackUp=1
-
-##############################################
-
-[NPC36] 'Borracho
-Name=Astor Borracho
-NpcType=0
-Desc=Sos un amigo...
-Head=2140
-Body=285
-Heading=3
-Movement=1
-Attackable=0
-ReSpawn=0
-Hostile=0
-Domable=0
-Alineacion=0
-Comercia=0
-
-
-
 
 ##############################################################
 ####################NPCS DECORATIVOS##########################
@@ -1110,6 +1084,23 @@ Alineacion=0
 Comercia=0
 BackUp=0
 
+##############################################
+
+[NPC36] 'Borracho
+Name=Astor Borracho
+NpcType=0
+Desc=Sos un amigo...
+Head=2140
+Body=285
+Heading=3
+Movement=1
+Attackable=0
+ReSpawn=0
+Hostile=0
+Domable=0
+Alineacion=0
+Comercia=0
+
 #############################################
 
 [NPC118]
@@ -1120,7 +1111,7 @@ Head=101
 Heading=3
 Body=348
 Movement=2
-attackable=0
+Attackable=0
 ReSpawn=0
 Hostile=0
 Domable=0
@@ -1147,7 +1138,7 @@ Comercia=0
 
 ##############################################
 
-[NPC129] 'Profeta loco
+[NPC129] 'Profeta
 Name=Gael Azrraed Profeta
 NpcType=0
 Desc=¡Un tiempo y tiempos; y la mitad de un tiempo!
@@ -1175,7 +1166,7 @@ Desc=Aprovechad que la pesca es buena a estas horas... Si deseas pescar, puedes 
 Head=60
 Body=75
 Heading=3
-Movement=0
+Movement=1
 Attackable=0
 ReSpawn=0
 Hostile=0
@@ -1192,7 +1183,7 @@ Desc=Hey tú, ¿Qué me andas mirando? He matado Medusas en peligrosos Dungeons des
 Head=2280
 Body=285
 Heading=3
-Movement=0
+Movement=2
 Attackable=0
 ReSpawn=0
 Hostile=0
@@ -1209,7 +1200,7 @@ Desc=¡¡¿EH, EH?!! ¡no! ¡Yo no he hecho nada! ¡Vete si no quieres problemas!
 Head=2154
 Body=31
 Heading=3
-Movement=0
+Movement=2
 Attackable=0
 ReSpawn=0
 Hostile=0
@@ -1226,7 +1217,7 @@ Desc=Shhh, ten cuidado, planeo raptar al Demonio. Buscaré refuerzos y la ciudad 
 Head=2050
 Body=378
 Heading=3
-Movement=0
+Movement=2
 Attackable=0
 ReSpawn=0
 Hostile=0
@@ -1260,7 +1251,7 @@ Desc=¡Maldito seas Cristophelico Tarsatir! Me obligan limpiar esta mugrosa ciuda
 Head=63
 Body=641
 Heading=3
-Movement=0
+Movement=2
 Attackable=0
 ReSpawn=0
 Hostile=0
@@ -1277,7 +1268,7 @@ Desc=¿Qué miras tú? ¿Acaso quieres sufrir?
 Head=69
 Body=442
 Heading=3
-Movement=0
+Movement=2
 Attackable=0
 ReSpawn=0
 Hostile=0
@@ -1294,7 +1285,7 @@ Desc=El Rey es avaro y sus terratenientes también, dame algo por favor, no seas 
 Head=0
 Body=411
 Heading=3
-Movement=1
+Movement=2
 Attackable=0
 ReSpawn=0
 Hostile=0
@@ -1311,7 +1302,7 @@ Desc=Cuando hayas caido en combate, puedes acercarte al sacerdote de la ciudad p
 Head=2050
 Body=381
 Heading=3
-Movement=0
+Movement=2
 Attackable=0
 ReSpawn=0
 Hostile=0
@@ -1328,7 +1319,7 @@ Desc=Que la Diosa naturaleza te guíe.
 Head=67
 Body=357
 Heading=3
-Movement=0
+Movement=2
 Attackable=0
 ReSpawn=0
 Hostile=0
@@ -1395,7 +1386,7 @@ Desc=En las batallas más escalofriantes, más sangrientas... Un bardo siempre est
 Head=0
 Body=418
 Heading=3
-Movement=0
+Movement=1
 Attackable=0
 ReSpawn=0
 Hostile=0
@@ -1412,7 +1403,7 @@ Desc=Mis melodías podrían hacer que hasta el más hábil guerrero, caiga a mis pie
 Head=0
 Body=419
 Heading=3
-Movement=0
+Movement=2
 Attackable=0
 ReSpawn=0
 Hostile=0
@@ -1429,7 +1420,7 @@ Desc=Cuando te encuentres solo, perdido, sin saber para dónde correr... Respira 
 Head=0
 Body=420
 Heading=3
-Movement=0
+Movement=2
 Attackable=0
 ReSpawn=0
 Hostile=0
@@ -1484,7 +1475,7 @@ Comercia=0
 BackUp=1 
 
 ##############################################################
-#####################NPCS ULLATHORPE##########################
+#################### NPCS ULLATHORPE #########################
 ##############################################################
 
 [NPC8] 'Provisiones Ulla
@@ -1505,20 +1496,20 @@ TipoItems=1
 NROITEMS=21
 Obj1=1-1000 'Manzana Roja
 Obj2=158-1000 'Banana
-Obj3=22-1000 'Frutas del Bosque
-Obj4=754-1000 'Rábano
-Obj5=29-1000 'Sandía
-Obj6=23-1000 'Pan de trigo
-Obj7=24-1000 'Pan de maiz
-Obj8=21-1000'Porción de Tarta
-Obj9=25-1000 'Pastel
-Obj10=43-1000 'Botella de Agua
+Obj3=22-1000   'Frutas del Bosque
+Obj4=754-1000  'Rábano
+Obj5=29-1000   'Sandía
+Obj6=23-1000   'Pan de trigo
+Obj7=24-1000   'Pan de maiz
+Obj8=21-1000   'Porción de Tarta
+Obj9=25-1000   'Pastel
+Obj10=43-1000  'Botella de Agua
 Obj11=498-1000 'Sidra
 Obj12=161-1000 'Jugo de Frutas
-Obj13=28-1000 'Queso de cabra
-Obj14=26-1000 'Ave
-Obj15=27-1000 'Chuleta
-Obj16=42-1000 'Botella de vino
+Obj13=28-1000  'Queso de cabra
+Obj14=26-1000  'Ave
+Obj15=27-1000  'Chuleta
+Obj16=42-1000  'Botella de vino
 Obj17=557-1000 'Botella de Vino de Canela
 Obj18=622-1000 'Barrilito de Cerveza
 Obj19=160-1000 'Cerveza
@@ -1544,15 +1535,15 @@ Alineacion=0
 Comercia=1
 TipoItems=2
 NROITEMS=23
-Obj1=389-1000 'Martillo de Herrero
-Obj2=15-1000 'Daga
-Obj3=619-1000 'Daga Envenenada
-Obj4=9-1000 'Horquilla
-Obj5=2-1000 'Espada Larga
-Obj6=753-1000 'Mayal
-Obj7=19-1000 'Espada de dos manos
-Obj8=401-1000 'Martillo de Guerra
-Obj9=125-1000 'Sable
+Obj1=389-1000  'Martillo de Herrero
+Obj2=15-1000   'Daga
+Obj3=619-1000  'Daga Envenenada
+Obj4=9-1000    'Horquilla
+Obj5=2-1000    'Espada Larga
+Obj6=753-1000  'Mayal
+Obj7=19-1000   'Espada de dos manos
+Obj8=401-1000  'Martillo de Guerra
+Obj9=125-1000  'Sable
 Obj10=399-1000 'Cimitarra
 Obj11=124-1000 'Katana
 Obj12=990-1000 'Mazo del Juicio
@@ -1586,14 +1577,27 @@ Domable=0
 Alineacion=0
 Comercia=1
 TipoItems=24
-NROITEMS=7
-Obj1=363-1000 'Ataque de Hambre
-Obj2=199-1000 'Dardo Mágico
-Obj3=200-1000 'Antídoto Mágico
-Obj4=197-1000 'Flecha Mágica
-Obj5=658-1000 'Vara de Fresno
-Obj6=659-1000 'Bastón nudoso
-Obj7=205-1000 'Proyectil Etéreo
+NROITEMS=20
+Obj1=200-1000  'Antídoto Mágico
+Obj2=201-1000  'Aura Sanadora
+Obj3=363-1000  'Ataque de Hambre
+Obj4=364-1000  'Terrible Hambre de Igôr
+Obj5=202-1000  'Toxina
+Obj6=197-1000  'Flecha Mágica
+Obj7=204-1000  'Flecha Eléctrica
+Obj8=205-1000  'Proyectil Etéreo
+Obj9=361-1000  'Tormenta de Fuego
+Obj10=206-1000 'Paralizar
+Obj11=207-1000 'Devolver Movilidad
+Obj12=396-1000 'Celeridad
+Obj13=470-1000 'Fuerza
+Obj14=380-1000 'Invocación de Ultratumba
+Obj15=394-1000 'LLamado a la Naturaleza
+Obj16=395-1000 'Llamado Nigromante
+Obj17=658-1000 'Vara de Fresno
+Obj18=659-1000 'Bastón nudoso
+Obj19=661-1000 'Sombrero de Aprendiz
+Obj20=383-1000 'Sombrero de Aprendiz Avanzado
 BackUp=1
 
 #############################################
@@ -1614,9 +1618,9 @@ Alineacion=0
 Comercia=1
 TipoItems=3
 NROITEMS=9
-Obj1=31-1000 'Vestimentas Comunes
-Obj2=32-1000 'Vestimentas Comunes
-Obj3=35-1000 'Vestimentas Comunes
+Obj1=31-1000  'Vestimentas Comunes
+Obj2=32-1000  'Vestimentas Comunes
+Obj3=35-1000  'Vestimentas Comunes
 Obj4=641-1000 'Ropa de Pordiosero
 Obj5=501-1000 'Ropa de Campesino
 Obj6=135-1000 'Túnica Roja Burda
@@ -1692,18 +1696,15 @@ Alineacion=0
 Comercia=1
 TipoItems=3
 NROITEMS=5
-Obj1=30-1000 'Armadura de Cuero
-Obj2=529-1000 'Armadura de Cuero (H/E/EO-M)
-Obj3=668-1000 'Armadura de Cuero (E/G)
+Obj1=30-1000   'Armadura de Cuero
+Obj2=529-1000  'Armadura de Cuero (H/E/EO-M)
+Obj3=668-1000  'Armadura de Cuero (E/G)
 Obj4=1001-1000 'Casco de Águila
 Obj5=1002-1000 'Casco de Lobo
 BackUp=1
 
-
-
-
 ##############################################################
-########################NPCS NIX##############################
+####################### NPCS NIX #############################
 ##############################################################
 
 [NPC15] 'Provisiones Nix
@@ -1722,22 +1723,22 @@ Alineacion=0
 Comercia=1
 TipoItems=1
 NROITEMS=21
-Obj1=1-1000 'Manzana Roja
-Obj2=158-1000 'Banana
-Obj3=22-1000 'Frutas del Bosque
-Obj4=754-1000 'Rábano
-Obj5=29-1000 'Sandía
-Obj6=23-1000 'Pan de trigo
-Obj7=24-1000 'Pan de maiz
-Obj8=21-1000'Porción de Tarta
-Obj9=25-1000 'Pastel
-Obj10=43-1000 'Botella de Agua
+Obj1=1-1000    'Manzana Roja
+Obj2=158-1000  'Banana
+Obj3=22-1000   'Frutas del Bosque
+Obj4=754-1000  'Rábano
+Obj5=29-1000   'Sandía
+Obj6=23-1000   'Pan de trigo
+Obj7=24-1000   'Pan de maiz
+Obj8=21-1000   'Porción de Tarta
+Obj9=25-1000   'Pastel
+Obj10=43-1000  'Botella de Agua
 Obj11=498-1000 'Sidra
 Obj12=161-1000 'Jugo de Frutas
-Obj13=28-1000 'Queso de cabra
-Obj14=26-1000 'Ave
-Obj15=27-1000 'Chuleta
-Obj16=42-1000 'Botella de vino
+Obj13=28-1000  'Queso de cabra
+Obj14=26-1000  'Ave
+Obj15=27-1000  'Chuleta
+Obj16=42-1000  'Botella de vino
 Obj17=557-1000 'Botella de Vino de Canela
 Obj18=622-1000 'Barrilito de Cerveza
 Obj19=160-1000 'Cerveza
@@ -1763,15 +1764,15 @@ Alineacion=0
 Comercia=1
 TipoItems=2
 NROITEMS=23
-Obj1=389-1000 'Martillo de Herrero
-Obj2=15-1000 'Daga
-Obj3=619-1000 'Daga Envenenada
-Obj4=9-1000 'Horquilla
-Obj5=2-1000 'Espada Larga
-Obj6=753-1000 'Mayal
-Obj7=19-1000 'Espada de dos manos
-Obj8=401-1000 'Martillo de Guerra
-Obj9=125-1000 'Sable
+Obj1=389-1000  'Martillo de Herrero
+Obj2=15-1000   'Daga
+Obj3=619-1000  'Daga Envenenada
+Obj4=9-1000    'Horquilla
+Obj5=2-1000    'Espada Larga
+Obj6=753-1000  'Mayal
+Obj7=19-1000   'Espada de dos manos
+Obj8=401-1000  'Martillo de Guerra
+Obj9=125-1000  'Sable
 Obj10=399-1000 'Cimitarra
 Obj11=124-1000 'Katana
 Obj12=990-1000 'Mazo del Juicio
@@ -1805,14 +1806,27 @@ Domable=0
 Alineacion=0
 Comercia=1
 TipoItems=24
-NROITEMS=7
-Obj1=201-1000 'Aura Sanadora
-Obj2=204-1000 'Flecha Eléctrica
-Obj3=364-1000 'Terrible Hambre de Igôr
-Obj4=205-1000 'Proyectil Etéreo
-Obj5=380-1000 'Invocación de Ultratumba
-Obj6=661-1000 'Sombrero de Aprendiz
-Obj7=383-1000 'Sombrero de Aprendiz Avanzado
+NROITEMS=20
+Obj1=200-1000  'Antídoto Mágico
+Obj2=201-1000  'Aura Sanadora
+Obj3=363-1000  'Ataque de Hambre
+Obj4=364-1000  'Terrible Hambre de Igôr
+Obj5=202-1000  'Toxina
+Obj6=197-1000  'Flecha Mágica
+Obj7=204-1000  'Flecha Eléctrica
+Obj8=205-1000  'Proyectil Etéreo
+Obj9=361-1000  'Tormenta de Fuego
+Obj10=206-1000 'Paralizar
+Obj11=207-1000 'Devolver Movilidad
+Obj12=396-1000 'Celeridad
+Obj13=470-1000 'Fuerza
+Obj14=380-1000 'Invocación de Ultratumba
+Obj15=394-1000 'LLamado a la Naturaleza
+Obj16=395-1000 'Llamado Nigromante
+Obj17=658-1000 'Vara de Fresno
+Obj18=659-1000 'Bastón nudoso
+Obj19=661-1000 'Sombrero de Aprendiz
+Obj20=383-1000 'Sombrero de Aprendiz Avanzado
 BackUp=1
 
 #############################################
@@ -1833,11 +1847,11 @@ Alineacion=0
 Comercia=1
 TipoItems=3
 NROITEMS=10
-Obj1=31-1000 'Vestimentas Comunes
-Obj2=32-1000 'Vestimentas Comunes
-Obj3=35-1000 'Vestimentas Comunes
-Obj4=45-1000 'Ropa de Clan
-Obj5=80-1000 'Ropa de Clan
+Obj1=31-1000  'Vestimentas Comunes
+Obj2=32-1000  'Vestimentas Comunes
+Obj3=35-1000  'Vestimentas Comunes
+Obj4=45-1000  'Ropa de Clan
+Obj5=80-1000  'Ropa de Clan
 Obj6=501-1000 'Ropa de Campesino
 Obj7=135-1000 'Túnica Roja Burda
 obj8=238-1000 'Túnica Azul
@@ -1912,21 +1926,18 @@ Alineacion=0
 Comercia=1
 TipoItems=3
 NROITEMS=8
-Obj1=30-1000 'Armadura de Cuero
-Obj2=529-1000 'Armadura de Cuero (H/E/EO-M)
-Obj3=668-1000 'Armadura de Cuero (E/G)
-Obj4=359-1000 'Cota de Mallas
-Obj5=499-1000 'Cota de Mallas (H/E/EO-M)
-Obj6=667-1000 'Cota de Mallas (E/G)
+Obj1=30-1000   'Armadura de Cuero
+Obj2=529-1000  'Armadura de Cuero (H/E/EO-M)
+Obj3=668-1000  'Armadura de Cuero (E/G)
+Obj4=359-1000  'Cota de Mallas
+Obj5=499-1000  'Cota de Mallas (H/E/EO-M)
+Obj6=667-1000  'Cota de Mallas (E/G)
 Obj7=1001-1000 'Casco de Águila
 Obj8=1002-1000 'Casco de Lobo
 BackUp=1
 
-
-
-
 ##############################################################
-#####################NPCS BANDERBILL##########################
+#################### NPCS BANDERBILL #########################
 ##############################################################
 
 [NPC50] 'Provisiones Bander
@@ -1946,21 +1957,21 @@ Comercia=1
 TipoItems=13
 NROITEMS=21
 Obj1=1-1000 'Manzana Roja
-Obj2=158-1000 'Banana
-Obj3=22-1000 'Frutas del Bosque
-Obj4=754-1000 'Rábano
-Obj5=29-1000 'Sandía
-Obj6=23-1000 'Pan de trigo
-Obj7=24-1000 'Pan de maiz
-Obj8=21-1000'Porción de Tarta
-Obj9=25-1000 'Pastel
-Obj10=43-1000 'Botella de Agua
+Obj2=158-1000  'Banana
+Obj3=22-1000   'Frutas del Bosque
+Obj4=754-1000  'Rábano
+Obj5=29-1000   'Sandía
+Obj6=23-1000   'Pan de trigo
+Obj7=24-1000   'Pan de maiz
+Obj8=21-1000   'Porción de Tarta
+Obj9=25-1000   'Pastel
+Obj10=43-1000  'Botella de Agua
 Obj11=498-1000 'Sidra
 Obj12=161-1000 'Jugo de Frutas
-Obj13=28-1000 'Queso de cabra
-Obj14=26-1000 'Ave
-Obj15=27-1000 'Chuleta
-Obj16=42-1000 'Botella de vino
+Obj13=28-1000  'Queso de cabra
+Obj14=26-1000  'Ave
+Obj15=27-1000  'Chuleta
+Obj16=42-1000  'Botella de vino
 Obj17=557-1000 'Botella de Vino de Canela
 Obj18=622-1000 'Barrilito de Cerveza
 Obj19=160-1000 'Cerveza
@@ -1986,15 +1997,15 @@ Alineacion=0
 Comercia=1
 TipoItems=2
 NROITEMS=23
-Obj1=389-1000 'Martillo de Herrero
-Obj2=15-1000 'Daga
-Obj3=619-1000 'Daga Envenenada
-Obj4=9-1000 'Horquilla
-Obj5=2-1000 'Espada Larga
-Obj6=753-1000 'Mayal
-Obj7=19-1000 'Espada de dos manos
-Obj8=401-1000 'Martillo de Guerra
-Obj9=125-1000 'Sable
+Obj1=389-1000  'Martillo de Herrero
+Obj2=15-1000   'Daga
+Obj3=619-1000  'Daga Envenenada
+Obj4=9-1000    'Horquilla
+Obj5=2-1000    'Espada Larga
+Obj6=753-1000  'Mayal
+Obj7=19-1000   'Espada de dos manos
+Obj8=401-1000  'Martillo de Guerra
+Obj9=125-1000  'Sable
 Obj10=399-1000 'Cimitarra
 Obj11=124-1000 'Katana
 Obj12=990-1000 'Mazo del Juicio
@@ -2029,15 +2040,15 @@ Alineacion=0
 Comercia=1
 TipoItems=24
 NROITEMS=11
-Obj1=394-1000 'Llamado a la Naturaleza
-Obj2=203-1000 'Aura Sanadora Avanzada
-Obj3=207-1000 'Devolver Movilidad
-Obj4=657-1000 'Quitar la turbación
-Obj5=206-1000 'Paralizar
-Obj6=361-1000 'Tormenta de Fuego
-Obj7=319-1000 'Resucitar
-Obj8=531-1000 'Descarga Eléctrica
-Obj9=318-1000 'Invisibilidad
+Obj1=394-1000  'Llamado a la Naturaleza
+Obj2=203-1000  'Aura Sanadora Avanzada
+Obj3=207-1000  'Devolver Movilidad
+Obj4=657-1000  'Quitar la turbación
+Obj5=206-1000  'Paralizar
+Obj6=361-1000  'Tormenta de Fuego
+Obj7=319-1000  'Resucitar
+Obj8=531-1000  'Descarga Eléctrica
+Obj9=318-1000  'Invisibilidad
 Obj10=537-1000 'Invocar Elemental de Agua
 Obj11=662-1000 'Sombrero de Mago
 BackUp=1
@@ -2138,19 +2149,16 @@ Alineacion=0
 Comercia=1
 TipoItems=3
 NROITEMS=6
-Obj1=359-1000 'Cota de Mallas
-Obj2=499-1000 'Cota de Mallas (H/E/EO-M)
-Obj3=667-1000 'Cota de Mallas (E/G)
-Obj4=360-1000 'Armadura de Cazador
-Obj5=648-1000 'Armadura de Cazador (E/G)
+Obj1=359-1000  'Cota de Mallas
+Obj2=499-1000  'Cota de Mallas (H/E/EO-M)
+Obj3=667-1000  'Cota de Mallas (E/G)
+Obj4=360-1000  'Armadura de Cazador
+Obj5=648-1000  'Armadura de Cazador (E/G)
 Obj6=1003-1000 'Casco de Oso
 BackUp=1
 
-
-
-
 ##############################################################
-#######################NPCS LINDOS############################
+###################### NPCS LINDOS ###########################
 ##############################################################
 
 [NPC43] 'Provisiones Lindos
@@ -2168,23 +2176,23 @@ Domable=0
 Alineacion=0
 Comercia=1
 TipoItems=13
-NROITEMS=21
-Obj1=1-1000 'Manzana Roja
-Obj2=158-1000 'Banana
-Obj3=22-1000 'Frutas del Bosque
-Obj4=754-1000 'Rábano
-Obj5=29-1000 'Sandía
-Obj6=23-1000 'Pan de trigo
-Obj7=24-1000 'Pan de maiz
-Obj8=21-1000 'Porción de Tarta
-Obj9=25-1000 'Pastel
-Obj10=43-1000 'Botella de Agua
+NROITEMS=21 
+Obj1=1-1000    'Manzana Roja
+Obj2=158-1000  'Banana
+Obj3=22-1000   'Frutas del Bosque
+Obj4=754-1000  'Rábano
+Obj5=29-1000   'Sandía
+Obj6=23-1000   'Pan de trigo
+Obj7=24-1000   'Pan de maiz
+Obj8=21-1000   'Porción de Tarta
+Obj9=25-1000   'Pastel
+Obj10=43-1000  'Botella de Agua
 Obj11=498-1000 'Sidra
 Obj12=161-1000 'Jugo de Frutas
-Obj13=28-1000 'Queso de cabra
-Obj14=26-1000 'Ave
-Obj15=27-1000 'Chuleta
-Obj16=42-1000 'Botella de vino
+Obj13=28-1000  'Queso de cabra
+Obj14=26-1000  'Ave
+Obj15=27-1000  'Chuleta
+Obj16=42-1000  'Botella de vino
 Obj17=557-1000 'Botella de Vino de Canela
 Obj18=622-1000 'Barrilito de Cerveza
 Obj19=160-1000 'Cerveza
@@ -2210,15 +2218,15 @@ Alineacion=0
 Comercia=1
 TipoItems=2
 NROITEMS=23
-Obj1=389-1000 'Martillo de Herrero
-Obj2=15-1000 'Daga
-Obj3=619-1000 'Daga Envenenada
-Obj4=9-1000 'Horquilla
-Obj5=2-1000 'Espada Larga
-Obj6=753-1000 'Mayal
-Obj7=19-1000 'Espada de dos manos
-Obj8=401-1000 'Martillo de Guerra
-Obj9=125-1000 'Sable
+Obj1=389-1000  'Martillo de Herrero
+Obj2=15-1000   'Daga
+Obj3=619-1000  'Daga Envenenada
+Obj4=9-1000    'Horquilla
+Obj5=2-1000    'Espada Larga
+Obj6=753-1000  'Mayal
+Obj7=19-1000   'Espada de dos manos
+Obj8=401-1000  'Martillo de Guerra
+Obj9=125-1000  'Sable
 Obj10=399-1000 'Cimitarra
 Obj11=124-1000 'Katana
 Obj12=990-1000 'Mazo del Juicio
@@ -2253,15 +2261,15 @@ Alineacion=0
 Comercia=1
 TipoItems=24
 NROITEMS=13
-Obj1=530-1000 'Inmovilizar
-Obj2=396-1000 'Celeridad
-Obj3=397-1000 'Torpeza
-Obj4=470-1000 'Fuerza
-Obj5=471-1000 'Debilidad
-Obj6=319-1000 'Resucitar	
-Obj7=673-1000 'Mimetismo
-Obj8=394-1000 'LLamado a la Naturaleza
-Obj9=395-1000 'Llamado Nigromante
+Obj1=530-1000  'Inmovilizar
+Obj2=396-1000  'Celeridad
+Obj3=397-1000  'Torpeza
+Obj4=470-1000  'Fuerza
+Obj5=471-1000  'Debilidad
+Obj6=319-1000  'Resucitar	
+Obj7=673-1000  'Mimetismo
+Obj8=394-1000  'LLamado a la Naturaleza
+Obj9=395-1000  'Llamado Nigromante
 Obj10=538-1000 'Invocar Elemental de Tierra
 Obj11=536-1000 'Invocar Elemental de Fuego
 Obj12=532-1000 'Apocalipsis
@@ -2286,9 +2294,9 @@ Alineacion=0
 Comercia=1
 TipoItems=3
 NROITEMS=10
-Obj1=31-1000 'Vestimentas Comunes
-Obj2=32-1000 'Vestimentas Comunes
-Obj3=35-1000 'Vestimentas Comunes
+Obj1=31-1000  'Vestimentas Comunes
+Obj2=32-1000  'Vestimentas Comunes
+Obj3=35-1000  'Vestimentas Comunes
 Obj4=135-1000 'Túnica Roja Burda
 Obj5=238-1000 'Túnica Azul
 Obj6=239-1000 'Túnica Roja
@@ -2366,20 +2374,17 @@ Alineacion=0
 Comercia=1
 TipoItems=3
 NROITEMS=7
-Obj1=359-1000 'Cota de Mallas
-Obj2=499-1000 'Cota de Mallas (H/E/EO-M)
-Obj3=667-1000 'Cota de Mallas (E/G)
-Obj4=360-1000 'Armadura de Cazador
-Obj5=648-1000 'Armadura de Cazador (E/G)
-Obj6=484-1000 'Manto de Noble 
+Obj1=359-1000  'Cota de Mallas
+Obj2=499-1000  'Cota de Mallas (H/E/EO-M)
+Obj3=667-1000  'Cota de Mallas (E/G)
+Obj4=360-1000  'Armadura de Cazador
+Obj5=648-1000  'Armadura de Cazador (E/G)
+Obj6=484-1000  'Manto de Noble 
 Obj7=1004-1000 'Casco de Tigre
 BackUp=1
 
-
-
-
 ##############################################################
-#######################NPCS ARGHAL############################
+###################### NPCS ARGHAL ###########################
 ##############################################################
 
 [NPC103] 'Provisiones Arghal
@@ -2402,18 +2407,18 @@ Obj1=1-1000 'Manzana Roja
 Obj2=158-1000 'Banana
 Obj3=22-1000 'Frutas del Bosque
 Obj4=754-1000 'Rábano
-Obj5=29-1000 'Sandía
-Obj6=23-1000 'Pan de trigo
-Obj7=24-1000 'Pan de maiz
-Obj8=21-1000'Porción de Tarta
-Obj9=25-1000 'Pastel
-Obj10=43-1000 'Botella de Agua
+Obj5=29-1000   'Sandía
+Obj6=23-1000   'Pan de trigo
+Obj7=24-1000   'Pan de maiz
+Obj8=21-1000   'Porción de Tarta
+Obj9=25-1000   'Pastel
+Obj10=43-1000  'Botella de Agua
 Obj11=498-1000 'Sidra
 Obj12=161-1000 'Jugo de Frutas
-Obj13=28-1000 'Queso de cabra
-Obj14=26-1000 'Ave
-Obj15=27-1000 'Chuleta
-Obj16=42-1000 'Botella de vino
+Obj13=28-1000  'Queso de cabra
+Obj14=26-1000  'Ave
+Obj15=27-1000  'Chuleta
+Obj16=42-1000  'Botella de vino
 Obj17=557-1000 'Botella de Vino de Canela
 Obj18=622-1000 'Barrilito de Cerveza
 Obj19=160-1000 'Cerveza
@@ -2440,21 +2445,21 @@ Comercia=1
 TipoItems=13
 NROITEMS=21
 Obj1=1-1000 'Manzana Roja
-Obj2=158-1000 'Banana
-Obj3=22-1000 'Frutas del Bosque
-Obj4=754-1000 'Rábano
-Obj5=29-1000 'Sandía
-Obj6=23-1000 'Pan de trigo
-Obj7=24-1000 'Pan de maiz
-Obj8=21-1000'Porción de Tarta
-Obj9=25-1000 'Pastel
-Obj10=43-1000 'Botella de Agua
+Obj2=158-1000  'Banana
+Obj3=22-1000   'Frutas del Bosque
+Obj4=754-1000  'Rábano
+Obj5=29-1000   'Sandía
+Obj6=23-1000   'Pan de trigo
+Obj7=24-1000   'Pan de maiz
+Obj8=21-1000   'Porción de Tarta
+Obj9=25-1000   'Pastel
+Obj10=43-1000  'Botella de Agua
 Obj11=498-1000 'Sidra
 Obj12=161-1000 'Jugo de Frutas
-Obj13=28-1000 'Queso de cabra
-Obj14=26-1000 'Ave
-Obj15=27-1000 'Chuleta
-Obj16=42-1000 'Botella de vino
+Obj13=28-1000  'Queso de cabra
+Obj14=26-1000  'Ave
+Obj15=27-1000  'Chuleta
+Obj16=42-1000  'Botella de vino
 Obj17=557-1000 'Botella de Vino de Canela
 Obj18=622-1000 'Barrilito de Cerveza
 Obj19=160-1000 'Cerveza
@@ -2480,16 +2485,16 @@ Alineacion=0
 Comercia=1
 TipoItems=2
 'NROITEMS=7 Volver al original en Beta
-NROITEMS=23
-Obj1=389-1000 'Martillo de Herrero
-Obj2=15-1000 'Daga
-Obj3=619-1000 'Daga Envenenada
-Obj4=9-1000 'Horquilla
-Obj5=2-1000 'Espada Larga
-Obj6=753-1000 'Mayal
-Obj7=19-1000 'Espada de dos manos
-Obj8=401-1000 'Martillo de Guerra
-Obj9=125-1000 'Sable
+NROITEMS=23 
+Obj1=389-1000  'Martillo de Herrero
+Obj2=15-1000   'Daga
+Obj3=619-1000  'Daga Envenenada
+Obj4=9-1000    'Horquilla
+Obj5=2-1000    'Espada Larga
+Obj6=753-1000  'Mayal
+Obj7=19-1000   'Espada de dos manos
+Obj8=401-1000  'Martillo de Guerra
+Obj9=125-1000  'Sable
 Obj10=399-1000 'Cimitarra
 Obj11=124-1000 'Katana
 Obj12=990-1000 'Mazo del Juicio
@@ -2522,12 +2527,27 @@ Domable=0
 Alineacion=0
 Comercia=1
 TipoItems=24
-NROITEMS=5
-Obj1=199-1000 'Dardo Mágico
-Obj2=200-1000 'Antídoto Mágico
-Obj3=201-1000 'Aura Sanadora
-Obj4=202-1000 'Toxina
-Obj5=204-1000 'Flecha Eléctrica
+NROITEMS=20
+Obj1=200-1000  'Antídoto Mágico
+Obj2=201-1000  'Aura Sanadora
+Obj3=363-1000  'Ataque de Hambre
+Obj4=364-1000  'Terrible Hambre de Igôr
+Obj5=202-1000  'Toxina
+Obj6=197-1000  'Flecha Mágica
+Obj7=204-1000  'Flecha Eléctrica
+Obj8=205-1000  'Proyectil Etéreo
+Obj9=361-1000  'Tormenta de Fuego
+Obj10=206-1000 'Paralizar
+Obj11=207-1000 'Devolver Movilidad
+Obj12=396-1000 'Celeridad
+Obj13=470-1000 'Fuerza
+Obj14=380-1000 'Invocación de Ultratumba
+Obj15=394-1000 'LLamado a la Naturaleza
+Obj16=395-1000 'Llamado Nigromante
+Obj17=658-1000 'Vara de Fresno
+Obj18=659-1000 'Bastón nudoso
+Obj19=661-1000 'Sombrero de Aprendiz
+Obj20=383-1000 'Sombrero de Aprendiz Avanzado
 BackUp=1
 
 #############################################
@@ -2548,9 +2568,9 @@ Alineacion=0
 Comercia=1
 TipoItems=3
 NROITEMS=9
-Obj1=31-1000 'Vestimentas Comunes
-Obj2=32-1000 'Vestimentas Comunes
-Obj3=35-1000 'Vestimentas Comunes
+Obj1=31-1000  'Vestimentas Comunes
+Obj2=32-1000  'Vestimentas Comunes
+Obj3=35-1000  'Vestimentas Comunes
 Obj4=641-1000 'Ropa de Pordiosero
 Obj5=501-1000 'Ropa de Campesino
 Obj6=135-1000 'Túnica Roja Burda
@@ -2623,16 +2643,14 @@ Domable=0
 Alineacion=0
 Comercia=1
 TipoItems=3
-NROITEMS=3
-Obj1=30-1000 'Armadura de Cuero
+NROITEMS=3 
+Obj1=30-1000  'Armadura de Cuero
 Obj2=529-1000 'Armadura de Cuero (H/E/EO-M)
 Obj3=668-1000 'Armadura de Cuero (E/G)
 BackUp=1
 
-
-
 ##############################################################
-#######################NPCS ARKHEIN###########################
+###################### NPCS ARKHEIN ##########################
 ##############################################################
 
 [NPC40] 'Provisiones Arkhein
@@ -2651,22 +2669,22 @@ Alineacion=0
 Comercia=1
 TipoItems=13
 NROITEMS=21
-Obj1=1-1000 'Manzana Roja
-Obj2=158-1000 'Banana
-Obj3=22-1000 'Frutas del Bosque
-Obj4=754-1000 'Rábano
-Obj5=29-1000 'Sandía
-Obj6=23-1000 'Pan de trigo
-Obj7=24-1000 'Pan de maiz
-Obj8=21-1000'Porción de Tarta
-Obj9=25-1000 'Pastel
-Obj10=43-1000 'Botella de Agua
+Obj1=1-1000    'Manzana Roja
+Obj2=158-1000  'Banana
+Obj3=22-1000   'Frutas del Bosque
+Obj4=754-1000  'Rábano
+Obj5=29-1000   'Sandía
+Obj6=23-1000   'Pan de trigo
+Obj7=24-1000   'Pan de maiz
+Obj8=21-1000   'Porción de Tarta
+Obj9=25-1000   'Pastel
+Obj10=43-1000  'Botella de Agua
 Obj11=498-1000 'Sidra
 Obj12=161-1000 'Jugo de Frutas
-Obj13=28-1000 'Queso de cabra
-Obj14=26-1000 'Ave
-Obj15=27-1000 'Chuleta
-Obj16=42-1000 'Botella de vino
+Obj13=28-1000  'Queso de cabra
+Obj14=26-1000  'Ave
+Obj15=27-1000  'Chuleta
+Obj16=42-1000  'Botella de vino
 Obj17=557-1000 'Botella de Vino de Canela
 Obj18=622-1000 'Barrilito de Cerveza
 Obj19=160-1000 'Cerveza
@@ -2692,15 +2710,15 @@ Alineacion=0
 Comercia=1
 TipoItems=2
 NROITEMS=23
-Obj1=389-1000 'Martillo de Herrero
-Obj2=15-1000 'Daga
-Obj3=619-1000 'Daga Envenenada
-Obj4=9-1000 'Horquilla
-Obj5=2-1000 'Espada Larga
-Obj6=753-1000 'Mayal
-Obj7=19-1000 'Espada de dos manos
-Obj8=401-1000 'Martillo de Guerra
-Obj9=125-1000 'Sable
+Obj1=389-1000  'Martillo de Herrero
+Obj2=15-1000   'Daga
+Obj3=619-1000  'Daga Envenenada
+Obj4=9-1000    'Horquilla
+Obj5=2-1000    'Espada Larga
+Obj6=753-1000  'Mayal
+Obj7=19-1000   'Espada de dos manos
+Obj8=401-1000  'Martillo de Guerra
+Obj9=125-1000  'Sable
 Obj10=399-1000 'Cimitarra
 Obj11=124-1000 'Katana
 Obj12=990-1000 'Mazo del Juicio
@@ -2734,15 +2752,15 @@ Alineacion=0
 Comercia=1
 TipoItems=24
 NROITEMS=12
-Obj1=395-1000 'Llamado Nigromante
-Obj2=203-1000 'Aura Sanadora Avanzada
-obj3=207-1000 'Devolver Movilidad
-obj4=657-1000 'Quitar la turbación
-obj5=206-1000 'Paralizar
-obj6=361-1000 'Tormenta de Fuego
-obj7=673-1000 'Mimetismo
-obj8=202-1000 'Toxina
-Obj9=531-1000 'Descarga Eléctrica
+Obj1=395-1000  'Llamado Nigromante
+Obj2=203-1000  'Aura Sanadora Avanzada
+obj3=207-1000  'Devolver Movilidad
+obj4=657-1000  'Quitar la turbación
+obj5=206-1000  'Paralizar
+obj6=361-1000  'Tormenta de Fuego
+obj7=673-1000  'Mimetismo
+obj8=202-1000  'Toxina
+Obj9=531-1000  'Descarga Eléctrica
 Obj10=318-1000 'Invisibilidad
 Obj11=537-1000 'Invocar Elemental de Agua
 Obj12=662-1000 'Sombrero de Mago
@@ -2766,15 +2784,15 @@ Alineacion=0
 Comercia=1
 TipoItems=3
 NROITEMS=13
-Obj1=45-1000 'Ropa de Clan
-Obj2=80-1000 'Ropa de Clan
-Obj3=641-1000 'Ropa de Pordiosero
-Obj4=501-1000 'Ropa de Campesino
-Obj5=135-1000 'Túnica Roja Burda
-Obj6=238-1000 'Túnica Azul
-Obj7=239-1000 'Túnica Roja
-Obj8=381-1000 'Túnica de Monje
-Obj9=196-1000 'Túnica de Mago
+Obj1=45-1000   'Ropa de Clan
+Obj2=80-1000   'Ropa de Clan
+Obj3=641-1000  'Ropa de Pordiosero
+Obj4=501-1000  'Ropa de Campesino
+Obj5=135-1000  'Túnica Roja Burda
+Obj6=238-1000  'Túnica Azul
+Obj7=239-1000  'Túnica Roja
+Obj8=381-1000  'Túnica de Monje
+Obj9=196-1000  'Túnica de Mago
 Obj10=357-1000 'Túnica de Monje
 Obj11=873-1000 'Guantes de Hurto
 Obj12=986-1000 'Túnica de Druida
@@ -2847,19 +2865,16 @@ Alineacion=0
 Comercia=1
 TipoItems=3
 NROITEMS=6
-Obj1=359-1000 'Cota de Mallas
-Obj2=499-1000 'Cota de Mallas (H/E/EO-M)
-Obj3=667-1000 'Cota de Mallas (E/G)
-Obj4=360-1000 'Armadura de Cazador
-Obj5=648-1000 'Armadura de Cazador (E/G)
+Obj1=359-1000  'Cota de Mallas
+Obj2=499-1000  'Cota de Mallas (H/E/EO-M)
+Obj3=667-1000  'Cota de Mallas (E/G)
+Obj4=360-1000  'Armadura de Cazador
+Obj5=648-1000  'Armadura de Cazador (E/G)
 Obj6=1003-1000 'Casco de Oso
 BackUp=1
 
-
-
-
 ##############################################################
-######################NPCS ESPERANZA##########################
+##################### NPCS ESPERANZA #########################
 ##############################################################
 
 [NPC53] 'Provisiones Esperanza
@@ -2877,23 +2892,23 @@ Domable=0
 Alineacion=0
 Comercia=1
 TipoItems=1
-NROITEMS=21
-Obj1=1-1000 'Manzana Roja
-Obj2=158-1000 'Banana
-Obj3=22-1000 'Frutas del Bosque
-Obj4=754-1000 'Rábano
-Obj5=29-1000 'Sandía
-Obj6=23-1000 'Pan de trigo
-Obj7=24-1000 'Pan de maiz
-Obj8=21-1000'Porción de Tarta
-Obj9=25-1000 'Pastel
-Obj10=43-1000 'Botella de Agua
+NROITEMS=21 
+Obj1=1-1000    'Manzana Roja
+Obj2=158-1000  'Banana
+Obj3=22-1000   'Frutas del Bosque
+Obj4=754-1000  'Rábano
+Obj5=29-1000   'Sandía
+Obj6=23-1000   'Pan de trigo
+Obj7=24-1000   'Pan de maiz
+Obj8=21-1000   'Porción de Tarta
+Obj9=25-1000   'Pastel
+Obj10=43-1000  'Botella de Agua
 Obj11=498-1000 'Sidra
 Obj12=161-1000 'Jugo de Frutas
-Obj13=28-1000 'Queso de cabra
-Obj14=26-1000 'Ave
-Obj15=27-1000 'Chuleta
-Obj16=42-1000 'Botella de vino
+Obj13=28-1000  'Queso de cabra
+Obj14=26-1000  'Ave
+Obj15=27-1000  'Chuleta
+Obj16=42-1000  'Botella de vino
 Obj17=557-1000 'Botella de Vino de Canela
 Obj18=622-1000 'Barrilito de Cerveza
 Obj19=160-1000 'Cerveza
@@ -2901,11 +2916,8 @@ Obj20=550-1000 'Porrón de Cerveza
 Obj21=612-1000 'Cerveza de los enanos
 BackUp=1
 
-
-
-
 ##############################################################
-###################NPCS CIUDAD PERDIDA########################
+################## NPCS CIUDAD PERDIDA #######################
 ##############################################################
 
 [NPC71] 'Herrero Ciudad Perdida
@@ -2924,15 +2936,15 @@ Alineacion=0
 Comercia=1
 TipoItems=2
 NROITEMS=23
-Obj1=389-1000 'Martillo de Herrero
-Obj2=15-1000 'Daga
-Obj3=619-1000 'Daga Envenenada
-Obj4=9-1000 'Horquilla
-Obj5=2-1000 'Espada Larga
-Obj6=753-1000 'Mayal
-Obj7=19-1000 'Espada de dos manos
-Obj8=401-1000 'Martillo de Guerra
-Obj9=125-1000 'Sable
+Obj1=389-1000  'Martillo de Herrero
+Obj2=15-1000   'Daga
+Obj3=619-1000  'Daga Envenenada
+Obj4=9-1000    'Horquilla
+Obj5=2-1000    'Espada Larga
+Obj6=753-1000  'Mayal
+Obj7=19-1000   'Espada de dos manos
+Obj8=401-1000  'Martillo de Guerra
+Obj9=125-1000  'Sable
 Obj10=399-1000 'Cimitarra
 Obj11=124-1000 'Katana
 Obj12=990-1000 'Mazo del Juicio
@@ -2966,9 +2978,14 @@ Domable=0
 Alineacion=0
 Comercia=1
 TipoItems=24
-NROITEMS=2
+NROITEMS=6
 Obj1=542-1000 'Turbación
 Obj2=532-1000 'Apocalipsis
+Obj3=538-1000 'Invocar Elemental de Tierra
+Obj4=536-1000 'Invocar Elemental de Fuego
+Obj5=537-1000 'Invocar Elemental de Agua
+Obj6=319-1000 'Resucitar
+
 BackUp=1
 
 #############################################
@@ -3067,25 +3084,21 @@ Alineacion=0
 Comercia=1
 TipoItems=3
 NROITEMS=11
-Obj1=672-1000 'Armadura de Elite (E/G)
-Obj2=359-1000 'Cota de Mallas
-Obj3=499-1000 'Cota de Mallas (H/E/EO-M)
-Obj4=667-1000 'Cota de Mallas (E/G)
-Obj5=360-1000 'Armadura de Cazador
-Obj6=648-1000 'Armadura de Cazador (E/G)
-Obj7=356-1000 'Armadura de las Sombras
-Obj8=854-1000 'Armadura de las Sombras (E/G)
-Obj9=195-1000 'Armadura de Placas Completa
-Obj10=243-1000 'Armadura de Placas Completa (E/G)
+Obj1=672-1000   'Armadura de Elite (E/G)
+Obj2=359-1000   'Cota de Mallas
+Obj3=499-1000   'Cota de Mallas (H/E/EO-M)
+Obj4=667-1000   'Cota de Mallas (E/G)
+Obj5=360-1000   'Armadura de Cazador
+Obj6=648-1000   'Armadura de Cazador (E/G)
+Obj7=356-1000   'Armadura de las Sombras
+Obj8=854-1000   'Armadura de las Sombras (E/G)
+Obj9=195-1000   'Armadura de Placas Completa
+Obj10=243-1000  'Armadura de Placas Completa (E/G)
 Obj11=1004-1000 'Casco de Tigre
 BackUp=1
 
-
-
-
-
 ##############################################################
-####################NPCS GUARDIAS ARMADA######################
+################### NPCS GUARDIAS ARMADA #####################
 ##############################################################
 
 [NPC6] 'Guardia Armada (Común)
@@ -3126,7 +3139,7 @@ Heading=3
 Body=15
 Movement=5
 PosOrig=1
-attackable=1
+Attackable=1
 ReSpawn=0
 Hostile=0
 Domable=0
@@ -3181,7 +3194,7 @@ Desc=¡Daré cárcel a todos los criminales!
 Head=0
 Heading=3
 Body=15
-Movement=2
+Movement=5
 PosOrig=1
 Attackable=1
 ReSpawn=0
@@ -3431,7 +3444,7 @@ Desc=Ohhh hijo mío!! que la llama de la virtud arda en tu corazón!!!
 Head=6
 Heading=3
 Body=128
-Movement=2
+Movement=5
 PosOrig=1
 Attackable=1
 ReSpawn=0
@@ -3558,7 +3571,7 @@ Comercia=0
 BackUp=0
 
 ##############################################################
-####################NPCS GUARDIAS LEGIÓN######################
+################### NPCS GUARDIAS LEGIÓN #####################
 ##############################################################
 
 [NPC127] 'Guardia Legión (Común)
@@ -3647,9 +3660,7 @@ AfectaParalisis=1
 BackUp=0
 PoderEvacion=50
 
-
 #############################################
-
 
 [NPC149] 'Guardia Legión En micro ao
 Name=Guardia Infernal Micro AO
@@ -3772,15 +3783,15 @@ Domable=0
 Comercia=1
 TipoItems=24
 NROITEMS=12
-Obj1=199-1000 'Dardo Magico
-Obj2=197-1000 'Flecha Magica
-Obj3=204-1000 'Flecha Electrica
-Obj4=205-1000 'Proyectil magico
-Obj5=202-1000 'Toxina
-Obj6=200-1000 'Antidoto magico
-Obj7=201-1000 'Curar heridas leves
-Obj8=363-1000 'Ataque de hambre
-Obj9=364-1000 'Terrible Hambre de Igor
+Obj1=199-1000  'Dardo Magico
+Obj2=197-1000  'Flecha Magica
+Obj3=204-1000  'Flecha Electrica
+Obj4=205-1000  'Proyectil magico
+Obj5=202-1000  'Toxina
+Obj6=200-1000  'Antidoto magico
+Obj7=201-1000  'Curar heridas leves
+Obj8=363-1000  'Ataque de hambre
+Obj9=364-1000  'Terrible Hambre de Igor
 Obj10=862-1000 'Baston de mago (Newbie)
 Obj11=863-1000 ' Flauta Magica (Newbie)
 Obj12=864-1000 ' Laud magico (Newbie)
@@ -3933,7 +3944,7 @@ PoderEvacion=5
 ##############################################################
 
 [NPC45] 'No atacable
-Name=Espíritu NO ATACABLE
+Name=Espíritu *
 NpcType=0
 Desc=¡Huye de aquí mientras puedas!
 Head=514
@@ -3953,7 +3964,7 @@ BackUp=0
 #############################################
 
 [NPC65] 'No atacable
-Name=Gallo No atacable
+Name=Gallo *
 NpcType=0
 Head=0
 Heading=3
@@ -3980,7 +3991,7 @@ BackUp=0
 #############################################
 
 [NPC66] 'No atacable
-Name=Cerdo No atacable
+Name=Cerdo *
 NpcType=0
 Head=0
 Heading=3
@@ -4007,7 +4018,7 @@ BackUp=0
 #############################################
 
 [NPC67] 'No atacable
-Name=Vaca No atacable
+Name=Vaca *
 NpcType=0 
 Head=0
 Heading=3
@@ -4031,21 +4042,20 @@ PoderAtaque=5
 PoderEvasion=5
 BackUp=0
 
-##############################################################
-###################### NPCS HOSTILES #########################
-##############################################################
 
-[NPC75]
-Name=Cuervo
+###############################################
+
+[NPC75] 'No atacable
+Name=Cuervo *
 NpcType=0
 Head=0
 Heading=3
 Body=68
 Movement=2
 AguaValida=1
-Attackable=1
+Attackable=0
 ReSpawn=0
-Hostile=1
+Hostile=0
 Domable=1100
 Alineacion=1
 Comercia=0
@@ -4062,39 +4072,39 @@ BackUp=0
 Desc=del latín Corvus
 PoderEvacion=50
 
-#############################################
+#####################################################
 
-[NPC76] 'Duplicado con 535 (revisar en todos los mapas)
-Name=Hormiga
+[NPC76] 'No atacable
+Name=Pato *
 NpcType=0
 Head=0
 Heading=3
-Body=70
+Body=88
 Movement=2
 AguaValida=0
-Attackable=1
+Attackable=0
 ReSpawn=0
-Hostile=1
-Domable=425
+Hostile=0
+Domable=660
 Alineacion=0
 Comercia=0
-GiveEXP=5
-GiveGLD=1
-MinHP=5
-MaxHP=5
-MaxHIT=1
-MinHIT=1
+MinHP=30
+MaxHP=30
+MaxHIT=5
+MinHIT=3
 DEF=0
-PoderAtaque=5
-PoderEvasion=3
+NROEXP=2
+EXP1=Cuak!
+EXP2=Cuak Cuak!
+Snd1=16
+Snd2=95
+Snd3=96
 BackUp=0
 
-##############################################################
-############ NPCS NO HOSTILES - NO ATACABLES #################
-##############################################################
+##################################################
 
-[NPC77]
-Name=Rata
+[NPC77] 'No atacable
+Name=Rata *
 NpcType=0
 Head=0
 Heading=3
@@ -4122,8 +4132,8 @@ BackUp=0
 
 #############################################
 
-[NPC78]
-Name=Oso Pardo Domesticado
+[NPC78] 'No atacable
+Name=Oso Pardo *
 NpcType=0
 Head=0
 Heading=3
@@ -4149,8 +4159,8 @@ BackUp=0
 
 #############################################
 
-[NPC79]
-Name=Tortuga de Mar
+[NPC79] 'No atacable
+Name=Tortuga de Mar *
 NpcType=0
 Head=0
 Heading=3
@@ -4176,8 +4186,8 @@ BackUp=0
 
 #############################################
 
-[NPC88]
-Name=Ely
+[NPC88] 'No atacable
+Name=Ely *
 NpcType=0
 Head=0
 Heading=3
@@ -4205,8 +4215,8 @@ BackUp=0
 
 #############################################
 
-[NPC89] 
-Name=Fuego Fatuo
+[NPC89] 'No atacable
+Name=Fuego Fatuo *
 NpcType=0
 Head=0
 Heading=3
@@ -4236,7 +4246,7 @@ BackUp=0
 #############################################
 
 [NPC90] 'No atacable
-Name=Morgolock's Soul
+Name=Morgolock's Soul *
 NpcType=0
 Head=0
 Heading=3
@@ -4265,8 +4275,8 @@ BackUp=0
 
 #############################################
 
-[NPC91]
-Name=Gran Águila
+[NPC91] 'No atacable
+Name=Gran Águila *
 NpcType=0
 Head=0
 Heading=3
@@ -4380,13 +4390,18 @@ BackUp=0
 ##############################################################
 ###################### NPCS HOSTILES #########################
 ##############################################################
+'Significado
+'MinHP= -> Vida
+'MaxHP= -> Vida
+'MaxHIT= -> Máximo daño
+'MinHIT= -> Mínimo daño
 'Significados de Snds
 'Snd1=95 -> cuando ATACA el NPC
 'Snd2=96 -> cuando recibe DAÑO el NPC 
 'Snd3=97 -> cuando MUERE el NPC
 ##############################################################
 
-[NPC95] 'Para domesticar
+[NPC95]
 Name=Jabalí
 NpcType=0
 Head=0
@@ -4394,9 +4409,9 @@ Heading=3
 Body=150
 Movement=2
 AguaValida=0
-Attackable=0
+Attackable=1
 ReSpawn=0
-Hostile=0
+Hostile=1
 Domable=2010
 Alineacion=1
 Comercia=0
@@ -4419,11 +4434,11 @@ NpcType=0
 Head=0
 Heading=3
 Body=147
-Movement=2
+Movement=3
 AguaValida=0
-Attackable=1
+Attackable=0
 ReSpawn=0
-Hostile=0
+Hostile=1
 Domable=2010
 Alineacion=0
 Comercia=0
@@ -4441,7 +4456,7 @@ BackUp=0
 ##############################################################
 
 [NPC97]
-Name=Pato
+Name=Pato Salvaje
 NpcType=0
 Head=0
 Heading=3
@@ -4541,7 +4556,7 @@ PoderAtaque=80
 PoderEvasion=25
 Snd1=35
 Snd2=9 
-Snd3=137
+Snd3=9
 BackUp=0
 NROITEMS=3
 Drop1=414-1  'Piel de Lobo
@@ -4653,11 +4668,11 @@ Snd3=127
 BackUp=0
 Veneno=1
 NROITEMS=5
-Drop1=12-1    'Posión violeta
-Drop2=38-1    'Pociones Rojas
-Drop3=200-1   'Antídoto Mágico
-Drop4=202-1   'Toxina
-Drop5=12-1000 'Oro
+Drop1=12-1    'Oro
+Drop2=166-1   'Pociones violetas
+Drop3=38-1    'Pociones Rojas
+Drop4=200-1   'Antídoto Mágico
+Drop5=202-1   'Toxina
 
 ############################################
 
@@ -5334,7 +5349,7 @@ Snd2=138
 Snd3=139
 NROITEMS=5
 Drop1=3-1   'Hacha
-Drop2=38-30 'Poción Roja
+Drop2=38-10 'Poción Roja
 Drop3=990-1 'Mazos de Juicio
 Drop4=39-5  'Poción Verde
 Drop5=359-1 'Cotas de Malla
@@ -6083,16 +6098,17 @@ Alineacion=2
 Comercia=0
 GiveEXP=200
 GiveGLD=75
-MinHP=500
-MaxHP=500
-MaxHIT=7
-MinHIT=5
-DEF=0
-PoderAtaque=10
-PoderEvasion=10
-Snd1=56
+MinHP=1350
+MaxHP=1350
+MaxHIT=115
+MinHIT=60
+DEF=5
+DEFm=10
+PoderAtaque=150
+PoderEvasion=70
+Snd1=10
 Snd2=57
-Snd3=68 'Mejorar
+Snd3=56
 BackUp=0
 NROITEMS=5
 Drop1=12-50 'Oro
@@ -8095,7 +8111,7 @@ Drop5=553-25 'Flechas +3
 ############################################
 
 [NPC601] 'Duplicado
-Name=Licántropo
+Name=Licántropo cambiar por 545
 NpcType=0
 Head=0
 Heading=3
@@ -8699,7 +8715,7 @@ PoderAtaque=40
 PoderEvasion=35
 Snd1=16
 Snd2=101
-Snd3=27
+Snd3=101
 BackUp=0
 NROITEMS=5
 Drop1=12-25  'Oro
@@ -8709,8 +8725,10 @@ Drop4=36-2   ' Poción amarilla
 Drop5=39-1   ' Poción verde
 
 ############################################
+###### Criaturas Hostiles Micro AO #########
+############################################
 
-[NPC617]
+[NPC617] 'Micro AO
 Name=Pequeño Escarabajo
 NpcType=0
 Head=0
@@ -8747,7 +8765,7 @@ Drop5=126-1  ' Hacha larga de guerra
 
 ############################################
 
-[NPC618]
+[NPC618] 'Micro AO
 Name=Duendecillo
 NpcType=0
 Head=0
@@ -8785,8 +8803,8 @@ Drop5=696-1  'Laud Magico
 
 ############################################
 
-[NPC619]
-Name=Hada del Bosque
+[NPC619] 'Micro AO
+Name=Hadita del Bosque
 NpcType=0
 Head=0
 Heading=3
@@ -8824,7 +8842,7 @@ SP1=7
 
 ############################################
 
-[NPC620]
+[NPC620] 'Micro AO
 Name=Pequeña Araña
 NpcType=0
 Head=0
@@ -8862,8 +8880,8 @@ Drop5=366-1  ' Daga +3
 
 ############################################
 
-[NPC621]
-Name=Piraña (Duplicado no usar)
+[NPC621] 'Micro AO
+Name=Pirañita
 NpcType=0
 Head=0
 Heading=3
@@ -8897,7 +8915,7 @@ Drop5=1010-2   'Sombrero Pirata
 
 ############################################
 
-[NPC622]
+[NPC622] 'Micro AO
 Name=Pequeño Dragón Mágico
 NpcType=0
 Head=0
@@ -8935,7 +8953,7 @@ Drop5=665-1   ' Arco de Cazador
 
 ############################################
 
-[NPC623]
+[NPC623] 'Micro AO
 Name=Mini Elemental de Fuego
 NpcType=0
 Head=0
@@ -8972,7 +8990,7 @@ Drop5=123-3 ' Espada Vikinga
 
 ############################################
 
-[NPC624]
+[NPC624] 'Micro AO
 Name=Pequeño Dragón Rojo
 NpcType=0
 Head=0
@@ -9008,7 +9026,7 @@ Drop5=906-1 'Manto del Dragón
 
 ############################################
 
-[NPC625]
+[NPC625] 'Micro AO
 Name=Víbora
 NpcType=0
 Head=0
@@ -9043,7 +9061,7 @@ Drop5=12-1000 'Oro
 
 ############################################
 
-[NPC626]
+[NPC626] 'Micro AO
 Name=Goblin Travieso
 NpcType=0
 Head=0
@@ -9083,8 +9101,8 @@ PoderEvacion=15
 
 ############################################
 
-[NPC627]
-Name=Protector de almas
+[NPC627] 'Micro AO
+Name=Pequeño Protector de almas
 NpcType=0
 Head=0
 Heading=3
@@ -9121,7 +9139,7 @@ Drop5=470-1 'Fuerza
 ############################################
 
 [NPC628]
-Name=Tarántula venenosa
+Name=Pequeña Tarántula venenosa
 NpcType=0
 Head=0
 Heading=3
@@ -9139,7 +9157,7 @@ GiveGLD=9
 MinHP=95
 MaxHP=95
 MaxHIT=15
-MinHIT6
+MinHIT=6
 DEF=2
 PoderAtaque=63
 PoderEvasion=32
@@ -9152,6 +9170,8 @@ Drop3=202-4  'Toxina
 Drop4=201-1  ' Curar heridas leves
 Drop5=396-1  ' Celeridad
 
+############################################
+################ TUTORES ###################
 ############################################
 
 [NPC629]
@@ -9785,10 +9805,10 @@ Sp1=37
 Sp1=44
 BackUp=0
 NROITEMS=5
-Drop1=480-20 'Flechas
+Drop1=480-20  'Flechas
 Drop2=551-200 'Flechas +1
 Drop3=479-3   'Arcos Compuestos
-Drop4=648-1  'Armadura de Cazador
+Drop4=648-1   'Armadura de Cazador
 Drop5=665-6   'Arcos de Cazador
 
 ############################################
@@ -10147,10 +10167,10 @@ Drop5=393-3  'Armadura de Placas Completas + 2 (E/G)
 
 
 ##############################################################
-##############################################################
 #####################NPCS PRETORIANOS#########################
 ##############################################################
 ###############no cambiar los índices asignados###############
+##############################################################
 
 [NPC900]
 Name=Sacerdote Pretoriano

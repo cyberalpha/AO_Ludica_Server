@@ -81,7 +81,7 @@ On Error Resume Next
         
         ' Entrega el oro multiplicado para TODOS los NPCs (pretorianos y normales)
         If .GiveGLD > 0 Then _
-                Call TirarOroNpc(UserIndex, .GiveGLD, .Pos)
+            Call TirarOroNpc(UserIndex, .GiveGLD, .Pos)
         
         If IsPretoriano Then
             For i = 1 To MAX_INVENTORY_SLOTS

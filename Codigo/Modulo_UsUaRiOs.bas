@@ -691,7 +691,7 @@ On Error GoTo Errhandler
         If Not EsNewbie(UserIndex) And WasNewbie Then
             Call QuitarNewbieObj(UserIndex)
             If UCase$(MapInfo(.Pos.map).Restringir) = "NEWBIE" Then
-                Call WarpUserChar(UserIndex, 1, 50, 50, True)
+                Call WarpUserChar(UserIndex, 124, 50, 50, True)
                 Call WriteConsoleMsg(UserIndex, "Debes abandonar el Dungeon Newbie.", FontTypeNames.FONTTYPE_INFO)
             End If
         End If

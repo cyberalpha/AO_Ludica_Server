@@ -864,21 +864,24 @@ With UserList(UserIndex)
                         ElseIf .flags.Privilegios And PlayerType.ChaosCouncil Then
                             Stat = Stat & " [CONCILIO DE LAS SOMBRAS]"
                             ft = FontTypeNames.FONTTYPE_CONSEJOCAOSVesA
-                        Else
+                        Else 'Modificado para que las desc estén más acordes, de todos modos están mal los rangos CYB 05/12/26
                             If Not .flags.Privilegios And PlayerType.User Then
-                                Stat = Stat & " <GAME MASTER>"
+                                'Stat = Stat & " <GAME MASTER>"
                                 
                                 ' Elijo el color segun el rango del GM:
                                 ' Dios
                                 If .flags.Privilegios = PlayerType.Dios Then
+                                    Stat = Stat & " <GOD MASTER>"
                                     ft = FontTypeNames.FONTTYPE_DIOS
                                 ' Gm
                                 ElseIf .flags.Privilegios = PlayerType.SemiDios Then
+                                    Stat = Stat & " <GAME MASTER>"
                                     ft = FontTypeNames.FONTTYPE_GM
-                                ' Conse
+                                ' Conse o mejor dicho ROLE MASTER
                                 ElseIf .flags.Privilegios = PlayerType.Consejero Then
+                                    Stat = Stat & " <ROLE MASTER>"
                                     ft = FontTypeNames.FONTTYPE_CONSE
-                                ' Rm o Dsrm
+                                ' Rm o Dsrm (ver bien esto, al parecer hay solo tres rangos CYB 05/12/26)
                                 ElseIf .flags.Privilegios = (PlayerType.RoleMaster Or PlayerType.Consejero) Or .flags.Privilegios = (PlayerType.RoleMaster Or PlayerType.Dios) Then
                                     ft = FontTypeNames.FONTTYPE_EJECUCION
                                 End If

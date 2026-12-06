@@ -487,11 +487,10 @@ With UserList(UserIndex)
             If UserClase = eClass.Druid Then .Stats.UserHechizos(2) = 46
     End If
     
+    'Valores iniciales.
     .Stats.MaxHIT = 2
     .Stats.MinHIT = 1
-    'Modificación LudicAO 26/07/12 por CYB
-    .Stats.GLD = 1000
-    'Todos merecemos un capital inicial...
+    .Stats.GLD = 0
     .Stats.Exp = 0
     .Stats.ELU = 300
     .Stats.ELV = 1
