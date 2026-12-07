@@ -604,7 +604,8 @@ On Error GoTo hayerror
                         
                         'Modificación LudicAO 27/07/12 por CYB
                         'para que tenga sentido morir de hambre o de sed
-                        If .flags.Hambre <= 25 And .flags.Sed <= 25 Then
+                        
+                        If .flags.Hambre = 1 Or .flags.Sed = 1 Then
                             If Lloviendo Then
                                 If Not Intemperie(iUserIndex) Then
                                     If Not .flags.Descansar Then
@@ -884,7 +885,7 @@ Call LogError("tLluvia " & Err.Number & ": " & Err.description)
 End Sub
 
 Private Sub tLluviaEvent_Timer()
-'EVENTO LLUVIA: CUANTO TIEMPO SIN LLOVER Y CUANTO TIEMPO LLOVIENDO
+'Subrrutina de tiempos de lluvia
 
 On Error GoTo ErrorHandler
 Static MinutosLloviendo As Long

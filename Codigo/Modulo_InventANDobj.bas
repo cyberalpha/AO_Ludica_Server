@@ -64,9 +64,7 @@ Errhandler:
 
 End Function
 
-'AyudandOh
 'Modificación LudicAO 25/11/26 por CYB
-
 Public Sub NPC_TIRAR_ITEMS(ByVal UserIndex As Integer, ByRef npc As npc, ByVal IsPretoriano As Boolean)
 
 On Error Resume Next
@@ -80,8 +78,8 @@ On Error Resume Next
         Dim ObjIndex As Integer
         
         ' Entrega el oro multiplicado para TODOS los NPCs (pretorianos y normales)
-        If .GiveGLD > 0 Then _
-            Call TirarOroNpc(UserIndex, .GiveGLD, .Pos)
+        'If .GiveGLD > 0 Then _
+        '    Call TirarOroNpc(UserIndex, .GiveGLD, .Pos)
         
         If IsPretoriano Then
             For i = 1 To MAX_INVENTORY_SLOTS
@@ -92,10 +90,13 @@ On Error Resume Next
                 End If
             Next i
 
-            'If .GiveGLD > 0 Then _
-            '    Call TirarOroNpc(UserIndex, .GiveGLD, .Pos)
+            If .GiveGLD > 0 Then _
+                Call TirarOroNpc(UserIndex, .GiveGLD, .Pos)
                 
             Exit Sub
+        Else
+            If .GiveGLD > 0 Then _
+                Call TirarOroNpc(UserIndex, .GiveGLD, .Pos)
         End If
         
         Random = RandomNumber(1, 100)

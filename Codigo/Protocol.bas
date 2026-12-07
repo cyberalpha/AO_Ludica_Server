@@ -9656,7 +9656,11 @@ On Error GoTo Errhandler
                         Call WriteConsoleMsg(tUser, UserList(UserIndex).name & " te ha curado.", FontTypeNames.FONTTYPE_INFO)
                     End If
                     
+                    'Vida
                     .Stats.MinHp = .Stats.MaxHp
+                    'Hambre y Sed
+                    .Stats.MinAGU = .Stats.MaxAGU
+                    .Stats.MinHam = .Stats.MaxHam
                     
                     If .flags.Traveling = 1 Then
                         .Counters.goHome = 0
@@ -9666,8 +9670,9 @@ On Error GoTo Errhandler
                     
                 End With
                 
+                'Atualizo
                 Call WriteUpdateHP(tUser)
-                
+                Call WriteUpdateHungerAndThirst(tUser) 'Actualizo Sed y Hambre
                 Call FlushBuffer(tUser)
                 
                 Call LogGM(.name, "Resucito a " & UserName)
@@ -15406,6 +15411,7 @@ On Error GoTo Errhandler
         Call .WriteByte(UserList(UserIndex).Stats.ELV)
         Call .WriteLong(UserList(UserIndex).Stats.ELU)
         Call .WriteLong(UserList(UserIndex).Stats.Exp)
+        
     End With
 Exit Sub
 
@@ -17516,9 +17522,9 @@ Public Function PrepareMessageRainToggle() As String
 'Last Modification: 05/17/06
 'Prepares the "RainToggle" message and returns it
 '***************************************************
-    With auxiliarBuffer 'CYB parche lluvia
-        'Call .WriteByte(ServerPacketID.RainToggle)
-        
+    With auxiliarBuffer
+        'Call .WriteByte(ServerPacketID.RainToggle) '/lluvia
+        'Partículas de aguita
         PrepareMessageRainToggle = .ReadASCIIStringFixed(.length)
     End With
 End Function

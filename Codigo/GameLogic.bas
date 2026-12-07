@@ -864,7 +864,7 @@ With UserList(UserIndex)
                         ElseIf .flags.Privilegios And PlayerType.ChaosCouncil Then
                             Stat = Stat & " [CONCILIO DE LAS SOMBRAS]"
                             ft = FontTypeNames.FONTTYPE_CONSEJOCAOSVesA
-                        Else 'Modificado para que las desc estén más acordes, de todos modos están mal los rangos CYB 05/12/26
+                        Else
                             If Not .flags.Privilegios And PlayerType.User Then
                                 'Stat = Stat & " <GAME MASTER>"
                                 

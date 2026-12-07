@@ -774,7 +774,7 @@ Public Sub LogGM(Nombre As String, texto As String)
 'Author: Unknown
 'Last Modification: -
 '
-'***************************************************
+'***************************************************ç
 
 On Error GoTo Errhandler
 
@@ -1437,8 +1437,7 @@ Public Sub DuracionPociones(ByVal UserIndex As Integer)
 '***************************************************
 'Author: ??????
 'Last Modification: 11/27/09 (Budi)
-'Cuando se pierde el efecto de la poción updatea fz y agi
-'(No me gusta que ambos atributos aunque se haya modificado solo uno, pero bueno :p)
+'Cuando se pierde el efecto de la poción updatea fz y agi (No me gusta que ambos atributos aunque se haya modificado solo uno, pero bueno :p)
 '***************************************************
 'Author: CYB
 'Last Modification: 11/26/26 (LudicAO)
@@ -1513,25 +1512,37 @@ Public Sub HambreYSed(ByVal UserIndex As Integer, ByRef fenviarAyS As Boolean)
 '************************************************************************************************************************
         'Modificación LudicAO 27/07/12 por CYB
         'Muere de sed o de hambre
-        If .Stats.MinHam <= 10 Then Call WriteConsoleMsg(UserIndex, "Si no comes algo, pronto morirás!", FontTypeNames.FONTTYPE_INFO)
         
-        If .Stats.MinAGU <= 10 Then Call WriteConsoleMsg(UserIndex, "Estas sediento, si no bebes algo morirás", FontTypeNames.FONTTYPE_INFO)
-        
-        
-        If .Stats.MinHam = 0 Then
-                Call WriteConsoleMsg(UserIndex, "Has muerto de hambre!!!", FontTypeNames.FONTTYPE_INFO)
-                .Stats.MaxHp = 0
-                .flags.Hambre = 0 'si muere ya no tiene mas hambre
-                Call UserDie(UserIndex)
-                Call WriteUpdateHP(UserIndex)
+        'Se agrega una advertencia sonora y que aparezca solo una vez 07/12/26 por CYB
+        If .Stats.MinHam = 10 And .flags.Hambre = 1 Then
+            'Se le avisa que va a morir de hambre
+            Call WriteConsoleMsg(UserIndex, "Si no comes algo, pronto morirás!", FontTypeNames.FONTTYPE_WARNING)
+            Call WritePlayWave(UserIndex, SND_ALARM, 0, 0)
+            .flags.Hambre = 0
         End If
-        If .Stats.MinAGU = 0 Then
-                Call WriteConsoleMsg(UserIndex, "Has muerto de sed!!!", FontTypeNames.FONTTYPE_INFO)
-                .Stats.MaxHp = 0
-                .flags.Sed = 0
+        
+        If .Stats.MinAGU = 10 And .flags.Sed = 1 Then
+            'Se le avisa que va a morir de sed
+            Call WriteConsoleMsg(UserIndex, "Estas sediento, si no bebes algo morirás", FontTypeNames.FONTTYPE_WARNING)
+            Call WritePlayWave(UserIndex, SND_ALARM, 0, 0)
+            .flags.Sed = 0
+        End If
+        
+        'se va reduciendo la estamina por hambre o sed
+        If .Stats.MinHam <= 0 Or .Stats.MinAGU <= 0 Then .Stats.MinSta = .Stats.MinSta - 5
+        
+        'Muere de hambre y sin energía
+        If .Stats.MinHam = 0 And .Stats.MinSta <= 0 Then
+                .Stats.MinHp = 0
+                Call WriteConsoleMsg(UserIndex, "Has muerto de hambre!!!", FontTypeNames.FONTTYPE_WARNING)
                 Call UserDie(UserIndex)
-                Call WriteUpdateHP(UserIndex)
-                
+        End If
+        
+        'Muere de sed y sin energía
+        If .Stats.MinAGU = 0 And .Stats.MinSta <= 0 Then
+                .Stats.MinHp = 0
+                Call WriteConsoleMsg(UserIndex, "Has muerto de sed!!!", FontTypeNames.FONTTYPE_WARNING)
+                Call UserDie(UserIndex)
         End If
 '*************************************************************************************************************************
 

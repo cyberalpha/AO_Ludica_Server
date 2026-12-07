@@ -1086,9 +1086,9 @@ With UserList(UserIndex)
             With UserList(TargetIndex)
                 'Pablo Toxic Waste (GD: 29/04/07)
                 .Stats.MinAGU = 25
-                .flags.Sed = 1
+                .flags.Sed = 0
                 .Stats.MinHam = 25
-                .flags.Hambre = 1
+                .flags.Hambre = 0
                 Call WriteUpdateHungerAndThirst(TargetIndex)
                 Call InfoHechizo(UserIndex)
                 .Stats.MinMAN = 0
@@ -1539,10 +1539,10 @@ With UserList(TargetIndex)
         End If
         'Modificación LudicAO 26/07/12 por CYB
         'para que tenga sentido morirse de hambre y de sed
-        If .Stats.MinHam < 25 Then
-            .Stats.MinHam = 10
-            .flags.Hambre = 1
-        End If
+        'If .Stats.MinHam < 25 Then
+        '    .Stats.MinHam = 10
+        '    .flags.Hambre = 1
+        'End If
         
         Call WriteUpdateHungerAndThirst(TargetIndex)
     End If

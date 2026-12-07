@@ -101,14 +101,17 @@ Public Sub RevivirUsuario(ByVal UserIndex As Integer)
 '***************************************************
 
     With UserList(UserIndex)
+    
         .flags.Muerto = 0
         .Stats.MinHp = .Stats.UserAtributos(eAtributos.Constitucion)
         
         'Modificación LudicAO 27/07/12 por CYB
-        'por si murio de hambre o sed
-        If .Stats.MinAGU <= 0 Then .Stats.MinAGU = 50
-        If .Stats.MinHam <= 0 Then .Stats.MinHam = 50
-        
+        'por si murio de hambre o sed 05/12/26
+        'If .Stats.MinAGU <= 0 Then .Stats.MinAGU = 50
+        'If .Stats.MinHam <= 0 Then .Stats.MinHam = 50
+        .Stats.MinAGU = .Stats.MaxAGU
+        .Stats.MinHam = .Stats.MaxHam
+        Call WriteUpdateHungerAndThirst(UserIndex)
         
         If .Stats.MinHp > .Stats.MaxHp Then
             .Stats.MinHp = .Stats.MaxHp
@@ -118,7 +121,6 @@ Public Sub RevivirUsuario(ByVal UserIndex As Integer)
             Call ToogleBoatBody(UserIndex)
         Else
             Call DarCuerpoDesnudo(UserIndex)
-            
             .Char.Head = .OrigChar.Head
         End If
         
@@ -567,7 +569,7 @@ On Error GoTo Errhandler
                 
                 Case eClass.Paladin
                     AumentoHIT = IIf(.Stats.ELV > 35, 1, 3)
-                    AumentoMANA = 1 * .Stats.UserAtributos(eAtributos.Inteligencia)
+                    AumentoMANA = 1.6 * .Stats.UserAtributos(eAtributos.Inteligencia)
                     AumentoSTA = AumentoSTDef
                 
                 Case eClass.Thief
@@ -576,7 +578,7 @@ On Error GoTo Errhandler
                 
                 Case eClass.Mage
                     AumentoHIT = 1
-                    AumentoMANA = 2.7 * .Stats.UserAtributos(eAtributos.Inteligencia)
+                    AumentoMANA = 3 * .Stats.UserAtributos(eAtributos.Inteligencia)
                     AumentoSTA = AumentoSTMago
                 
                 Case eClass.Worker
@@ -585,27 +587,27 @@ On Error GoTo Errhandler
                 
                 Case eClass.Cleric
                     AumentoHIT = 2
-                    AumentoMANA = 2 * .Stats.UserAtributos(eAtributos.Inteligencia)
+                    AumentoMANA = 2.2 * .Stats.UserAtributos(eAtributos.Inteligencia)
                     AumentoSTA = AumentoSTDef
                 
                 Case eClass.Druid
                     AumentoHIT = 2
-                    AumentoMANA = 2.5 * .Stats.UserAtributos(eAtributos.Inteligencia)
+                    AumentoMANA = 2.8 * .Stats.UserAtributos(eAtributos.Inteligencia)
                     AumentoSTA = AumentoSTDef
                 
                 Case eClass.Assasin
                     AumentoHIT = IIf(.Stats.ELV > 35, 1, 3)
-                    AumentoMANA = 1 * .Stats.UserAtributos(eAtributos.Inteligencia)
+                    AumentoMANA = 2 * .Stats.UserAtributos(eAtributos.Inteligencia)
                     AumentoSTA = AumentoSTDef
                 
                 Case eClass.Bard
                     AumentoHIT = 2
-                    AumentoMANA = 2.3 * .Stats.UserAtributos(eAtributos.Inteligencia)
+                    AumentoMANA = 2.5 * .Stats.UserAtributos(eAtributos.Inteligencia)
                     AumentoSTA = AumentoSTDef
                     
                 Case eClass.Bandit
                     AumentoHIT = IIf(.Stats.ELV > 35, 1, 3)
-                    AumentoMANA = 0.8 * .Stats.UserAtributos(eAtributos.Inteligencia)
+                    AumentoMANA = 1.5 * .Stats.UserAtributos(eAtributos.Inteligencia)
                     AumentoSTA = AumentoStBandido
                 
                 Case Else
@@ -691,7 +693,7 @@ On Error GoTo Errhandler
         If Not EsNewbie(UserIndex) And WasNewbie Then
             Call QuitarNewbieObj(UserIndex)
             If UCase$(MapInfo(.Pos.map).Restringir) = "NEWBIE" Then
-                Call WarpUserChar(UserIndex, 124, 50, 50, True)
+                Call WarpUserChar(UserIndex, 1, 50, 50, True)
                 Call WriteConsoleMsg(UserIndex, "Debes abandonar el Dungeon Newbie.", FontTypeNames.FONTTYPE_INFO)
             End If
         End If
@@ -1291,19 +1293,19 @@ Sub UserDie(ByVal UserIndex As Integer)
 'Author: Uknown
 'Last Modified: 12/01/2010 (ZaMa)
 '04/15/2008: NicoNZ - Ahora se resetea el counter del invi
-'13/02/2009: ZaMa - Ahora se borran las mascotas cuando moris en agua.
-'27/05/2009: ZaMa - El seguro de resu no se activa si estas en una arena.
-'21/07/2009: Marco - Al morir se desactiva el comercio seguro.
-'16/11/2009: ZaMa - Al morir perdes la criatura que te pertenecia.
-'27/11/2009: Budi - Al morir envia los atributos originales.
-'12/01/2010: ZaMa - Los druidas pierden la inmunidad de ser atacados cuando mueren.
+'13/02/2009: ZaMa   - Ahora se borran las mascotas cuando moris en agua.
+'27/05/2009: ZaMa   - El seguro de resu no se activa si estas en una arena.
+'21/07/2009: Marco  - Al morir se desactiva el comercio seguro.
+'16/11/2009: ZaMa   - Al morir perdes la criatura que te pertenecia.
+'27/11/2009: Budi   - Al morir envia los atributos originales.
+'12/01/2010: ZaMa   - Los druidas pierden la inmunidad de ser atacados cuando mueren.
 '************************************************
 On Error GoTo ErrorHandler
     Dim i As Long
     Dim aN As Integer
     
     With UserList(UserIndex)
-        'Sonido
+        'Sonido de Grito de muerte
         If .Genero = eGenero.Mujer Then
             Call SonidosMapas.ReproducirSonido(SendTarget.ToPCArea, UserIndex, e_SoundIndex.MUERTE_MUJER)
         Else
@@ -1312,11 +1314,12 @@ On Error GoTo ErrorHandler
         
         'Quitar el dialogo del user muerto
         Call SendData(SendTarget.ToPCArea, UserIndex, PrepareMessageRemoveCharDialog(.Char.CharIndex))
+        
         'Modificación LudicAO 27/07/12 por CYB
         'Codigo aportado por: Luuq foro GS
         'Avisa a tu clan que has muerto
         If Not .GuildIndex = 0 Or Not .GuildIndex > CANTIDADDECLANES Then
-        Call SendData(SendTarget.ToDiosesYclan, .GuildIndex, PrepareMessageConsoleMsg(.name & " ha muerto en el MAPA " & .Pos.map & " X: " & .Pos.X & " Y: " & .Pos.Y, FontTypeNames.FONTTYPE_VENENO))
+            Call SendData(SendTarget.ToDiosesYclan, .GuildIndex, PrepareMessageConsoleMsg(.name & " ha muerto en el MAPA " & .Pos.map & " X: " & .Pos.X & " Y: " & .Pos.Y, FontTypeNames.FONTTYPE_VENENO))
         End If
         
         .Stats.MinHp = 0
@@ -1324,6 +1327,7 @@ On Error GoTo ErrorHandler
         .flags.AtacadoPorUser = 0
         .flags.Envenenado = 0
         .flags.Muerto = 1
+        
         ' No se activa en arenas
         If TriggerZonaPelea(UserIndex, UserIndex) <> TRIGGER6_PERMITE Then
             .flags.SeguroResu = True
@@ -1346,9 +1350,12 @@ On Error GoTo ErrorHandler
                 Npclist(aN).flags.AttackedFirstBy = vbNullString
             End If
         End If
+        
         .flags.AtacadoPorNpc = 0
         .flags.NPCAtacado = 0
         Call PerdioNpc(UserIndex)
+        
+        'Se coloca en 0 las propiedades del Charfile
         
         '<<<< Atacable >>>>
         If .flags.AtacablePor > 0 Then
@@ -1483,6 +1490,7 @@ On Error GoTo ErrorHandler
         Call ChangeUserChar(UserIndex, .Char.body, .Char.Head, .Char.heading, NingunArma, NingunEscudo, NingunCasco)
         Call WriteUpdateUserStats(UserIndex)
         Call WriteUpdateStrenghtAndDexterity(UserIndex)
+        
         '<<Castigos por party>>
         If .PartyIndex > 0 Then
             Call mdParty.ObtenerExito(UserIndex, .Stats.ELV * -10 * mdParty.CantMiembros(UserIndex), .Pos.map, .Pos.X, .Pos.Y)
