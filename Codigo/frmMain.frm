@@ -678,6 +678,10 @@ On Error GoTo hayerror
                                     
                                 End If
                             End If
+                        Else ' Si no tiene hambre carga la estamina CYB 08/12/26
+                            Call RecStamina(iUserIndex, bEnviarStats, StaminaIntervaloSinDescansar)
+                            Call WriteUpdateSta(iUserIndex)
+                            bEnviarStats = False
                         End If
                         
                         If bEnviarAyS Then Call WriteUpdateHungerAndThirst(iUserIndex)

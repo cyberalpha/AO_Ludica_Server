@@ -111,12 +111,13 @@ Public Sub RevivirUsuario(ByVal UserIndex As Integer)
         'If .Stats.MinHam <= 0 Then .Stats.MinHam = 50
         .Stats.MinAGU = .Stats.MaxAGU
         .Stats.MinHam = .Stats.MaxHam
-        Call WriteUpdateHungerAndThirst(UserIndex)
+        'Call WriteUpdateHungerAndThirst(UserIndex)
         
         If .Stats.MinHp > .Stats.MaxHp Then
             .Stats.MinHp = .Stats.MaxHp
         End If
         
+        'Asignación de cuerpos
         If .flags.Navegando = 1 Then
             Call ToogleBoatBody(UserIndex)
         Else
@@ -1324,6 +1325,8 @@ On Error GoTo ErrorHandler
         
         .Stats.MinHp = 0
         .Stats.MinSta = 0
+        .Stats.MinAGU = 0 'Agregado 07/12/26 CYB
+        .Stats.MinHam = 0 'Agregado 07/12/26 CYB
         .flags.AtacadoPorUser = 0
         .flags.Envenenado = 0
         .flags.Muerto = 1
@@ -1490,6 +1493,7 @@ On Error GoTo ErrorHandler
         Call ChangeUserChar(UserIndex, .Char.body, .Char.Head, .Char.heading, NingunArma, NingunEscudo, NingunCasco)
         Call WriteUpdateUserStats(UserIndex)
         Call WriteUpdateStrenghtAndDexterity(UserIndex)
+        Call WriteUpdateHungerAndThirst(UserIndex) 'Guardo también Hambre y Sed en 0 CYB
         
         '<<Castigos por party>>
         If .PartyIndex > 0 Then

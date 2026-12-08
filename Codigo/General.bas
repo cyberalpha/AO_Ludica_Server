@@ -1393,10 +1393,10 @@ Public Sub RecStamina(ByVal UserIndex As Integer, ByRef EnviarStats As Boolean, 
             Else
                 EnviarStats = True
                 .Counters.STACounter = 0
-                If .flags.Desnudo Then Exit Sub 'Desnudo no sube energía. (ToxicWaste)
-               
+                If .flags.Desnudo Then Exit Sub 'Desnudo no sube energía (estamina). (ToxicWaste)
                 massta = RandomNumber(1, Porcentaje(.Stats.MaxSta, 5))
                 .Stats.MinSta = .Stats.MinSta + massta
+                
                 If .Stats.MinSta > .Stats.MaxSta Then
                     .Stats.MinSta = .Stats.MaxSta
                 End If
@@ -1480,13 +1480,13 @@ Public Sub HambreYSed(ByVal UserIndex As Integer, ByRef fenviarAyS As Boolean)
     With UserList(UserIndex)
         If Not .flags.Privilegios And PlayerType.User Then Exit Sub
         
-        'Sed
+        'Sed: Restará 10 de sed por cada IntervaloSed de tiempo
         If .Stats.MinAGU > 0 Then
             If .Counters.AGUACounter < IntervaloSed Then
                 .Counters.AGUACounter = .Counters.AGUACounter + 1
             Else
                 .Counters.AGUACounter = 0
-                .Stats.MinAGU = .Stats.MinAGU - 10
+                .Stats.MinAGU = .Stats.MinAGU - 1
                 
                 If .Stats.MinAGU <= 25 Then
                     .flags.Sed = 1
@@ -1496,13 +1496,13 @@ Public Sub HambreYSed(ByVal UserIndex As Integer, ByRef fenviarAyS As Boolean)
             End If
         End If
      
-        'hambre
+        'hambre: Restará 10 de hambre por cada IntervaloHambre de tiempo
         If .Stats.MinHam > 0 Then
            If .Counters.COMCounter < IntervaloHambre Then
                 .Counters.COMCounter = .Counters.COMCounter + 1
            Else
                 .Counters.COMCounter = 0
-                .Stats.MinHam = .Stats.MinHam - 10
+                .Stats.MinHam = .Stats.MinHam - 1
                 If .Stats.MinHam <= 25 Then
                        .flags.Hambre = 1
                 End If
@@ -1514,32 +1514,30 @@ Public Sub HambreYSed(ByVal UserIndex As Integer, ByRef fenviarAyS As Boolean)
         'Muere de sed o de hambre
         
         'Se agrega una advertencia sonora y que aparezca solo una vez 07/12/26 por CYB
-        If .Stats.MinHam = 10 And .flags.Hambre = 1 Then
+        If .Stats.MinHam = 10 Then
             'Se le avisa que va a morir de hambre
             Call WriteConsoleMsg(UserIndex, "Si no comes algo, pronto morirás!", FontTypeNames.FONTTYPE_WARNING)
             Call WritePlayWave(UserIndex, SND_ALARM, 0, 0)
-            .flags.Hambre = 0
+            .Stats.MinHam = .Stats.MinHam - 1
         End If
         
-        If .Stats.MinAGU = 10 And .flags.Sed = 1 Then
+        If .Stats.MinAGU = 10 Then
             'Se le avisa que va a morir de sed
             Call WriteConsoleMsg(UserIndex, "Estas sediento, si no bebes algo morirás", FontTypeNames.FONTTYPE_WARNING)
             Call WritePlayWave(UserIndex, SND_ALARM, 0, 0)
-            .flags.Sed = 0
+            .Stats.MinAGU = .Stats.MinAGU - 1
         End If
         
         'se va reduciendo la estamina por hambre o sed
         If .Stats.MinHam <= 0 Or .Stats.MinAGU <= 0 Then .Stats.MinSta = .Stats.MinSta - 5
         
         'Muere de hambre y sin energía
-        If .Stats.MinHam = 0 And .Stats.MinSta <= 0 Then
+        If .Stats.MinHam <= 0 And .Stats.MinSta <= 0 Then
                 .Stats.MinHp = 0
                 Call WriteConsoleMsg(UserIndex, "Has muerto de hambre!!!", FontTypeNames.FONTTYPE_WARNING)
                 Call UserDie(UserIndex)
-        End If
-        
         'Muere de sed y sin energía
-        If .Stats.MinAGU = 0 And .Stats.MinSta <= 0 Then
+        ElseIf .Stats.MinAGU <= 0 And .Stats.MinSta <= 0 Then
                 .Stats.MinHp = 0
                 Call WriteConsoleMsg(UserIndex, "Has muerto de sed!!!", FontTypeNames.FONTTYPE_WARNING)
                 Call UserDie(UserIndex)

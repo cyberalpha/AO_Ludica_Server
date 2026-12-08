@@ -487,7 +487,6 @@ With UserList(UserIndex)
             If UserClase = eClass.Druid Then .Stats.UserHechizos(2) = 46
     End If
     
-    'Valores iniciales.
     .Stats.MaxHIT = 2
     .Stats.MinHIT = 1
     .Stats.GLD = 0
